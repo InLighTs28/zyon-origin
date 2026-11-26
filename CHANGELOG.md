@@ -9,6 +9,12 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ## [Unreleased]
 
+### Origin screen
+- **DP RP** ZyoN has its own selection-screen skin (Origins 1.53+ `custom_gui`): navy circuit background, cyan frame with red nodes, cyan/violet name plate, scroll bar and threat icons. Only ZyoN's page changes; other origins and other packs are untouched.
+
+### Fixes
+- **DP** Link Emitter recipes load again (item name and lore must be JSON strings in recipe results).
+
 ### Console
 - **DP** New mouse console: hold the 3rd key (or `/trigger zy.cfg set 4`) to open a styled panel of your seal in chat. Press T and click a value to route it; seal icons switch channel. Locked seals show their tier. The keys still work.
 - **RP** Console fragments in the top bar are no longer framed like notifications.

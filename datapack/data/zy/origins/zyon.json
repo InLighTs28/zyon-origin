@@ -93,5 +93,12 @@
     "zy:fx/ambient",
     "zy:aug/points",
     "zy:aug/reset"
-  ]
+  ],
+  "custom_gui": {
+    "background": "zy:textures/gui/origin",
+    "impact_name": {
+      "translate": "zy.gui.impact",
+      "fallback": "Threat"
+    }
+  }
 }

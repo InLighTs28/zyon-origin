@@ -598,5 +598,6 @@
   "zy.con.seal.essence": "ESSENCE",
   "zy.con.seal.anchor": "ANCHOR",
   "zy.con.seal.reveal": "REVEAL",
-  "zy.con.seal.net": "NETWORK"
+  "zy.con.seal.net": "NETWORK",
+  "zy.gui.impact": "Threat"
 }
