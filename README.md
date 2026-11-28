@@ -36,7 +36,7 @@ Each release is tagged `vX.Y.Z` (both packs share the same number). Beta builds 
 
 ## Credits
 
-Sounds built from Kenney samples (CC0), see [`resourcepack/assets/zy/sounds/CREDITS.txt`](resourcepack/assets/zy/sounds/CREDITS.txt).
+Sound effects cut from Pixabay recordings (Pixabay Content License), see [`resourcepack/assets/zy/sounds/CREDITS.txt`](resourcepack/assets/zy/sounds/CREDITS.txt).
 
 ## Licence
 

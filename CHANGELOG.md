@@ -9,6 +9,9 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ## [Unreleased]
 
+### SFX update
+- **RP** Every sound replaced: interface blips, laser shots, impacts, alarms, a space drone and a plasma flyby, cut and remixed from a set of sci-fi recordings (see `sounds/CREDITS.txt`). Still mono, so they are heard from where they happen.
+
 ### Smoother visuals
 - **DP RP** Reticle timers and notification plates are now **timed on your side** (sent once, drawn every frame): no more jerky steps, and far fewer network updates.
 - **DP** Links come alive: a pulse runs along each cable in the seal's colour. Siphon flows toward you, the other seals flow outward, and Life flows both ways. Overloaded links turn red with sparks, incidents turn amber, fading seals flicker, and dormant nodes glow grey.

@@ -1,3 +1,11 @@
-ZyoN sound effects - original work.
-All sounds are synthesised from scratch for ZyoN (sine/FM tones, filtered noise, sub thumps, bit-crushed stutters).
-No third-party samples are used.
+ZyoN sound effects
+
+Every sound is cut, pitched, reversed and/or layered from these source files (Pixabay, Pixabay Content License):
+- "Sci-Fi Weapon Projectile Flyby Plasma 01" by rescopicsound
+- "Space Laser" by freesound_community
+- "Sci-Fi Alarm" by freesound_community
+- "Space Sound" by diff_style
+- "Sci-Fi FX Compilation" by freesound_community
+- "Sci-Fi OS" by 1nm0rtal
+
+The edited clips are part of ZyoN and are not meant to be extracted or redistributed on their own.
