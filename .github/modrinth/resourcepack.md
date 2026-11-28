@@ -25,3 +25,11 @@ It does not replace any texture of Minecraft or of other mods. It only adds mode
 - The **ZyoN** datapack *(see Relations)*
 
 *Not needed with the ZyoN mod (.jar): the visuals are already inside.*
+
+---
+
+## ⬡ Also on CurseForge
+
+- [ZyoN (datapack)](https://www.curseforge.com/minecraft/data-packs/zyon)
+- [ZyoN - Resources (resource pack)](https://www.curseforge.com/minecraft/texture-packs/zyon-resources)
+- [ZyoN (mod, one jar)](https://www.curseforge.com/minecraft/mc-mods/zyon-origin)
