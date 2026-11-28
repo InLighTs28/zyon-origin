@@ -9,6 +9,15 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ## [Unreleased]
 
+### Smoother visuals
+- **DP RP** Reticle timers and notification plates are now **timed on your side** (sent once, drawn every frame): no more jerky steps, and far fewer network updates.
+- **DP** Links come alive: a pulse runs along each cable in the seal's colour. Siphon flows toward you, the other seals flow outward, and Life flows both ways. Overloaded links turn red with sparks, incidents turn amber, fading seals flicker, and dormant nodes glow grey.
+- **RP** The images in the origin descriptions (HUD diagram, banner) scroll smoothly line by line instead of popping in and out. The banner no longer jitters.
+- **RP** Darker, plainer origin-screen background for easier reading.
+
+### Console
+- **DP** The chat panel hint is readable again (it used a font without lowercase letters), and holding V again within 5 s no longer prints the panel twice.
+
 ### Notifications
 - **DP RP** Network messages now appear on a **sci-fi plate**: angled caps, accent bars, a node and a filled wedge, sized to each message. It opens with a wipe, a scan line runs across it, and it fades out. Its colour follows the kind of message (alert, warning, info, network, success).
 

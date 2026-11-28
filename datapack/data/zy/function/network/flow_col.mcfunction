@@ -1,0 +1,20 @@
+# #dir: 0 outward (operator → bearer), 1 inward (bearer → operator), 2 both
+scoreboard players set #dir zy.tmp 0
+scoreboard players set #hot zy.tmp 0
+scoreboard players set #fl zy.tmp 0
+data modify storage zy:m f set value {r:"0.35",g:"0.9",b:"1.0",s:"0.9"}
+execute if entity @s[tag=zy.s8] run data modify storage zy:m f set value {r:"0.25",g:"0.91",b:"0.91",s:"0.9"}
+execute if entity @s[tag=zy.s7] run data modify storage zy:m f set value {r:"0.91",g:"0.31",b:"0.91",s:"0.9"}
+execute if entity @s[tag=zy.s6] run data modify storage zy:m f set value {r:"1.0",g:"0.78",b:"0.22",s:"0.9"}
+execute if entity @s[tag=zy.s5] run data modify storage zy:m f set value {r:"0.86",g:"0.89",b:"1.0",s:"0.9"}
+execute if entity @s[tag=zy.s4] run data modify storage zy:m f set value {r:"0.38",g:"0.86",b:"0.38",s:"0.9"}
+execute if entity @s[tag=zy.s3] run data modify storage zy:m f set value {r:"0.25",g:"0.61",b:"1.0",s:"0.9"}
+execute if entity @s[tag=zy.s2] run data modify storage zy:m f set value {r:"1.0",g:"0.59",b:"0.16",s:"0.9"}
+execute if entity @s[tag=zy.s1] run data modify storage zy:m f set value {r:"0.94",g:"0.25",b:"0.28",s:"0.9"}
+execute if entity @s[tag=zy.s0] run data modify storage zy:m f set value {r:"0.65",g:"0.41",b:"0.94",s:"0.9"}
+execute if entity @s[tag=zy.s1] run scoreboard players set #dir zy.tmp 2
+execute if entity @s[tag=zy.s0] run scoreboard players set #dir zy.tmp 1
+execute if score @s zy.evt matches 1.. run data modify storage zy:m f set value {r:"1.0",g:"0.8",b:"0.2",s:"1.1"}
+execute if score @s zy.over matches 1.. run data modify storage zy:m f set value {r:"1.0",g:"0.22",b:"0.22",s:"1.2"}
+execute if score @s zy.over matches 1.. run scoreboard players set #hot zy.tmp 1
+execute if score @s zy.integ matches ..20 if score #g4 zy.tmp matches 0..1 run scoreboard players set #fl zy.tmp 1

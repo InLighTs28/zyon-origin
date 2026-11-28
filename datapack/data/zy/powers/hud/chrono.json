@@ -1,7 +1,34 @@
 {
   "type": "apoli:multiple",
   "hidden": true,
-  "ring": {
+  "ring_a": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 1,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "ring_m": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 99999999,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "ring_e": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 99999999,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "ring_l": {
     "type": "apoli:resource",
     "min": 0,
     "max": 99999,
@@ -10,7 +37,34 @@
       "should_render": false
     }
   },
-  "tl": {
+  "tl_a": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 1,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "tl_m": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 99999999,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "tl_e": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 99999999,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "tl_l": {
     "type": "apoli:resource",
     "min": 0,
     "max": 99999,
@@ -28,15 +82,6 @@
       "should_render": false
     }
   },
-  "br": {
-    "type": "apoli:resource",
-    "min": 0,
-    "max": 99999,
-    "start_value": 0,
-    "hud_render": {
-      "should_render": false
-    }
-  },
   "bl": {
     "type": "apoli:resource",
     "min": 0,
@@ -46,10 +91,10 @@
       "should_render": false
     }
   },
-  "fx": {
+  "br": {
     "type": "apoli:resource",
     "min": 0,
-    "max": 1,
+    "max": 99999,
     "start_value": 0,
     "hud_render": {
       "should_render": false
@@ -70,12 +115,12 @@
         "width": 96,
         "height": 96,
         "u": 0,
-        "v": "(resource(zy:hud/chrono_ring) - 100 * floor(resource(zy:hud/chrono_ring) / 100)) * 96",
+        "v": "clamp(ceil(48 * ((clamp((resource(zy:hud/chrono_ring_e) - mod(world_time, 1000000)) / max(1, resource(zy:hud/chrono_ring_l)), 0, 1)) + (floor(resource(zy:hud/chrono_ring_m) / 100000) - 10 * floor(resource(zy:hud/chrono_ring_m) / 1000000)) * (1 - 2 * (clamp((resource(zy:hud/chrono_ring_e) - mod(world_time, 1000000)) / max(1, resource(zy:hud/chrono_ring_l)), 0, 1))))), 1, 48) * 96",
         "region_width": 96,
         "region_height": 96,
         "texture_width": 96,
         "texture_height": 4704,
-        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_ring) / 100) - 10 * floor(resource(zy:hud/chrono_ring) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_ring) / 100) - 10 * floor(resource(zy:hud/chrono_ring) / 1000)) / 2)) * resource(zy:hud/chrono_fx))",
+        "strength": "(1 - 0.7 * clamp((resource(zy:hud/chrono_ring_m) - 100000 * floor(resource(zy:hud/chrono_ring_m) / 100000)) - (resource(zy:hud/chrono_ring_e) - mod(world_time, 1000000)) + 1, 0, 1) * floor(mod(world_time, 8) / 4))",
         "condition": {
           "type": "apoli:and",
           "conditions": [
@@ -87,15 +132,15 @@
             },
             {
               "type": "apoli:resource",
-              "resource": "zy:hud/chrono_ring",
+              "resource": "zy:hud/chrono_ring_a",
               "comparison": ">",
               "compare_to": 0
             }
           ]
         },
-        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 1)) + 0.86 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 2)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 3)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 5)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 6)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 7)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 8)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 9)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 10)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 11)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 12)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 13)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 14))",
-        "green": "0.75 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 1)) + 0.47 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 5)) + 0.95 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 6)) + 0.59 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 7)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 8)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 10)) + 0.62 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 12)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 13)) + 0.72 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 14))",
-        "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring) / 1000) - 14))"
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 1)) + 0.86 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 2)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 3)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 5)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 6)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 7)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 8)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 9)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 10)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 11)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 12)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 13)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 14))",
+        "green": "0.75 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 1)) + 0.47 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 5)) + 0.95 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 6)) + 0.59 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 7)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 8)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 10)) + 0.62 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 12)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 13)) + 0.72 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 14))",
+        "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 14))"
       },
       {
         "texture": "zy:textures/gui/hud/chrono/ready.png",
@@ -114,7 +159,7 @@
         "region_height": 96,
         "texture_width": 96,
         "texture_height": 768,
-        "strength": "floor((floor(resource(zy:hud/chrono_ring) / 100) - 10 * floor(resource(zy:hud/chrono_ring) / 1000)) / 2)",
+        "strength": "max(0, 1 - abs(floor(resource(zy:hud/chrono_ring_m) / 1000000) - 5))",
         "condition": {
           "type": "apoli:and",
           "conditions": [
@@ -126,7 +171,7 @@
             },
             {
               "type": "apoli:resource",
-              "resource": "zy:hud/chrono_ring",
+              "resource": "zy:hud/chrono_ring_a",
               "comparison": ">",
               "compare_to": 0
             }
@@ -148,12 +193,12 @@
         "width": 96,
         "height": 96,
         "u": 0,
-        "v": "(resource(zy:hud/chrono_tl) - 100 * floor(resource(zy:hud/chrono_tl) / 100)) * 96",
+        "v": "clamp(ceil(20 * ((clamp((resource(zy:hud/chrono_tl_e) - mod(world_time, 1000000)) / max(1, resource(zy:hud/chrono_tl_l)), 0, 1)) + (floor(resource(zy:hud/chrono_tl_m) / 100000) - 10 * floor(resource(zy:hud/chrono_tl_m) / 1000000)) * (1 - 2 * (clamp((resource(zy:hud/chrono_tl_e) - mod(world_time, 1000000)) / max(1, resource(zy:hud/chrono_tl_l)), 0, 1))))), 1, 20) * 96",
         "region_width": 96,
         "region_height": 96,
         "texture_width": 96,
         "texture_height": 2016,
-        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_tl) / 100) - 10 * floor(resource(zy:hud/chrono_tl) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_tl) / 100) - 10 * floor(resource(zy:hud/chrono_tl) / 1000)) / 2)) * resource(zy:hud/chrono_fx))",
+        "strength": "(1 - 0.7 * clamp((resource(zy:hud/chrono_tl_m) - 100000 * floor(resource(zy:hud/chrono_tl_m) / 100000)) - (resource(zy:hud/chrono_tl_e) - mod(world_time, 1000000)) + 1, 0, 1) * floor(mod(world_time, 8) / 4))",
         "condition": {
           "type": "apoli:and",
           "conditions": [
@@ -165,15 +210,15 @@
             },
             {
               "type": "apoli:resource",
-              "resource": "zy:hud/chrono_tl",
+              "resource": "zy:hud/chrono_tl_a",
               "comparison": ">",
               "compare_to": 0
             }
           ]
         },
-        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 1)) + 0.86 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 2)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 3)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 5)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 6)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 7)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 8)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 9)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 10)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 11)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 12)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 13)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 14))",
-        "green": "0.75 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 1)) + 0.47 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 5)) + 0.95 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 6)) + 0.59 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 7)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 8)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 10)) + 0.62 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 12)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 13)) + 0.72 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 14))",
-        "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl) / 1000) - 14))"
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 1)) + 0.86 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 2)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 3)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 5)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 6)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 7)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 8)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 9)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 10)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 11)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 12)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 13)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 14))",
+        "green": "0.75 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 1)) + 0.47 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 5)) + 0.95 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 6)) + 0.59 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 7)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 8)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 10)) + 0.62 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 12)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 13)) + 0.72 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 14))",
+        "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tl_m) / 1000000) - 14))"
       },
       {
         "texture": "zy:textures/gui/hud/chrono/arc_tr.png",
@@ -192,7 +237,7 @@
         "region_height": 96,
         "texture_width": 96,
         "texture_height": 2016,
-        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_tr) / 100) - 10 * floor(resource(zy:hud/chrono_tr) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_tr) / 100) - 10 * floor(resource(zy:hud/chrono_tr) / 1000)) / 2)) * resource(zy:hud/chrono_fx))",
+        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_tr) / 100) - 10 * floor(resource(zy:hud/chrono_tr) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_tr) / 100) - 10 * floor(resource(zy:hud/chrono_tr) / 1000)) / 2)) * floor(mod(world_time, 8) / 4))",
         "condition": {
           "type": "apoli:and",
           "conditions": [
@@ -215,45 +260,6 @@
         "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_tr) / 1000) - 14))"
       },
       {
-        "texture": "zy:textures/gui/hud/chrono/arc_br.png",
-        "draw_mode": "texture",
-        "draw_phase": "below_hud",
-        "hide_with_hud": true,
-        "visible_in_third_person": false,
-        "anchor": "center",
-        "x": 0,
-        "y": 0,
-        "width": 96,
-        "height": 96,
-        "u": 0,
-        "v": "(resource(zy:hud/chrono_br) - 100 * floor(resource(zy:hud/chrono_br) / 100)) * 96",
-        "region_width": 96,
-        "region_height": 96,
-        "texture_width": 96,
-        "texture_height": 2016,
-        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_br) / 100) - 10 * floor(resource(zy:hud/chrono_br) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_br) / 100) - 10 * floor(resource(zy:hud/chrono_br) / 1000)) / 2)) * resource(zy:hud/chrono_fx))",
-        "condition": {
-          "type": "apoli:and",
-          "conditions": [
-            {
-              "type": "apoli:resource",
-              "resource": "zy:hud/view",
-              "comparison": ">=",
-              "compare_to": 1
-            },
-            {
-              "type": "apoli:resource",
-              "resource": "zy:hud/chrono_br",
-              "comparison": ">",
-              "compare_to": 0
-            }
-          ]
-        },
-        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 1)) + 0.86 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 2)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 3)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 5)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 6)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 7)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 8)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 9)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 10)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 11)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 12)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 13)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 14))",
-        "green": "0.75 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 1)) + 0.47 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 5)) + 0.95 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 6)) + 0.59 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 7)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 8)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 10)) + 0.62 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 12)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 13)) + 0.72 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 14))",
-        "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 14))"
-      },
-      {
         "texture": "zy:textures/gui/hud/chrono/arc_bl.png",
         "draw_mode": "texture",
         "draw_phase": "below_hud",
@@ -270,7 +276,7 @@
         "region_height": 96,
         "texture_width": 96,
         "texture_height": 2016,
-        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_bl) / 100) - 10 * floor(resource(zy:hud/chrono_bl) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_bl) / 100) - 10 * floor(resource(zy:hud/chrono_bl) / 1000)) / 2)) * resource(zy:hud/chrono_fx))",
+        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_bl) / 100) - 10 * floor(resource(zy:hud/chrono_bl) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_bl) / 100) - 10 * floor(resource(zy:hud/chrono_bl) / 1000)) / 2)) * floor(mod(world_time, 8) / 4))",
         "condition": {
           "type": "apoli:and",
           "conditions": [
@@ -291,6 +297,45 @@
         "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 1)) + 0.86 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 2)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 3)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 5)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 6)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 7)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 8)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 9)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 10)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 11)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 12)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 13)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 14))",
         "green": "0.75 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 1)) + 0.47 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 5)) + 0.95 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 6)) + 0.59 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 7)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 8)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 10)) + 0.62 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 12)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 13)) + 0.72 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 14))",
         "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_bl) / 1000) - 14))"
+      },
+      {
+        "texture": "zy:textures/gui/hud/chrono/arc_br.png",
+        "draw_mode": "texture",
+        "draw_phase": "below_hud",
+        "hide_with_hud": true,
+        "visible_in_third_person": false,
+        "anchor": "center",
+        "x": 0,
+        "y": 0,
+        "width": 96,
+        "height": 96,
+        "u": 0,
+        "v": "(resource(zy:hud/chrono_br) - 100 * floor(resource(zy:hud/chrono_br) / 100)) * 96",
+        "region_width": 96,
+        "region_height": 96,
+        "texture_width": 96,
+        "texture_height": 2016,
+        "strength": "(1 - 0.7 * ((floor(resource(zy:hud/chrono_br) / 100) - 10 * floor(resource(zy:hud/chrono_br) / 1000)) - 2 * floor((floor(resource(zy:hud/chrono_br) / 100) - 10 * floor(resource(zy:hud/chrono_br) / 1000)) / 2)) * floor(mod(world_time, 8) / 4))",
+        "condition": {
+          "type": "apoli:and",
+          "conditions": [
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/view",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/chrono_br",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        },
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 1)) + 0.86 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 2)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 3)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 5)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 6)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 7)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 8)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 9)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 10)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 11)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 12)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 13)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 14))",
+        "green": "0.75 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 1)) + 0.47 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 5)) + 0.95 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 6)) + 0.59 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 7)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 8)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 10)) + 0.62 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 12)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 13)) + 0.72 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 14))",
+        "blue": "0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 1)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 2)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 3)) + 0.9 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 4)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 5)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 6)) + 0.16 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 7)) + 0.35 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 8)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 9)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 10)) + 0.22 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 11)) + 0.25 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 12)) + 0.8 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 13)) + 0.2 * max(0, 1 - abs(floor(resource(zy:hud/chrono_br) / 1000) - 14))"
       }
     ]
   }

@@ -8,12 +8,9 @@
     "text": "",
     "extra": [
       {
-        "text": "",
-        "font": "zy:ui",
+        "text": "\n\n\n\n\n\n\n\n\n",
+        "font": "zy:slice",
         "color": "white"
-      },
-      {
-        "text": "\n\n\n\n\n\n\n\n\n"
       },
       {
         "translate": "zy.power.hud.desc",

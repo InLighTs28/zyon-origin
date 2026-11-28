@@ -88,12 +88,19 @@ scoreboard objectives add zy.view dummy
 scoreboard objectives add zy.hpcd dummy
 scoreboard objectives add zy.hrdy dummy
 scoreboard objectives add zy.leave dummy
+scoreboard objectives add zy.qtle dummy
+scoreboard objectives add zy.qtlm dummy
+scoreboard objectives add zy.qtla dummy
+scoreboard objectives add zy.qringe dummy
+scoreboard objectives add zy.qringm dummy
+scoreboard objectives add zy.qringa dummy
 scoreboard objectives add zy.qplt dummy
 scoreboard objectives add zy.qplw dummy
 scoreboard objectives add zy.mprev dummy
 scoreboard objectives add zy.nage dummy
 scoreboard objectives add zy.nlast dummy
 scoreboard objectives add zy.conpg dummy
+scoreboard objectives add zy.conpt dummy
 scoreboard objectives add zy.use minecraft.used:minecraft.warped_fungus_on_a_stick
 scoreboard objectives add zy.qemit dummy
 scoreboard objectives add zy.pstep dummy
@@ -165,6 +172,8 @@ scoreboard players set #k20 zy.tmp 20
 scoreboard players set #20 zy.tmp 20
 scoreboard players set #60 zy.tmp 60
 scoreboard players set #k8 zy.tmp 8
+scoreboard players set #2 zy.tmp 2
+scoreboard players set #1m zy.tmp 1000000
 team add zy.ghost
 team modify zy.ghost nametagVisibility never
 team modify zy.ghost seeFriendlyInvisibles false
