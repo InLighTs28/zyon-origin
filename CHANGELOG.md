@@ -9,6 +9,9 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ## [Unreleased]
 
+### Notifications
+- **DP RP** Network messages now appear on a **sci-fi plate**: angled caps, accent bars, a node and a filled wedge, sized to each message. It opens with a wipe, a scan line runs across it, and it fades out. Its colour follows the kind of message (alert, warning, info, network, success).
+
 ### Origin screen
 - **DP RP** ZyoN has its own selection-screen skin (Origins 1.53+ `custom_gui`): navy circuit background, cyan frame with red nodes, cyan/violet name plate, scroll bar and threat icons. Only ZyoN's page changes; other origins and other packs are untouched.
 

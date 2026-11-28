@@ -89,6 +89,7 @@
     "zy:hud/frame",
     "zy:hud/alerts",
     "zy:hud/chrono",
+    "zy:hud/plate",
     "zy:hud/text",
     "zy:fx/ambient",
     "zy:aug/points",

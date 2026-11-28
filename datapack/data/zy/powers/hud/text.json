@@ -14,15 +14,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -36,15 +27,6 @@
                   "fallback": "NO SIGNAL · NOT A LIVING BEING",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -77,15 +59,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -99,15 +72,6 @@
                   "fallback": "OUT OF RANGE",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -140,15 +104,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -162,15 +117,6 @@
                   "fallback": "CORE DRAINED · ONLY SIPHON ANSWERS",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -203,15 +149,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -225,15 +162,6 @@
                   "fallback": "SEAL DORMANT · TIER TOO LOW",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -266,15 +194,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -288,15 +207,6 @@
                   "fallback": "INVALID TARGET · CANNOT SEAL YOURSELF WITH THIS",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -329,15 +239,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -351,15 +252,6 @@
                   "fallback": "FOREIGN NETWORK · CLAIMED BY ANOTHER ZYON",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -392,15 +284,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -414,15 +297,6 @@
                   "fallback": "SOURCE DEPLETED",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -455,15 +329,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -477,15 +342,6 @@
                   "fallback": "ALREADY LINKED",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -518,15 +374,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -540,15 +387,6 @@
                   "fallback": "SATURATED · NO SLOT LEFT ON THIS BEING",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -581,15 +419,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -603,15 +432,6 @@
                   "fallback": "SIPHON LIMIT · 2/2",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -644,15 +464,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -666,15 +477,6 @@
                   "fallback": "NETWORK FULL · EVERY SEAL IS ENGAGED",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -707,15 +509,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -729,15 +522,6 @@
                   "fallback": "NO LINK · THIS BEING CARRIES NONE OF YOUR SEALS",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -770,15 +554,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#7fe8ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#7fe8ff"
@@ -792,15 +567,6 @@
                   "fallback": "SEALS SHATTERED · PAYLOAD RELEASED",
                   "color": "#7fe8ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#7fe8ff"
                 }
               ]
             },
@@ -833,15 +599,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a8a8c0"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#a8a8c0"
@@ -855,15 +612,6 @@
                   "fallback": "NETWORK CLEARED",
                   "color": "#a8a8c0",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a8a8c0"
                 }
               ]
             },
@@ -896,15 +644,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -918,15 +657,6 @@
                   "fallback": "SIGNAL LOST · SEAL DORMANT, RETURN WITHIN 30 S",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -959,15 +689,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#7fe8ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#7fe8ff"
@@ -981,15 +702,6 @@
                   "fallback": "LINK RESTORED",
                   "color": "#7fe8ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#7fe8ff"
                 }
               ]
             },
@@ -1022,15 +734,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -1044,15 +747,6 @@
                   "fallback": "LINK COLLAPSED · BACKLASH",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -1085,15 +779,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a8a8c0"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#a8a8c0"
@@ -1107,15 +792,6 @@
                   "fallback": "SOURCE DEPLETED · SIPHON CLOSED",
                   "color": "#a8a8c0",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a8a8c0"
                 }
               ]
             },
@@ -1148,15 +824,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -1170,15 +837,6 @@
                   "fallback": "PULSE · TRANSFERS 100% · 5 S",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -1211,15 +869,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -1233,15 +882,6 @@
                   "fallback": "PULSE RECHARGING",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -1274,15 +914,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -1296,15 +927,6 @@
                   "fallback": "LOW FLUX · PULSE ABORTED",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -1337,15 +959,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -1359,15 +972,6 @@
                   "fallback": "PULSE LOCKED · TIER 5",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -1400,15 +1004,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e0a0ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#e0a0ff"
@@ -1422,15 +1017,6 @@
                   "fallback": "GREAT OATH ENGAGED",
                   "color": "#e0a0ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e0a0ff"
                 }
               ]
             },
@@ -1463,15 +1049,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e0a0ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#e0a0ff"
@@ -1485,15 +1062,6 @@
                   "fallback": "NETWORK BREACH · ALL SEALS RELEASED",
                   "color": "#e0a0ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e0a0ff"
                 }
               ]
             },
@@ -1526,15 +1094,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -1548,15 +1107,6 @@
                   "fallback": "⚠ OVERLOAD · NODE CRITICAL",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -1589,15 +1139,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a569f0"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#a569f0"
@@ -1611,15 +1152,6 @@
                   "fallback": "SEAL ▸ SIPHON",
                   "color": "#a569f0",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a569f0"
                 }
               ]
             },
@@ -1652,15 +1184,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a569f0"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#a569f0"
@@ -1674,15 +1197,6 @@
                   "fallback": "LINKED ▸ SIPHON",
                   "color": "#a569f0",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#a569f0"
                 }
               ]
             },
@@ -1715,15 +1229,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#f04048"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#f04048"
@@ -1737,15 +1242,6 @@
                   "fallback": "SEAL ▸ LIFE",
                   "color": "#f04048",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#f04048"
                 }
               ]
             },
@@ -1778,15 +1274,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#f04048"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#f04048"
@@ -1800,15 +1287,6 @@
                   "fallback": "LINKED ▸ LIFE",
                   "color": "#f04048",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#f04048"
                 }
               ]
             },
@@ -1841,15 +1319,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff9628"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff9628"
@@ -1863,15 +1332,6 @@
                   "fallback": "SEAL ▸ RELAY",
                   "color": "#ff9628",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff9628"
                 }
               ]
             },
@@ -1904,15 +1364,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff9628"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff9628"
@@ -1926,15 +1377,6 @@
                   "fallback": "LINKED ▸ RELAY",
                   "color": "#ff9628",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff9628"
                 }
               ]
             },
@@ -1967,15 +1409,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#409cff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#409cff"
@@ -1989,15 +1422,6 @@
                   "fallback": "SEAL ▸ MOMENTUM",
                   "color": "#409cff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#409cff"
                 }
               ]
             },
@@ -2030,15 +1454,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#409cff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#409cff"
@@ -2052,15 +1467,6 @@
                   "fallback": "LINKED ▸ MOMENTUM",
                   "color": "#409cff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#409cff"
                 }
               ]
             },
@@ -2093,15 +1499,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#60dc60"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#60dc60"
@@ -2115,15 +1512,6 @@
                   "fallback": "SEAL ▸ ALTERATION",
                   "color": "#60dc60",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#60dc60"
                 }
               ]
             },
@@ -2156,15 +1544,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#60dc60"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#60dc60"
@@ -2178,15 +1557,6 @@
                   "fallback": "LINKED ▸ ALTERATION",
                   "color": "#60dc60",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#60dc60"
                 }
               ]
             },
@@ -2219,15 +1589,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#dce4ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#dce4ff"
@@ -2241,15 +1602,6 @@
                   "fallback": "SEAL ▸ PERCEPTION: ERASE",
                   "color": "#dce4ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#dce4ff"
                 }
               ]
             },
@@ -2282,15 +1634,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#dce4ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#dce4ff"
@@ -2304,15 +1647,6 @@
                   "fallback": "LINKED ▸ PERCEPTION: ERASE",
                   "color": "#dce4ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#dce4ff"
                 }
               ]
             },
@@ -2345,15 +1679,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc838"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc838"
@@ -2367,15 +1692,6 @@
                   "fallback": "SEAL ▸ ESSENCE",
                   "color": "#ffc838",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc838"
                 }
               ]
             },
@@ -2408,15 +1724,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc838"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc838"
@@ -2430,15 +1737,6 @@
                   "fallback": "LINKED ▸ ESSENCE",
                   "color": "#ffc838",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc838"
                 }
               ]
             },
@@ -2471,15 +1769,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e850e8"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#e850e8"
@@ -2493,15 +1782,6 @@
                   "fallback": "SEAL ▸ ANCHOR",
                   "color": "#e850e8",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e850e8"
                 }
               ]
             },
@@ -2534,15 +1814,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e850e8"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#e850e8"
@@ -2556,15 +1827,6 @@
                   "fallback": "LINKED ▸ ANCHOR",
                   "color": "#e850e8",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#e850e8"
                 }
               ]
             },
@@ -2597,15 +1859,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#40e8e8"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#40e8e8"
@@ -2619,15 +1872,6 @@
                   "fallback": "SEAL ▸ PERCEPTION: REVEAL",
                   "color": "#40e8e8",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#40e8e8"
                 }
               ]
             },
@@ -2660,15 +1904,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#40e8e8"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#40e8e8"
@@ -2682,15 +1917,6 @@
                   "fallback": "LINKED ▸ PERCEPTION: REVEAL",
                   "color": "#40e8e8",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#40e8e8"
                 }
               ]
             },
@@ -2723,15 +1949,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#c896ff"
@@ -2745,15 +1962,6 @@
                   "fallback": "RESONANCE ▸ TIER 1 REACHED",
                   "color": "#c896ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
                 }
               ]
             },
@@ -2786,15 +1994,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#c896ff"
@@ -2808,15 +2007,6 @@
                   "fallback": "RESONANCE ▸ TIER 2 REACHED",
                   "color": "#c896ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
                 }
               ]
             },
@@ -2849,15 +2039,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#c896ff"
@@ -2871,15 +2052,6 @@
                   "fallback": "RESONANCE ▸ TIER 3 REACHED",
                   "color": "#c896ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
                 }
               ]
             },
@@ -2912,15 +2084,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#c896ff"
@@ -2934,15 +2097,6 @@
                   "fallback": "RESONANCE ▸ TIER 4 REACHED",
                   "color": "#c896ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
                 }
               ]
             },
@@ -2975,15 +2129,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#c896ff"
@@ -2997,15 +2142,6 @@
                   "fallback": "RESONANCE ▸ TIER 5 REACHED",
                   "color": "#c896ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
                 }
               ]
             },
@@ -3038,15 +2174,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#c896ff"
@@ -3060,15 +2187,6 @@
                   "fallback": "RESONANCE ▸ TIER 6 REACHED",
                   "color": "#c896ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
                 }
               ]
             },
@@ -3101,15 +2219,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#c896ff"
@@ -3123,15 +2232,6 @@
                   "fallback": "RESONANCE ▸ TIER 7 REACHED",
                   "color": "#c896ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#c896ff"
                 }
               ]
             },
@@ -3164,15 +2264,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#5ae6ff"
@@ -3186,15 +2277,6 @@
                   "fallback": "HAND CHARGED ▸ RIGHT-CLICK A BEING",
                   "color": "#5ae6ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
                 }
               ]
             },
@@ -3227,15 +2309,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -3249,15 +2322,6 @@
                   "fallback": "SHATTER CHARGED ▸ RIGHT-CLICK A BEARER",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -3290,15 +2354,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -3312,15 +2367,6 @@
                   "fallback": "CHARGE DISSIPATED",
                   "color": "#2c7d93",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
                 }
               ]
             },
@@ -3353,15 +2399,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -3375,15 +2412,6 @@
                   "fallback": "RESISTED ▸ MAGIC RESISTANCE",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -3416,15 +2444,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff9628"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff9628"
@@ -3438,15 +2457,6 @@
                   "fallback": "RELAY ONLINE",
                   "color": "#ff9628",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff9628"
                 }
               ]
             },
@@ -3479,15 +2489,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -3501,15 +2502,6 @@
                   "fallback": "+ AUGMENTATION POINTS",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -3542,15 +2534,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#5ae6ff"
@@ -3564,15 +2547,6 @@
                   "fallback": "SEAL REGENERATED",
                   "color": "#5ae6ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
                 }
               ]
             },
@@ -3605,15 +2579,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -3627,15 +2592,6 @@
                   "fallback": "UNSTABLE SEAL ▸ RIGHT-CLICK IT",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -3668,15 +2624,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -3690,15 +2637,6 @@
                   "fallback": "LINK SEVERED ▸ BACKLASH",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -3731,15 +2669,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -3753,15 +2682,6 @@
                   "fallback": "SIGNATURE DETECTED ▸ HOSTILE INBOUND",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -3794,15 +2714,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -3816,15 +2727,6 @@
                   "fallback": "CRITICAL CIRCUIT ▸ FEED NOW",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -3857,15 +2759,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -3879,15 +2772,6 @@
                   "fallback": "BLACKOUT ▸ NETWORK LOST",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -3920,15 +2804,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -3942,15 +2817,6 @@
                   "fallback": "DRIFT ▸ RESONANCE LEAKING",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -3983,15 +2849,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#5ae6ff"
@@ -4005,15 +2862,6 @@
                   "fallback": "OVERCLOCK ▸ TRANSFERS +20%",
                   "color": "#5ae6ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
                 }
               ]
             },
@@ -4046,15 +2894,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -4068,15 +2907,6 @@
                   "fallback": "SIGNAL SPIKE ▸ RIGHT-CLICK THE GOLD NODE",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -4109,15 +2939,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -4131,15 +2952,6 @@
                   "fallback": "OMEGA INTRUSION ▸ PURGE THE RED NODE",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -4172,15 +2984,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -4194,15 +2997,6 @@
                   "fallback": "SPIKE CAPTURED ▸ +RESONANCE +FLUX",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -4235,15 +3029,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#5ae6ff"
@@ -4257,15 +3042,6 @@
                   "fallback": "INTRUSION PURGED",
                   "color": "#5ae6ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
                 }
               ]
             },
@@ -4298,15 +3074,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -4320,15 +3087,6 @@
                   "fallback": "SPIKE LOST",
                   "color": "#2c7d93",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
                 }
               ]
             },
@@ -4361,15 +3119,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -4383,15 +3132,6 @@
                   "fallback": "INTRUSION SPREAD ▸ NODE BURNT",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -4424,15 +3164,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#5ae6ff"
@@ -4446,15 +3177,6 @@
                   "fallback": "PACT ONLINE ▸ NETWORK INITIALISED",
                   "color": "#5ae6ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
                 }
               ]
             },
@@ -4487,15 +3209,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5252"
@@ -4509,15 +3222,6 @@
                   "fallback": "CORE DOWN ▸ ALL LINKS PURGED",
                   "color": "#ff5252",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5252"
                 }
               ]
             },
@@ -4550,15 +3254,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -4572,15 +3267,6 @@
                   "fallback": "NO BEARER IN SIGHT ▸ RIGHT-CLICK ONE",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },
@@ -4613,15 +3299,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#5ae6ff"
@@ -4635,15 +3312,6 @@
                   "fallback": "OPERATOR MANUAL ▸ INVENTORY",
                   "color": "#5ae6ff",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
                 }
               ]
             },
@@ -5086,15 +3754,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -5106,15 +3765,6 @@
                 {
                   "text": "  1/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -5480,15 +4130,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -5500,15 +4141,6 @@
                 {
                   "text": "  2/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -5946,15 +4578,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -5966,15 +4589,6 @@
                 {
                   "text": "  1/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -6196,15 +4810,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -6216,15 +4821,6 @@
                 {
                   "text": "  2/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -6518,15 +5114,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -6538,15 +5125,6 @@
                 {
                   "text": "  1/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -6840,15 +5418,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -6860,15 +5429,6 @@
                 {
                   "text": "  2/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -7162,15 +5722,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -7182,15 +5733,6 @@
                 {
                   "text": "  1/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -7412,15 +5954,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -7432,15 +5965,6 @@
                 {
                   "text": "  2/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -7878,15 +6402,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -7898,15 +6413,6 @@
                 {
                   "text": "  1/4",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -8344,15 +6850,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -8364,15 +6861,6 @@
                 {
                   "text": "  2/4",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -8810,15 +7298,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -8830,15 +7309,6 @@
                 {
                   "text": "  3/4",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -9276,15 +7746,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -9296,15 +7757,6 @@
                 {
                   "text": "  4/4",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -9598,15 +8050,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -9618,15 +8061,6 @@
                 {
                   "text": "  1/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -10430,15 +8864,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#2c7d93"
@@ -10450,15 +8875,6 @@
                 {
                   "text": "  2/2",
                   "font": "zy:term",
-                  "color": "#2c7d93"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
                   "color": "#2c7d93"
                 }
               ]
@@ -10486,15 +8902,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -10508,15 +8915,6 @@
                   "fallback": "CHARGE YOUR HAND FIRST",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -10549,15 +8947,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -10571,15 +8960,6 @@
                   "fallback": "NO PACKET LEFT · RECHARGING",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -10612,15 +8992,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ff5a5a"
@@ -10634,15 +9005,6 @@
                   "fallback": "FLUX TOO LOW TO EMIT",
                   "color": "#ff5a5a",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ff5a5a"
                 }
               ]
             },
@@ -10675,15 +9037,6 @@
               "text": "",
               "extra": [
                 {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
                   "text": "",
                   "font": "zy:notif",
                   "color": "#ffc040"
@@ -10697,15 +9050,6 @@
                   "fallback": "PLAYER MUST CROUCH TO ACCEPT",
                   "color": "#ffc040",
                   "font": "zy:term"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
                 }
               ]
             },

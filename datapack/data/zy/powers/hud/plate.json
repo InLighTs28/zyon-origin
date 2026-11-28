@@ -1,0 +1,297 @@
+{
+  "type": "apoli:multiple",
+  "hidden": true,
+  "w": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 99999,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "t": {
+    "type": "apoli:resource",
+    "min": 0,
+    "max": 99999,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "draw": {
+    "type": "apoli:overlay",
+    "overlays": [
+      {
+        "texture": "zy:textures/gui/hud/plate/mid.png",
+        "draw_mode": "texture",
+        "draw_phase": "below_hud",
+        "hide_with_hud": true,
+        "visible_in_third_person": true,
+        "anchor": "top_center",
+        "x": 0,
+        "y": 20,
+        "width": "((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5))",
+        "height": 17,
+        "u": 0,
+        "v": 0,
+        "region_width": 1,
+        "region_height": 17,
+        "texture_width": 1,
+        "texture_height": 17,
+        "strength": "(min(1, (resource(zy:hud/plate_t) - 100 * floor(resource(zy:hud/plate_t) / 100)) / 6) * (0.6 + 0.4 * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 3)))",
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.68 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "green": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.76 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "blue": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.26 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.92 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.96 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "condition": {
+          "type": "apoli:and",
+          "conditions": [
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/view",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_t",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_w",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      },
+      {
+        "texture": "zy:textures/gui/hud/plate/left.png",
+        "draw_mode": "texture",
+        "draw_phase": "below_hud",
+        "hide_with_hud": true,
+        "visible_in_third_person": true,
+        "anchor": "top_center",
+        "x": "-(((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5))) / 2 - 8",
+        "y": 20,
+        "width": 16,
+        "height": 17,
+        "u": 0,
+        "v": 0,
+        "region_width": 16,
+        "region_height": 17,
+        "texture_width": 16,
+        "texture_height": 17,
+        "strength": "(min(1, (resource(zy:hud/plate_t) - 100 * floor(resource(zy:hud/plate_t) / 100)) / 6) * (0.6 + 0.4 * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 3)))",
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.68 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "green": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.76 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "blue": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.26 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.92 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.96 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "condition": {
+          "type": "apoli:and",
+          "conditions": [
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/view",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_t",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_w",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      },
+      {
+        "texture": "zy:textures/gui/hud/plate/right.png",
+        "draw_mode": "texture",
+        "draw_phase": "below_hud",
+        "hide_with_hud": true,
+        "visible_in_third_person": true,
+        "anchor": "top_center",
+        "x": "(((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5))) / 2 + 8",
+        "y": 20,
+        "width": 16,
+        "height": 17,
+        "u": 0,
+        "v": 0,
+        "region_width": 16,
+        "region_height": 17,
+        "texture_width": 16,
+        "texture_height": 17,
+        "strength": "(min(1, (resource(zy:hud/plate_t) - 100 * floor(resource(zy:hud/plate_t) / 100)) / 6) * (0.6 + 0.4 * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 3)))",
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.68 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "green": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.76 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "blue": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.26 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.92 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.96 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "condition": {
+          "type": "apoli:and",
+          "conditions": [
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/view",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_t",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_w",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      },
+      {
+        "texture": "zy:textures/gui/hud/plate/accent.png",
+        "draw_mode": "texture",
+        "draw_phase": "below_hud",
+        "hide_with_hud": true,
+        "visible_in_third_person": true,
+        "anchor": "top_center",
+        "x": "-(((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5))) / 4",
+        "y": 18,
+        "width": 24,
+        "height": 3,
+        "u": 0,
+        "v": 0,
+        "region_width": 24,
+        "region_height": 3,
+        "texture_width": 24,
+        "texture_height": 3,
+        "strength": "(min(1, (resource(zy:hud/plate_t) - 100 * floor(resource(zy:hud/plate_t) / 100)) / 6) * (0.6 + 0.4 * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 3))) * min(1, max(0, (((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5)) - 70) / 10))",
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.68 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "green": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.76 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "blue": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.26 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.92 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.96 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "condition": {
+          "type": "apoli:and",
+          "conditions": [
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/view",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_t",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_w",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      },
+      {
+        "texture": "zy:textures/gui/hud/plate/accent.png",
+        "draw_mode": "texture",
+        "draw_phase": "below_hud",
+        "hide_with_hud": true,
+        "visible_in_third_person": true,
+        "anchor": "top_center",
+        "x": "(((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5))) / 4",
+        "y": 36,
+        "width": 24,
+        "height": 3,
+        "u": 0,
+        "v": 0,
+        "region_width": 24,
+        "region_height": 3,
+        "texture_width": 24,
+        "texture_height": 3,
+        "strength": "(min(1, (resource(zy:hud/plate_t) - 100 * floor(resource(zy:hud/plate_t) / 100)) / 6) * (0.6 + 0.4 * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 3))) * min(1, max(0, (((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5)) - 70) / 10))",
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.68 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "green": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.76 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "blue": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.26 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.92 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.96 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "condition": {
+          "type": "apoli:and",
+          "conditions": [
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/view",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_t",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_w",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      },
+      {
+        "texture": "zy:textures/gui/hud/plate/scan.png",
+        "draw_mode": "texture",
+        "draw_phase": "below_hud",
+        "hide_with_hud": true,
+        "visible_in_third_person": true,
+        "anchor": "top_center",
+        "x": "-(((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5))) / 2 + mod(floor(resource(zy:hud/plate_t) / 100) * 7, max(1, ((resource(zy:hud/plate_w) - 1000 * floor(resource(zy:hud/plate_w) / 1000)) * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 5))))",
+        "y": 20,
+        "width": 2,
+        "height": 17,
+        "u": 0,
+        "v": 0,
+        "region_width": 2,
+        "region_height": 17,
+        "texture_width": 2,
+        "texture_height": 17,
+        "strength": "(min(1, (resource(zy:hud/plate_t) - 100 * floor(resource(zy:hud/plate_t) / 100)) / 6) * (0.6 + 0.4 * min(1, (floor(resource(zy:hud/plate_t) / 100) + 1) / 3))) * 0.9 * max(0, 1 - floor(resource(zy:hud/plate_t) / 100) / 30)",
+        "red": "1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 1.0 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.68 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.4 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "green": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.76 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.88 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "blue": "0.36 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 0)) + 0.26 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 1)) + 0.92 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 2)) + 0.96 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 3)) + 0.45 * max(0, 1 - abs(floor(resource(zy:hud/plate_w) / 1000) - 4))",
+        "condition": {
+          "type": "apoli:and",
+          "conditions": [
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/view",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_t",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "apoli:resource",
+              "resource": "zy:hud/plate_w",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
