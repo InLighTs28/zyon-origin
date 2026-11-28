@@ -15,7 +15,7 @@ execute if score @a[tag=zy.cur,limit=1] zy.p1 matches 0 if score @a[tag=zy.cur,l
 execute if score @a[tag=zy.cur,limit=1] zy.p1 matches 1 if score @a[tag=zy.cur,limit=1] zy.food matches 14.. run return 0
 execute if score @a[tag=zy.cur,limit=1] zy.p1 matches 2 if score @a[tag=zy.cur,limit=1] zy.food matches 18.. run return 0
 execute if score @a[tag=zy.cur,limit=1] zy.p1 matches 3 if score @a[tag=zy.cur,limit=1] zy.food matches 20.. run return 0
-scoreboard players operation #k zy.tmp = @a[tag=zy.cur,limit=1] zy.p0
+scoreboard players operation #k zy.tmp = @s zy.lin
 scoreboard players operation #g zy.tmp *= #k zy.tmp
 scoreboard players set #k zy.tmp 4
 scoreboard players operation #g zy.tmp /= #k zy.tmp

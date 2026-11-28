@@ -599,5 +599,10 @@
   "zy.con.seal.anchor": "ANCRE",
   "zy.con.seal.reveal": "RÉVÉLATION",
   "zy.con.seal.net": "RÉSEAU",
-  "zy.gui.impact": "Menace"
+  "zy.gui.impact": "Menace",
+  "zy.link.in": " ENTRÉE ",
+  "zy.link.out": " SORTIE ",
+  "zy.link.hint": "MOLETTE : ENTRÉE · ACCROUPI+MOLETTE : SORTIE",
+  "zy.link.fixed": " PAS DE CANAL · VOIR LA CONSOLE",
+  "zy.badge.network.duplex": "§b§lLIENS · FULL DUPLEX\n§fChaque porteur a ses deux canaux :\n§b ENTRÉE §8→ §7ce qu'il envoie dans ton réseau (drain, blessures, effets, stats)\n§6 SORTIE §8→ §7ce que ton réseau lui envoie (blessures, effets, attraction, effacement, révélation)\n§fMaintiens V et regarde un porteur §8→ §7sa carte de lien\n§fMolette §8→ §7ENTRÉE · §fAccroupi + molette §8→ §7SORTIE (0 à 4)\n§8Les deux à 0 : le lien est en pause (plus d'impulsions)."
 }

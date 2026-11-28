@@ -599,5 +599,10 @@
   "zy.con.seal.anchor": "ANCHOR",
   "zy.con.seal.reveal": "REVEAL",
   "zy.con.seal.net": "NETWORK",
-  "zy.gui.impact": "Threat"
+  "zy.gui.impact": "Threat",
+  "zy.link.in": " IN ",
+  "zy.link.out": " OUT ",
+  "zy.link.hint": "WHEEL: IN · SNEAK+WHEEL: OUT",
+  "zy.link.fixed": " NO CHANNEL · USE THE CONSOLE",
+  "zy.badge.network.duplex": "§b§lLINKS · FULL DUPLEX\n§fEvery bearer has its own two channels:\n§b IN §8→ §7what it sends into your network (drain, wounds, effects, stats)\n§6 OUT §8→ §7what your network sends to it (wounds, effects, pull, erase, reveal)\n§fHold V and look at a bearer §8→ §7its link card\n§fWheel §8→ §7IN · §fSneak + wheel §8→ §7OUT (0 to 4)\n§8Both at 0: the link is paused (pulses stop)."
 }

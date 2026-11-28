@@ -18,5 +18,6 @@ scoreboard players remove @s[scores={zy.esskeep=1..}] zy.esskeep 1
 function zy:hud/chrono
 function zy:hud/plate
 function zy:network/flow
+function zy:link/aim
 function zy:emitter/tick
 function zy:core/end

@@ -10027,11 +10027,1104 @@
                 }
               ]
             }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#a569f0"
+                },
+                {
+                  "translate": "zy.hud.dial.siphon",
+                  "fallback": "SIPHON",
+                  "font": "zy:term",
+                  "color": "#a569f0"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 0
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#f04048"
+                },
+                {
+                  "translate": "zy.hud.dial.life",
+                  "fallback": "LIFE",
+                  "font": "zy:term",
+                  "color": "#f04048"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#ff9628"
+                },
+                {
+                  "translate": "zy.hud.dial.relay",
+                  "fallback": "RELAY",
+                  "font": "zy:term",
+                  "color": "#ff9628"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 2
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#409cff"
+                },
+                {
+                  "translate": "zy.hud.dial.momentum",
+                  "fallback": "MOMENTUM",
+                  "font": "zy:term",
+                  "color": "#409cff"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 3
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#60dc60"
+                },
+                {
+                  "translate": "zy.hud.dial.alteration",
+                  "fallback": "ALTERATION",
+                  "font": "zy:term",
+                  "color": "#60dc60"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 4
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#dce4ff"
+                },
+                {
+                  "translate": "zy.hud.dial.erase",
+                  "fallback": "ERASE",
+                  "font": "zy:term",
+                  "color": "#dce4ff"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 5
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#ffc838"
+                },
+                {
+                  "translate": "zy.hud.dial.essence",
+                  "fallback": "ESSENCE",
+                  "font": "zy:term",
+                  "color": "#ffc838"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 6
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#e850e8"
+                },
+                {
+                  "translate": "zy.hud.dial.anchor",
+                  "fallback": "ANCHOR",
+                  "font": "zy:term",
+                  "color": "#e850e8"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 7
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "◆ ",
+                  "font": "zy:term",
+                  "color": "#40e8e8"
+                },
+                {
+                  "translate": "zy.hud.dial.reveal",
+                  "fallback": "REVEAL",
+                  "font": "zy:term",
+                  "color": "#40e8e8"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lct",
+                  "comparison": "==",
+                  "compare_to": 8
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.in",
+                  "fallback": " IN ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▱▱▱▱",
+                  "font": "zy:term",
+                  "color": "#5ae6ff"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lci",
+                  "comparison": "==",
+                  "compare_to": 0
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 0
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.in",
+                  "fallback": " IN ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▱▱▱",
+                  "font": "zy:term",
+                  "color": "#5ae6ff"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lci",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 0
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.in",
+                  "fallback": " IN ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▰▱▱",
+                  "font": "zy:term",
+                  "color": "#5ae6ff"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lci",
+                  "comparison": "==",
+                  "compare_to": 2
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 0
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.in",
+                  "fallback": " IN ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▰▰▱",
+                  "font": "zy:term",
+                  "color": "#5ae6ff"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lci",
+                  "comparison": "==",
+                  "compare_to": 3
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 0
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.in",
+                  "fallback": " IN ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▰▰▰",
+                  "font": "zy:term",
+                  "color": "#5ae6ff"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lci",
+                  "comparison": "==",
+                  "compare_to": 4
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 0
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.out",
+                  "fallback": " OUT ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▱▱▱▱",
+                  "font": "zy:term",
+                  "color": "#ffc040"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lco",
+                  "comparison": "==",
+                  "compare_to": 0
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 3
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 5
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.out",
+                  "fallback": " OUT ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▱▱▱",
+                  "font": "zy:term",
+                  "color": "#ffc040"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lco",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 3
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 5
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.out",
+                  "fallback": " OUT ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▰▱▱",
+                  "font": "zy:term",
+                  "color": "#ffc040"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lco",
+                  "comparison": "==",
+                  "compare_to": 2
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 3
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 5
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.out",
+                  "fallback": " OUT ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▰▰▱",
+                  "font": "zy:term",
+                  "color": "#ffc040"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lco",
+                  "comparison": "==",
+                  "compare_to": 3
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 3
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 5
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "translate": "zy.link.out",
+                  "fallback": " OUT ",
+                  "font": "zy:term",
+                  "color": "#9aa4b8"
+                },
+                {
+                  "text": "▰▰▰▰",
+                  "font": "zy:term",
+                  "color": "#ffc040"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lco",
+                  "comparison": "==",
+                  "compare_to": 4
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 3
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 5
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "translate": "zy.link.fixed",
+              "fallback": " NO CHANNEL · USE THE CONSOLE",
+              "font": "zy:term",
+              "color": "#5a6478"
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 2
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 7
+                    }
+                  ]
+                }
+              ]
+            }
           }
         ],
         "fadein": 0,
         "duration": 6,
         "fadeout": 4
+      },
+      {
+        "type": "apoli:text",
+        "bar": "actionbar",
+        "text": [
+          {
+            "text": {
+              "translate": "zy.link.hint",
+              "fallback": "WHEEL: IN · SNEAK+WHEEL: OUT",
+              "font": "zy:term",
+              "color": "#7a8498"
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.lcard",
+                  "comparison": "==",
+                  "compare_to": 1
+                },
+                {
+                  "type": "apoli:or",
+                  "conditions": [
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 0
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 1
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 3
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 4
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 5
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 6
+                    },
+                    {
+                      "type": "apoli:scoreboard",
+                      "objective": "zy.lct",
+                      "comparison": "==",
+                      "compare_to": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
       }
     ]
   }

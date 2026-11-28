@@ -88,6 +88,12 @@ scoreboard objectives add zy.view dummy
 scoreboard objectives add zy.hpcd dummy
 scoreboard objectives add zy.hrdy dummy
 scoreboard objectives add zy.leave dummy
+scoreboard objectives add zy.lco dummy
+scoreboard objectives add zy.lci dummy
+scoreboard objectives add zy.lct dummy
+scoreboard objectives add zy.lcard dummy
+scoreboard objectives add zy.lout dummy
+scoreboard objectives add zy.lin dummy
 scoreboard objectives add zy.qtle dummy
 scoreboard objectives add zy.qtlm dummy
 scoreboard objectives add zy.qtla dummy

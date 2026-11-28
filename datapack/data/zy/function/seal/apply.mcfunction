@@ -15,3 +15,5 @@ execute if score @a[tag=zy.cur,limit=1] zy.sel matches 7 run function zy:seal/ap
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 8 run function zy:seal/apply/reveal
 function zy:seal/stack
 function zy:ring/add
+execute as @e[tag=zy.tgt,limit=1] unless score @s zy.lin matches 0.. run scoreboard players set @s zy.lin 4
+execute as @e[tag=zy.tgt,limit=1] unless score @s zy.lout matches 0.. run scoreboard players set @s zy.lout 4

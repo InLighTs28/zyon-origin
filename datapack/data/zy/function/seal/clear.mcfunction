@@ -23,3 +23,5 @@ tag @s remove zy.evspike
 tag @s remove zy.evintr
 scoreboard players reset @s zy.evt
 scoreboard players reset @s zy.integ
+scoreboard players reset @s zy.lin
+scoreboard players reset @s zy.lout

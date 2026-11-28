@@ -2,7 +2,7 @@ tag @s add zy.src
 scoreboard players operation #d zy.tmp = @s zy.dmg
 scoreboard players operation #d zy.tmp *= #rate zy.tmp
 scoreboard players operation #d zy.tmp /= #100 zy.tmp
-scoreboard players operation #k zy.tmp = @a[tag=zy.cur,limit=1] zy.p2
+scoreboard players operation #k zy.tmp = @s zy.lin
 scoreboard players operation #d zy.tmp *= #k zy.tmp
 scoreboard players set #k zy.tmp 4
 scoreboard players operation #d zy.tmp /= #k zy.tmp

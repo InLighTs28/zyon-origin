@@ -1,3 +1,4 @@
+execute if entity @e[tag=zy.lsel,limit=1] run return run function zy:link/down
 execute unless score @s zy.con matches 1 run return 0
 scoreboard players operation #pn zy.tmp = @s zy.pcur
 execute if score @s zy.pcur matches 0 run scoreboard players set #pn zy.tmp 1

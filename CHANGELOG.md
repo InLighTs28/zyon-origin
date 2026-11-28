@@ -9,6 +9,12 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ## [Unreleased]
 
+### Full-duplex links
+- **DP** Every bearer now has its **own two channels**: IN (what it sends into your network: drain, wounds, effects, stats) and OUT (what your network sends to it: wounds, effects, pull, erase, reveal), each from 0 to 4.
+- **DP** Hold **V** and look at a bearer: a link card appears under the crosshair. **Wheel** sets IN, **sneak + wheel** sets OUT. Both at 0 pauses the link.
+- **DP** Cable pulses follow the channels: they flow toward you, away from you, or both ways, grow with the level, and stop when the link is paused.
+- **DP** The old global settings "Siphon flow" and "Life share" are replaced by the per-link channels; Erase and Reveal can now be paused per bearer.
+
 ### SFX update
 - **RP** Every sound replaced: interface blips, laser shots, impacts, alarms, a space drone and a plasma flyby, cut and remixed from a set of sci-fi recordings (see `sounds/CREDITS.txt`). Still mono, so they are heard from where they happen.
 
