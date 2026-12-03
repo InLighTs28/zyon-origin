@@ -7,7 +7,7 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
-## [Unreleased]
+## [1.0.0-beta.2] - 2026-12-03 · *Full Duplex*
 
 ### Full-duplex links
 - **DP** Every bearer now has its **own two channels**: IN (what it sends into your network: drain, wounds, effects, stats) and OUT (what your network sends to it: wounds, effects, pull, erase, reveal), each from 0 to 4.
