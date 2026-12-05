@@ -2011,7 +2011,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/info.png",
       "text": {
         "translate": "zy.badge.place.rules",
-        "fallback": "§d§lRULES\n§fAlready sealed §8→ §7regenerated\n§fMagic Resistance §8→ §7may reject (½ MR)\n§fOn yourself §8→ §7Life, Alteration, Erase"
+        "fallback": "§d§lRULES\n§fAlready sealed §8→ §7regenerated\n§fMagic resistance §8→ §7may reject (½ MR)\n§fOn yourself §8→ §7Life, Alteration, Perception, Transfusion, Anchor"
       }
     }
   ]

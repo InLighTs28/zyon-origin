@@ -24,7 +24,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/star.png",
       "text": {
         "translate": "zy.badge.sync.upkeep",
-        "fallback": "§c§lUPKEEP\n§fSeal wear §8→ §72 min\n§fRight-click the bearer §8→ §7regenerated\n§fEvery 20-35 s §8→ §7network event\n§f§6● Spike §8→ §7right-click it: bonus\n§f§c● Intrusion §8(T3+) §8→ §7right-click within 10 s"
+        "fallback": "§c§lUPKEEP\n§fSeal wear §8→ §72 min\n§fRight-click the bearer §8→ §7regenerated\n§fEvery 1-2 days §8→ §7network event\n§f§6● Spike §8→ §7right-click it: bonus\n§f§5● Drift §8(T1) §8→ §7stay within 6 blocks\n§f§c● Intrusion §8(T3) §8→ §7right-click within 10 s\n§f§b● Echo §8(T4) §8→ §7Emitter packet\n§f§d● Cascade §8(T6) §8→ §7both nodes within 15 s"
       }
     }
   ]

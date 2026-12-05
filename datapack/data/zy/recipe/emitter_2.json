@@ -17,8 +17,8 @@
       "minecraft:item_name": "{\"translate\": \"zy.item.emitter.2\", \"fallback\": \"Link Emitter Mk II\"}",
       "minecraft:lore": [
         "{\"translate\": \"zy.item.emitter.2.l1\", \"fallback\": \"Gold frame · 3 packets · 8 blocks · recharge 8 s\", \"color\": \"aqua\", \"italic\": false}",
-        "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand · ZyoN only · deals no damage\", \"color\": \"gray\", \"italic\": false}",
-        "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Charge your hand, then right-click the air: the armed seal flies.\", \"color\": \"dark_gray\", \"italic\": false}"
+        "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand: launcher · Main hand: tuner · ZyoN only\", \"color\": \"gray\", \"italic\": false}",
+        "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Main hand: aim at a bearer, sneak + wheel = dose, right-click = next gauge.\", \"color\": \"dark_gray\", \"italic\": false}"
       ],
       "minecraft:rarity": "uncommon",
       "minecraft:enchantment_glint_override": false

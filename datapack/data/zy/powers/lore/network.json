@@ -15,7 +15,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/active.png",
       "text": {
         "translate": "zy.badge.network.duplex",
-        "fallback": "§b§lLINKS · FULL DUPLEX\n§fEvery bearer has its own two channels:\n§b IN §8→ §7what it sends into your network (drain, wounds, effects, stats)\n§6 OUT §8→ §7what your network sends to it (wounds, effects, pull, erase, reveal)\n§fHold V and look at a bearer §8→ §7its link card\n§fWheel §8→ §7IN · §fSneak + wheel §8→ §7OUT (0 to 4)\n§8Both at 0: the link is paused (pulses stop)."
+        "fallback": "§b§lLINKS · IN / OUT\n§fEach seal has its own two gauges, set with the Link Emitter in the main hand:\n§b IN §8→ §7what the bearer sends into your network (drain, wounds, effects, speed, stats)\n§6 OUT §8→ §7what your network sends to it (wounds, effects, pull, erase, reveal)\n§fEach gauge §8→ §70 · 25 · 50 · 75 · 100 %\n§8Two seals on one being are tuned apart. Siphon and Transfusion only have IN; Perception only OUT (on / off)."
       }
     },
     {
@@ -42,7 +42,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/info.png",
       "text": {
         "translate": "zy.badge.network.mp",
-        "fallback": "§a§lMULTIPLAYER\n§fSealing another player §8→ §7they must be crouching (consent)\n§fSealed player §8→ §7crouch 4 s to break free\n§fServer PvP §8→ §7an op runs /function zy:admin/pvp_on\n§fSiphon §8→ §7each being can be drained once, then rests 3 min"
+        "fallback": "§a§lMULTIPLAYER\n§fSealing another player §8→ §7they get a pact request in chat §a[ACCEPT] §c[REFUSE]§7; once accepted you can seal them freely\n§fSealed player §8→ §7§e[BREAK PACT]§7 in chat or /trigger zy.ok set -1, anytime\n§fServer PvP §8→ §7an op runs /function zy:admin/pvp_on (no pact, seals hold until they fade)\n§fSiphon §8→ §7each being can be drained once, then rests 3 min"
       }
     }
   ]

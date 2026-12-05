@@ -1,6 +1,6 @@
 scoreboard players operation #v zy.tmp = @s zy.acc
-scoreboard players set #k zy.tmp 5
-execute if score @a[tag=zy.cur,limit=1] zy.tier matches 6.. run scoreboard players set #k zy.tmp 10
+scoreboard players set #k zy.tmp 3
+execute if score @a[tag=zy.cur,limit=1] zy.tier matches 6.. run scoreboard players set #k zy.tmp 6
 scoreboard players operation #v zy.tmp *= #k zy.tmp
 execute if score #v zy.tmp matches ..0 run return 0
 function zy:util/dec

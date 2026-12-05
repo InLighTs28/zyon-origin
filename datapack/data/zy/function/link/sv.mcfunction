@@ -1,0 +1,11 @@
+# as the bearer in sight: write the tuner's scratch back into the seal shown (#lt)
+execute if score #lt zy.tmp matches 0 run scoreboard players operation @s zy.i0 = @s zy.lin
+execute if score #lt zy.tmp matches 1 run scoreboard players operation @s zy.i1 = @s zy.lin
+execute if score #lt zy.tmp matches 1 run scoreboard players operation @s zy.o1 = @s zy.lout
+execute if score #lt zy.tmp matches 3 run scoreboard players operation @s zy.i3 = @s zy.lin
+execute if score #lt zy.tmp matches 3 run scoreboard players operation @s zy.o3 = @s zy.lout
+execute if score #lt zy.tmp matches 4 run scoreboard players operation @s zy.i4 = @s zy.lin
+execute if score #lt zy.tmp matches 4 run scoreboard players operation @s zy.o4 = @s zy.lout
+execute if score #lt zy.tmp matches 5 run scoreboard players operation @s zy.o5 = @s zy.lout
+execute if score #lt zy.tmp matches 8 run scoreboard players operation @s zy.o5 = @s zy.lout
+execute if score #lt zy.tmp matches 6 run scoreboard players operation @s zy.i6 = @s zy.lin

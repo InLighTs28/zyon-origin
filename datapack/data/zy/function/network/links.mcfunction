@@ -15,6 +15,9 @@ scoreboard players set #k zy.tmp 4
 scoreboard players operation #r2 zy.tmp /= #k zy.tmp
 execute if score #r2 zy.tmp < @s zy.range run scoreboard players operation #r2 zy.tmp = @s zy.range
 execute store result storage zy:m r.r2 int 1 run scoreboard players get #r2 zy.tmp
+scoreboard players operation @s zy.rr2 = #r2 zy.tmp
+scoreboard players operation @s zy.rr2 = #r2 zy.tmp
+scoreboard players operation @s zy.rr2 = #r2 zy.tmp
 function zy:network/spread with storage zy:m r
 function zy:network/spread with storage zy:m r
 function zy:network/spread with storage zy:m r

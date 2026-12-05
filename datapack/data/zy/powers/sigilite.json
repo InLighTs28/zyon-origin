@@ -15,7 +15,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/info.png",
       "text": {
         "translate": "zy.badge.sigilite",
-        "fallback": "§d§lSIGILITE\n§fDeepslate ore §8→ §78 % shard (modded deepslate ores too)\n§fAmethyst cluster §8→ §78 %\n§fAncient debris §8→ §71 shard, 50 % a second\n§fUse §8→ §7crafts and upgrades the Link Emitter"
+        "fallback": "§d§lSIGILITE\n§fDeepslate ore §8→ §78 % shard (modded deepslate ores too)\n§fAmethyst cluster §8→ §73 %\n§fAncient debris §8→ §71 shard, 50 % a second\n§fSilk Touch §8→ §7no shard (the ore keeps its memory)\n§fUse §8→ §7crafts and upgrades the Link Emitter"
       }
     }
   ],

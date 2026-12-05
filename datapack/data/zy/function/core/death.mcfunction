@@ -16,7 +16,7 @@ scoreboard players set @s zy.con 0
 scoreboard players set @s zy.chold 0
 scoreboard players set @s zy.mode 0
 scoreboard players set @s zy.evt 0
-scoreboard players set @s zy.evcd 25
+execute store result score @s zy.evcd run random value 1200..2400
 scoreboard players set @s zy.sync 0
 scoreboard players set @s zy.idle 0
 scoreboard players set @s zy.crit 0
@@ -29,3 +29,4 @@ function zy:hud/update
 tag @s add zy.cur
 function zy:msg/purged
 tag @s remove zy.cur
+execute store result score @s zy.sigt run random value 90..150

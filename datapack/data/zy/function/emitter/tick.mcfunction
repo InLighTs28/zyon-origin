@@ -1,5 +1,8 @@
 # per ZyoN player, every tick (core/tick)
 function zy:emitter/tier
+# main hand = tuner: right-click picks the gauge, never throws
+execute if score @s zy.mtier matches 1.. if score @s zy.use matches 1.. run function zy:tune/click
+execute if score @s zy.mtier matches 1.. run scoreboard players set @s zy.use 0
 execute if score @s zy.etier matches 0 run return run function zy:emitter/none
 execute if score @s zy.etier matches 1 run scoreboard players set #emax zy.tmp 2
 execute if score @s zy.etier matches 1 run scoreboard players set #erec zy.tmp 200

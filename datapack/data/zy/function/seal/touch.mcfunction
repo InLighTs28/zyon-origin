@@ -4,6 +4,8 @@ scoreboard players set #evdone zy.tmp 0
 tag @s add zy.cur
 execute if entity @e[tag=zy.tgt,tag=zy.evintr,limit=1] run function zy:ev/intr_ok
 execute if entity @e[tag=zy.tgt,tag=zy.evspike,limit=1] if score @s zy.cmode matches 1 run function zy:ev/spike_ok
+execute if entity @e[tag=zy.tgt,tag=zy.evecho,limit=1] if entity @s[tag=zy.viapkt] run function zy:ev/echo_ok
+execute if entity @e[tag=zy.tgt,tag=zy.evcasc,limit=1] run function zy:ev/casc_hit
 tag @s remove zy.cur
 execute if score #evdone zy.tmp matches 1 run scoreboard players set @s zy.cmode 0
 execute if score @s zy.cmode matches 1 run function zy:seal/place

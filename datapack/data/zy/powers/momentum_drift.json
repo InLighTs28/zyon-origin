@@ -1,0 +1,98 @@
+{
+  "type": "apoli:action_over_time",
+  "hidden": true,
+  "interval": 10,
+  "entity_action": {
+    "type": "apoli:and",
+    "actions": [
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mp1,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.01,
+          "z": -0.0875
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mp2,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.02,
+          "z": -0.175
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mp3,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.03,
+          "z": -0.2625
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mp4,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.04,
+          "z": -0.35
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mq1,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.01,
+          "z": 0.0875
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mq2,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.02,
+          "z": 0.175
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mq3,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.03,
+          "z": 0.2625
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@a[tag=zy.mq4,distance=..48]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "position",
+          "x": 0,
+          "y": 0.04,
+          "z": 0.35
+        }
+      }
+    ]
+  }
+}

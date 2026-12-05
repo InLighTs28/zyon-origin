@@ -77,6 +77,7 @@ scoreboard objectives add zy.spreset dummy
 scoreboard objectives add zy.sync dummy
 scoreboard objectives add zy.integ dummy
 scoreboard objectives add zy.evt dummy
+scoreboard objectives add zy.evp dummy
 scoreboard objectives add zy.evcd dummy
 scoreboard objectives add zy.crit dummy
 scoreboard objectives add zy.sigt dummy
@@ -88,12 +89,53 @@ scoreboard objectives add zy.view dummy
 scoreboard objectives add zy.hpcd dummy
 scoreboard objectives add zy.hrdy dummy
 scoreboard objectives add zy.leave dummy
+scoreboard objectives add zy.rr2 dummy
+scoreboard objectives add zy.lheal dummy
+scoreboard objectives add zy.sling dummy
+scoreboard objectives add zy.pid dummy
+scoreboard objectives add zy.reqt dummy
+scoreboard objectives add zy.req dummy
+scoreboard objectives add zy.trust dummy
+scoreboard objectives add zy.lb0 dummy
+scoreboard objectives add zy.lb1 dummy
+scoreboard objectives add zy.lb2 dummy
+scoreboard objectives add zy.la0 dummy
+scoreboard objectives add zy.la1 dummy
+scoreboard objectives add zy.la2 dummy
+scoreboard objectives add zy.lop dummy
+scoreboard objectives add zy.lmd dummy
+scoreboard objectives add zy.lsn dummy
+scoreboard objectives add zy.lsi dummy
+scoreboard objectives add zy.lpu dummy
+scoreboard objectives add zy.lpk dummy
+scoreboard objectives add zy.qtune dummy
+scoreboard objectives add zy.tmode dummy
+scoreboard objectives add zy.tch dummy
+scoreboard objectives add zy.tout dummy
+scoreboard objectives add zy.tin dummy
+scoreboard objectives add zy.tsel dummy
+scoreboard objectives add zy.mtier dummy
 scoreboard objectives add zy.lco dummy
 scoreboard objectives add zy.lci dummy
 scoreboard objectives add zy.lct dummy
 scoreboard objectives add zy.lcard dummy
 scoreboard objectives add zy.lout dummy
 scoreboard objectives add zy.lin dummy
+scoreboard objectives add zy.ovf dummy
+scoreboard objectives add zy.mgp dummy
+scoreboard objectives add zy.mg dummy
+scoreboard objectives add zy.xg dummy
+scoreboard objectives add zy.xs dummy
+scoreboard objectives add zy.mm dummy
+scoreboard objectives add zy.i6 dummy
+scoreboard objectives add zy.o5 dummy
+scoreboard objectives add zy.o4 dummy
+scoreboard objectives add zy.i4 dummy
+scoreboard objectives add zy.o3 dummy
+scoreboard objectives add zy.i3 dummy
+scoreboard objectives add zy.o1 dummy
+scoreboard objectives add zy.i1 dummy
+scoreboard objectives add zy.i0 dummy
 scoreboard objectives add zy.qtle dummy
 scoreboard objectives add zy.qtlm dummy
 scoreboard objectives add zy.qtla dummy
@@ -140,10 +182,6 @@ scoreboard objectives add zy.p4 dummy
 scoreboard objectives add zy.p5 dummy
 scoreboard objectives add zy.p6 dummy
 scoreboard objectives add zy.p7 dummy
-scoreboard objectives add zy.p8 dummy
-scoreboard objectives add zy.p9 dummy
-scoreboard objectives add zy.p10 dummy
-scoreboard objectives add zy.p11 dummy
 scoreboard objectives add zy.p12 dummy
 scoreboard objectives add zy.p13 dummy
 scoreboard objectives add zy.p14 dummy
@@ -166,6 +204,7 @@ scoreboard objectives add zy.a13 dummy
 scoreboard objectives add zy.a14 dummy
 scoreboard objectives add zy.death deathCount
 scoreboard objectives add zy.cfg trigger
+scoreboard objectives add zy.ok trigger
 scoreboard objectives add zy.dbg dummy {"text":"ZYON · DEBUG","color":"aqua","bold":true}
 scoreboard players add #next zy.id 0
 scoreboard players add #uid zy.uid 0
@@ -190,3 +229,14 @@ team add zy.ghost
 team modify zy.ghost seeFriendlyInvisibles true
 execute as @e[tag=zy.m] unless score @s zy.owner matches 1.. run function zy:seal/clear
 execute unless score #pvp zy.cfg matches 0.. run scoreboard players set #pvp zy.cfg 0
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+scoreboard players set #80 zy.tmp 80
+data modify storage zy:alt cat set value {"minecraft:poison":1,"minecraft:wither":1,"minecraft:slowness":1,"minecraft:weakness":1,"minecraft:blindness":1,"minecraft:hunger":1,"minecraft:mining_fatigue":1,"minecraft:nausea":1,"minecraft:darkness":1,"minecraft:levitation":1,"minecraft:unluck":1,"minecraft:glowing":1,"minecraft:infested":1,"minecraft:oozing":1,"minecraft:weaving":1,"minecraft:wind_charged":1,"minecraft:speed":2,"minecraft:strength":2,"minecraft:regeneration":2,"minecraft:resistance":2,"minecraft:fire_resistance":2,"minecraft:jump_boost":2,"minecraft:water_breathing":2,"minecraft:night_vision":2,"minecraft:haste":2,"minecraft:slow_falling":2,"minecraft:absorption":2,"minecraft:invisibility":2,"minecraft:health_boost":2,"minecraft:luck":2,"minecraft:dolphins_grace":2,"minecraft:conduit_power":2,"minecraft:hero_of_the_village":2,"minecraft:saturation":2,"minecraft:bad_omen":3,"minecraft:raid_omen":3,"minecraft:trial_omen":3,"minecraft:instant_health":3,"minecraft:instant_damage":3}
+scoreboard players set #80 zy.tmp 80

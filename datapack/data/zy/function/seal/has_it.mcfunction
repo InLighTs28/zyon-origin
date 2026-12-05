@@ -8,3 +8,4 @@ execute if score @s zy.sel matches 5 if entity @e[tag=zy.tgt,tag=zy.s5] run scor
 execute if score @s zy.sel matches 6 if entity @e[tag=zy.tgt,tag=zy.s6] run scoreboard players set #d zy.tmp 1
 execute if score @s zy.sel matches 7 if entity @e[tag=zy.tgt,tag=zy.s7] run scoreboard players set #d zy.tmp 1
 execute if score @s zy.sel matches 8 if entity @e[tag=zy.tgt,tag=zy.s8] run scoreboard players set #d zy.tmp 1
+execute if score @s zy.sel matches 5 if entity @e[tag=zy.tgt,tag=zy.s8] run scoreboard players set #d zy.tmp 1

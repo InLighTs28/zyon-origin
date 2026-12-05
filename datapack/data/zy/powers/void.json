@@ -32,7 +32,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/star.png",
       "text": {
         "translate": "zy.badge.void.fail",
-        "fallback": "§c§lFAILURES\n§fFlux ≤ 6 §8→ §7§c1 dmg / 3 s§7, far node drops\n§fFlux 0 §8→ §7§cblackout§7, network collapses\n§fLink severed §8→ §7§cbacklash\n§fNetwork up §8→ §7a hostile hunts you / 10 s\n§fBandwidth full §8→ §7Slowness + Fatigue"
+        "fallback": "§c§lFAILURES\n§fFlux ≤ 6 §8→ §7§c1 dmg / 3 s§7, far node drops\n§fFlux 0 §8→ §7§cblackout§7, network collapses\n§fLink severed §8→ §7§cbacklash\n§fNetwork up §8→ §7a hostile sometimes hunts you (90-150 s)\n§fBandwidth full §8→ §7Slowness + Fatigue"
       }
     }
   ]

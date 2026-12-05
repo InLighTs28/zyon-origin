@@ -23,3 +23,6 @@ execute if score #mode zy.tmp matches 1 run data modify storage zy:m ring.c set 
 execute if score #mode zy.tmp matches 2 run data modify storage zy:m ring.c set value 5921390
 execute if score #mode zy.tmp matches 3 run data modify storage zy:m ring.c set value 2631732
 execute if score #mode zy.tmp matches 4 run data modify storage zy:m ring.c set value 16764210
+execute if score #mode zy.tmp matches 5 run data modify storage zy:m ring.c set value 10053375
+execute if score #mode zy.tmp matches 6 run data modify storage zy:m ring.c set value 4251856
+execute if score #mode zy.tmp matches 7 run data modify storage zy:m ring.c set value 16734696

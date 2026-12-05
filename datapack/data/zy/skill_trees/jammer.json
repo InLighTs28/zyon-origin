@@ -6,7 +6,7 @@
   },
   "description": {
     "translate": "zy.aug.jammer.d",
-    "fallback": "Hostiles lock onto your sigilite signature every 30 s instead of 10 s."
+    "fallback": "Hostiles lock onto your sigilite signature every 4-6 min instead of 90-150 s."
   },
   "icon": {
     "texture": "zy:textures/gui/badge/warn.png",

@@ -9,10 +9,11 @@ function zy:network/cables
 execute as @e[tag=zy.mine,tag=zy.s0] at @s run function zy:type/siphon/second
 execute as @e[tag=zy.mine,tag=zy.s2] at @s run particle minecraft:dust{color:[1.0,0.59,0.16],scale:0.6} ~ ~0.1 ~ 0.3 0 0.3 0 2 force
 execute if entity @e[tag=zy.mine,tag=zy.s4,limit=1] run function zy:type/alteration/second
-execute if score @s zy.p13 matches 0 as @e[tag=zy.mine,tag=zy.s5,scores={zy.lout=1..}] run function zy:type/perception/erase
-execute as @e[tag=zy.mine,tag=zy.s5,tag=zy.ghosted,scores={zy.lout=0}] run function zy:type/perception/clean
-execute if score @s zy.p13 matches 1 as @e[tag=zy.mine,tag=zy.s5,tag=zy.ghosted] run function zy:type/perception/clean
-execute if score @s zy.p14 matches 0 as @e[tag=zy.mine,tag=zy.s8,tag=!zy.resist,scores={zy.lout=1..}] run function zy:type/perception/reveal
+execute as @e[tag=zy.mine,tag=zy.s5,scores={zy.o5=1..}] run function zy:type/perception/erase
+execute as @e[tag=zy.mine,tag=zy.ghosted] unless entity @s[tag=zy.s5,scores={zy.o5=1..}] run function zy:type/perception/clean
+execute as @e[tag=zy.mine,tag=zy.s8,tag=!zy.resist,scores={zy.o5=1..}] run function zy:type/perception/reveal
+function zy:type/momentum/second
+execute if score @s zy.ovf matches 30.. run function zy:type/siphon/overflow
 function zy:type/essence/second
 execute as @e[tag=zy.mine,scores={zy.acc=1..}] run function zy:type/life/decay
 execute if score @s zy.tier matches 3.. if score @s zy.p16 matches 0 as @e[tag=zy.mine,tag=!zy.cur] at @s run function zy:network/overload_check

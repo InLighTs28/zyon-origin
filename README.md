@@ -13,7 +13,7 @@ Made of two packs that are always used together:
 | [`datapack/`](datapack) | **ZyoN**: the origin, its seals, network and logic | `saves/<world>/datapacks/` |
 | [`resourcepack/`](resourcepack) | **ZyoN - Resources**: HUD, seals, models, sounds, texts (EN/FR) | `resourcepacks/` |
 
-**Requirements:** Origins 1.52 + Apoli 1.132 (NeoForge 1.21.1). No other mod needed.
+**Requirements:** Origins 1.53+ and Apoli 1.139+ (NeoForge 1.21.1), tested with Origins 1.55.0 and Apoli 1.147.0. No other mod needed.
 
 > **Beta**: ZyoN is in public beta. Expect balance changes; report anything odd in the [issues](../../issues/new/choose).
 

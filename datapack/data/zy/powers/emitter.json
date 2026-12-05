@@ -6,7 +6,7 @@
   },
   "description": {
     "translate": "zy.power.emitter.desc",
-    "fallback": "§7An off-hand focus forged from Sigilite. It throws your armed seal a few blocks away: §fno damage§7, only reach. Contact sealing stays free."
+    "fallback": "§7A Sigilite focus with two uses. §fOff-hand§7: throws your armed seal a few blocks away (no damage). §fMain hand§7: the §btuner§7, the tool that sets every link."
   },
   "badges": [
     {
@@ -15,7 +15,16 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/active.png",
       "text": {
         "translate": "zy.badge.emitter.use",
-        "fallback": "§b§lUSE\n§fEmitter in the off-hand\n§fCharge your hand §8→ §7right-click the air\n§fThe packet §8→ §7seals (or shatters) the first being it touches\n§fAlready sealed §8→ §7refreshed at range\n§fCost §8→ §71 packet + Flux\n§fPackets §8→ §7diamonds left of the crosshair, refill over time"
+        "fallback": "§b§lTUNER §8(main hand)\n§fAim at one of your bearers §8→ §7two gauges beside the crosshair\n§f◂ IN §8(left, arrows down) §8→ §7what it sends you: drain, wounds, effects, speed, stats\n§fOUT ▸ §8(right, arrows up) §8→ §7what your network sends it: wounds, effects, pull, erase, reveal\n§fSneak + wheel §8→ §7dose of the lit gauge: 0 · 25 · 50 · 75 · 100 % §8(the wheel alone still changes item)\n§fRight-click §8→ §7next gauge (IN, OUT, OPTION), then the bearer's next seal §8(\"2/3\" under the ring)\n§8Each seal has its own gauges. The line under the ring shows what the dose does, live."
+      }
+    },
+    {
+      "type": "origins:tooltip",
+      "sprite": "zy:textures/gui/badge/key.png",
+      "fallback": "origins:textures/gui/badge/isaacfanta/active.png",
+      "text": {
+        "translate": "zy.badge.emitter.launch",
+        "fallback": "§b§lLAUNCHER §8(off-hand)\n§fCharge your hand §8→ §7right-click the air\n§fThe packet §8→ §7seals (or shatters) the first living being it touches\n§fAlready sealed §8→ §7refreshed at range\n§fCost §8→ §71 packet + Flux\n§fPackets §8→ §7diamonds left of the crosshair, refill over time"
       }
     },
     {
@@ -24,16 +33,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/star.png",
       "text": {
         "translate": "zy.badge.emitter.tiers",
-        "fallback": "§e§lTIERS\n§fMk I §8(Iron) §8→ §72 packets · 6 blocks · 10 s · 2 Flux\n§fMk II §8(Gold) §8→ §73 packets · 8 blocks · 8 s · 2 Flux\n§fMk III §8(Diamond) §8→ §73 packets · 10 blocks · 7 s · 1.5 Flux\n§fMk IV §8(Netherite) §8→ §74 packets · 12 blocks · 5 s · 1 Flux"
-      }
-    },
-    {
-      "type": "origins:tooltip",
-      "sprite": "zy:textures/gui/badge/cost.png",
-      "fallback": "origins:textures/gui/badge/isaacfanta/recipe.png",
-      "text": {
-        "translate": "zy.badge.emitter.craft",
-        "fallback": "§d§lFORGE\n§fMk I §8→ §7crafting table: 2 Sigilite, amethyst, 3 iron, warped fungus on a stick\n§fMk II §8→ §7smithing: Sigilite + Mk I + gold block\n§fMk III §8→ §7smithing: Sigilite + Mk II + diamond\n§fMk IV §8→ §7smithing: netherite template + Mk III + netherite ingot"
+        "fallback": "§e§lTIERS §8(launcher · tuner reach)\n§fMk I §8(Iron) §8→ §72 packets · 6 blocks · 10 s · 2 Flux · tunes at 12 blocks\n§fMk II §8(Gold) §8→ §73 packets · 8 blocks · 8 s · 2 Flux · 16 blocks\n§fMk III §8(Diamond) §8→ §73 packets · 10 blocks · 7 s · 1.5 Flux · 20 blocks\n§fMk IV §8(Netherite) §8→ §74 packets · 12 blocks · 5 s · 1 Flux · 24 blocks"
       }
     }
   ],

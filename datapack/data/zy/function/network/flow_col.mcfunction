@@ -13,20 +13,24 @@ execute if entity @s[tag=zy.s2] run data modify storage zy:m f set value {r:"1.0
 execute if entity @s[tag=zy.s1] run data modify storage zy:m f set value {r:"0.94",g:"0.25",b:"0.28",s:"0.9"}
 execute if entity @s[tag=zy.s0] run data modify storage zy:m f set value {r:"0.65",g:"0.41",b:"0.94",s:"0.9"}
 execute if score @s zy.evt matches 1.. run data modify storage zy:m f set value {r:"1.0",g:"0.8",b:"0.2",s:"1.1"}
+execute if score @s zy.evt matches 1.. if entity @s[tag=zy.evdrift] run data modify storage zy:m f set value {r:"0.6",g:"0.4",b:"1.0",s:"1.1"}
+execute if score @s zy.evt matches 1.. if entity @s[tag=zy.evecho] run data modify storage zy:m f set value {r:"0.25",g:"0.9",b:"0.85",s:"1.1"}
+execute if score @s zy.evt matches 1.. if entity @s[tag=zy.evcasc] run data modify storage zy:m f set value {r:"1.0",g:"0.35",b:"0.9",s:"1.1"}
 execute if score @s zy.over matches 1.. run data modify storage zy:m f set value {r:"1.0",g:"0.22",b:"0.22",s:"1.2"}
 execute if score @s zy.over matches 1.. run scoreboard players set #hot zy.tmp 1
 execute if score @s zy.integ matches ..20 if score #g4 zy.tmp matches 0..1 run scoreboard players set #fl zy.tmp 1
 scoreboard players set #ein zy.tmp 0
 scoreboard players set #eout zy.tmp 0
-execute if entity @s[tag=zy.s0] run scoreboard players operation #ein zy.tmp > @s zy.lin
-execute if entity @s[tag=zy.s1] run scoreboard players operation #ein zy.tmp > @s zy.lin
-execute if entity @s[tag=zy.s4] run scoreboard players operation #ein zy.tmp > @s zy.lin
-execute if entity @s[tag=zy.s6] run scoreboard players operation #ein zy.tmp > @s zy.lin
-execute if entity @s[tag=zy.s1] run scoreboard players operation #eout zy.tmp > @s zy.lout
-execute if entity @s[tag=zy.s3] run scoreboard players operation #eout zy.tmp > @s zy.lout
-execute if entity @s[tag=zy.s4] run scoreboard players operation #eout zy.tmp > @s zy.lout
-execute if entity @s[tag=zy.s5] run scoreboard players operation #eout zy.tmp > @s zy.lout
-execute if entity @s[tag=zy.s8] run scoreboard players operation #eout zy.tmp > @s zy.lout
+execute if entity @s[tag=zy.s0] run scoreboard players operation #ein zy.tmp > @s zy.i0
+execute if entity @s[tag=zy.s1] run scoreboard players operation #ein zy.tmp > @s zy.i1
+execute if entity @s[tag=zy.s4] run scoreboard players operation #ein zy.tmp > @s zy.i4
+execute if entity @s[tag=zy.s6] run scoreboard players operation #ein zy.tmp > @s zy.i6
+execute if entity @s[tag=zy.s3] run scoreboard players operation #ein zy.tmp > @s zy.i3
+execute if entity @s[tag=zy.s1] run scoreboard players operation #eout zy.tmp > @s zy.o1
+execute if entity @s[tag=zy.s3] run scoreboard players operation #eout zy.tmp > @s zy.o3
+execute if entity @s[tag=zy.s4] run scoreboard players operation #eout zy.tmp > @s zy.o4
+execute if entity @s[tag=zy.s5] run scoreboard players operation #eout zy.tmp > @s zy.o5
+execute if entity @s[tag=zy.s8] run scoreboard players operation #eout zy.tmp > @s zy.o5
 execute if score #ein zy.tmp matches 1.. run scoreboard players set #dir zy.tmp 1
 execute if score #eout zy.tmp matches 1.. run scoreboard players set #dir zy.tmp 0
 execute if score #ein zy.tmp matches 1.. if score #eout zy.tmp matches 1.. run scoreboard players set #dir zy.tmp 2

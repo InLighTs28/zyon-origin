@@ -27,6 +27,12 @@
           "key": "key.origins.ternary_active"
         },
         "inverted": true
+      },
+      {
+        "type": "apoli:resource",
+        "resource": "zy:hud/tune_v",
+        "comparison": "<",
+        "compare_to": 1000000
       }
     ]
   },

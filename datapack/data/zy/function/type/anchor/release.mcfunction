@@ -1,3 +1,4 @@
+execute if entity @s[tag=zy.cur] run return run function zy:type/anchor/self
 advancement grant @a[tag=zy.cur,limit=1] only zy:zyon/anchor
 scoreboard players add @a[tag=zy.cur,limit=1] zy.cost 30
 tag @s add zy.ancA

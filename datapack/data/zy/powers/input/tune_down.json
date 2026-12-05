@@ -1,0 +1,45 @@
+{
+  "type": "apoli:action_on_scroll_wheel",
+  "direction": "down",
+  "scroll_amount": 1,
+  "prevent_hotbar_change": true,
+  "cooldown": 2,
+  "condition": {
+    "type": "apoli:and",
+    "conditions": [
+      {
+        "type": "apoli:resource",
+        "resource": "zy:hud/tune_v",
+        "comparison": ">=",
+        "compare_to": 1000000
+      },
+      {
+        "type": "apoli:resource",
+        "resource": "zy:hud/tune_v",
+        "comparison": "<",
+        "compare_to": 2000000
+      },
+      {
+        "type": "apoli:sneaking"
+      },
+      {
+        "type": "apoli:equipped_item",
+        "equipment_slot": "mainhand",
+        "item_condition": {
+          "type": "apoli:ingredient",
+          "ingredient": {
+            "item": "minecraft:warped_fungus_on_a_stick"
+          }
+        }
+      }
+    ]
+  },
+  "hud_render": {
+    "should_render": false
+  },
+  "entity_action": {
+    "type": "apoli:execute_command",
+    "command": "function zy:tune/down"
+  },
+  "hidden": true
+}

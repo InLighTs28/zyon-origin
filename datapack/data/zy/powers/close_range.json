@@ -1,29 +1,44 @@
 {
-  "type": "apoli:modify_damage_dealt",
+  "type": "apoli:multiple",
   "name": {
     "translate": "zy.power.close.name",
-    "fallback": "§cShort Signal"
+    "fallback": "§cSupport Frame"
   },
   "description": {
     "translate": "zy.power.close.desc",
-    "fallback": "§7Your signal frays with distance. §fArrows, tridents, thrown weapons and spells §7(vanilla or modded) deal §c40 % less damage§7. Get close: the network is woven by touch."
+    "fallback": "§7An operator, not a fighter: §fall the damage you deal §7(melee, weapons, seals, overloads) is §c40 % lower§7. Arrows, tridents, thrown weapons and spells §7(vanilla or modded) lose §c25 % more§7 (§c-55 %§7 in total). Life only §fredistributes§7 wounds, so it is not affected."
   },
-  "damage_condition": {
-    "type": "apoli:and",
-    "conditions": [
-      {
-        "type": "apoli:in_tag",
-        "tag": "zy:ranged_or_spell"
-      },
-      {
-        "type": "apoli:in_tag",
-        "tag": "zy:seal",
-        "inverted": true
-      }
-    ]
+  "all": {
+    "type": "apoli:modify_damage_dealt",
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "zy:redistributed",
+      "inverted": true
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "amount": -0.4
+    }
   },
-  "modifier": {
-    "operation": "multiply_total_multiplicative",
-    "value": -0.4
+  "far": {
+    "type": "apoli:modify_damage_dealt",
+    "damage_condition": {
+      "type": "apoli:and",
+      "conditions": [
+        {
+          "type": "apoli:in_tag",
+          "tag": "zy:ranged_or_spell"
+        },
+        {
+          "type": "apoli:in_tag",
+          "tag": "zy:seal",
+          "inverted": true
+        }
+      ]
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "amount": -0.25
+    }
   }
 }

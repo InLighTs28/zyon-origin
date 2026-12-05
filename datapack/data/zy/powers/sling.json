@@ -1,0 +1,31 @@
+{
+  "type": "apoli:action_over_time",
+  "hidden": true,
+  "interval": 1,
+  "condition": {
+    "type": "apoli:scoreboard",
+    "objective": "zy.sling",
+    "comparison": ">=",
+    "compare_to": 1
+  },
+  "entity_action": {
+    "type": "apoli:and",
+    "actions": [
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.slingme]",
+        "bientity_action": {
+          "type": "apoli:add_velocity",
+          "reference": "rotation",
+          "x": 0,
+          "y": 0.6,
+          "z": 2.2
+        }
+      },
+      {
+        "type": "apoli:execute_command",
+        "command": "function zy:type/momentum/sling_done"
+      }
+    ]
+  }
+}

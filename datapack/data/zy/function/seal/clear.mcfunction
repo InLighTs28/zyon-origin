@@ -21,7 +21,22 @@ scoreboard players set @s zy.stack 0
 execute if entity @s[tag=zy.ghosted] run function zy:type/perception/clean
 tag @s remove zy.evspike
 tag @s remove zy.evintr
+tag @s remove zy.evdrift
+tag @s remove zy.evecho
+tag @s remove zy.evcasc
 scoreboard players reset @s zy.evt
 scoreboard players reset @s zy.integ
 scoreboard players reset @s zy.lin
 scoreboard players reset @s zy.lout
+scoreboard players reset @s zy.i0
+scoreboard players reset @s zy.i1
+scoreboard players reset @s zy.o1
+scoreboard players reset @s zy.i3
+scoreboard players reset @s zy.o3
+scoreboard players reset @s zy.i4
+scoreboard players reset @s zy.o4
+scoreboard players reset @s zy.o5
+scoreboard players reset @s zy.i6
+scoreboard players reset @s zy.mm
+scoreboard players reset @s zy.xs
+function zy:type/essence/unbear

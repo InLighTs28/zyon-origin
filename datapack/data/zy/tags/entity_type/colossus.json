@@ -8,6 +8,10 @@
     "minecraft:wither",
     "minecraft:ender_dragon",
     "minecraft:elder_guardian",
-    "minecraft:sniffer"
+    "minecraft:sniffer",
+    {
+      "id": "#c:bosses",
+      "required": false
+    }
   ]
 }

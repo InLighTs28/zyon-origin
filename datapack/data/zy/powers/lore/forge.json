@@ -1,0 +1,202 @@
+{
+  "type": "apoli:simple",
+  "name": {
+    "translate": "zy.power.forge.name",
+    "fallback": "§dEmitter Forge"
+  },
+  "description": {
+    "translate": "zy.power.forge.desc",
+    "fallback": "§7Hover the badges: each one shows a recipe of the Link Emitter. The Sigilite shard comes from deepslate ores (§fSigilite Sense§7)."
+  },
+  "badges": [
+    {
+      "type": "origins:crafting_recipe",
+      "sprite": "zy:textures/gui/badge/cost.png",
+      "fallback": "origins:textures/gui/badge/isaacfanta/recipe.png",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "category": "equipment",
+        "pattern": [
+          "SAS",
+          "IWI",
+          " I "
+        ],
+        "key": {
+          "S": {
+            "type": "neoforge:components",
+            "items": "minecraft:debug_stick",
+            "components": {
+              "minecraft:custom_model_data": 7300
+            }
+          },
+          "A": {
+            "item": "minecraft:amethyst_shard"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "W": {
+            "item": "minecraft:warped_fungus_on_a_stick"
+          }
+        },
+        "result": {
+          "id": "minecraft:warped_fungus_on_a_stick",
+          "count": 1,
+          "components": {
+            "minecraft:custom_model_data": 7311,
+            "minecraft:item_name": "{\"translate\": \"zy.item.emitter.1\", \"fallback\": \"Link Emitter Mk I\"}",
+            "minecraft:lore": [
+              "{\"translate\": \"zy.item.emitter.1.l1\", \"fallback\": \"Iron frame · 2 packets · 6 blocks · recharge 10 s\", \"color\": \"aqua\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand · ZyoN only · deals no damage\", \"color\": \"gray\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Charge your hand, then right-click the air: the armed seal flies.\", \"color\": \"dark_gray\", \"italic\": false}"
+            ],
+            "minecraft:rarity": "common",
+            "minecraft:enchantment_glint_override": false,
+            "minecraft:custom_data": "{zy:{emitter:1}}"
+          }
+        }
+      },
+      "prefix": {
+        "translate": "zy.forge.1",
+        "fallback": "§bMk I §7· crafting table"
+      }
+    },
+    {
+      "type": "origins:crafting_recipe",
+      "sprite": "zy:textures/gui/badge/cost.png",
+      "fallback": "origins:textures/gui/badge/isaacfanta/recipe.png",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "equipment",
+        "ingredients": [
+          {
+            "type": "neoforge:components",
+            "items": "minecraft:debug_stick",
+            "components": {
+              "minecraft:custom_model_data": 7300
+            }
+          },
+          {
+            "type": "neoforge:components",
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "components": {
+              "minecraft:custom_model_data": 7311
+            }
+          },
+          {
+            "item": "minecraft:gold_block"
+          }
+        ],
+        "result": {
+          "id": "minecraft:warped_fungus_on_a_stick",
+          "count": 1,
+          "components": {
+            "minecraft:custom_model_data": 7312,
+            "minecraft:item_name": "{\"translate\": \"zy.item.emitter.2\", \"fallback\": \"Link Emitter Mk II\"}",
+            "minecraft:lore": [
+              "{\"translate\": \"zy.item.emitter.2.l1\", \"fallback\": \"Gold frame · 3 packets · 8 blocks · recharge 8 s\", \"color\": \"aqua\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand · ZyoN only · deals no damage\", \"color\": \"gray\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Charge your hand, then right-click the air: the armed seal flies.\", \"color\": \"dark_gray\", \"italic\": false}"
+            ],
+            "minecraft:rarity": "uncommon",
+            "minecraft:enchantment_glint_override": false
+          }
+        }
+      },
+      "prefix": {
+        "translate": "zy.forge.2",
+        "fallback": "§aMk II §7· smithing table (Sigilite + Mk I + gold block)"
+      }
+    },
+    {
+      "type": "origins:crafting_recipe",
+      "sprite": "zy:textures/gui/badge/cost.png",
+      "fallback": "origins:textures/gui/badge/isaacfanta/recipe.png",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "equipment",
+        "ingredients": [
+          {
+            "type": "neoforge:components",
+            "items": "minecraft:debug_stick",
+            "components": {
+              "minecraft:custom_model_data": 7300
+            }
+          },
+          {
+            "type": "neoforge:components",
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "components": {
+              "minecraft:custom_model_data": 7312
+            }
+          },
+          {
+            "item": "minecraft:diamond"
+          }
+        ],
+        "result": {
+          "id": "minecraft:warped_fungus_on_a_stick",
+          "count": 1,
+          "components": {
+            "minecraft:custom_model_data": 7313,
+            "minecraft:item_name": "{\"translate\": \"zy.item.emitter.3\", \"fallback\": \"Link Emitter Mk III\"}",
+            "minecraft:lore": [
+              "{\"translate\": \"zy.item.emitter.3.l1\", \"fallback\": \"Diamond frame · 3 packets · 10 blocks · recharge 7 s\", \"color\": \"aqua\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand · ZyoN only · deals no damage\", \"color\": \"gray\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Charge your hand, then right-click the air: the armed seal flies.\", \"color\": \"dark_gray\", \"italic\": false}"
+            ],
+            "minecraft:rarity": "rare",
+            "minecraft:enchantment_glint_override": false
+          }
+        }
+      },
+      "prefix": {
+        "translate": "zy.forge.3",
+        "fallback": "§9Mk III §7· smithing table (Sigilite + Mk II + diamond)"
+      }
+    },
+    {
+      "type": "origins:crafting_recipe",
+      "sprite": "zy:textures/gui/badge/cost.png",
+      "fallback": "origins:textures/gui/badge/isaacfanta/recipe.png",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "equipment",
+        "ingredients": [
+          {
+            "item": "minecraft:netherite_upgrade_smithing_template"
+          },
+          {
+            "type": "neoforge:components",
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "components": {
+              "minecraft:custom_model_data": 7313
+            }
+          },
+          {
+            "item": "minecraft:netherite_ingot"
+          }
+        ],
+        "result": {
+          "id": "minecraft:warped_fungus_on_a_stick",
+          "count": 1,
+          "components": {
+            "minecraft:custom_model_data": 7314,
+            "minecraft:item_name": "{\"translate\": \"zy.item.emitter.4\", \"fallback\": \"Link Emitter Mk IV\"}",
+            "minecraft:lore": [
+              "{\"translate\": \"zy.item.emitter.4.l1\", \"fallback\": \"Netherite frame · 4 packets · 12 blocks · recharge 5 s\", \"color\": \"aqua\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand · ZyoN only · deals no damage\", \"color\": \"gray\", \"italic\": false}",
+              "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Charge your hand, then right-click the air: the armed seal flies.\", \"color\": \"dark_gray\", \"italic\": false}"
+            ],
+            "minecraft:rarity": "epic",
+            "minecraft:enchantment_glint_override": false
+          }
+        }
+      },
+      "prefix": {
+        "translate": "zy.forge.4",
+        "fallback": "§dMk IV §7· smithing table (netherite template + Mk III + ingot)"
+      }
+    }
+  ]
+}

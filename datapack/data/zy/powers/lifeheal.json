@@ -1,0 +1,108 @@
+{
+  "type": "apoli:action_over_time",
+  "hidden": true,
+  "interval": 1,
+  "condition": {
+    "type": "apoli:scoreboard",
+    "objective": "zy.lheal",
+    "comparison": ">=",
+    "compare_to": 1
+  },
+  "entity_action": {
+    "type": "apoli:and",
+    "actions": [
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb128]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 12.8
+          }
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb64]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 6.4
+          }
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb32]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 3.2
+          }
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb16]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 1.6
+          }
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb8]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 0.8
+          }
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb4]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 0.4
+          }
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb2]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 0.2
+          }
+        }
+      },
+      {
+        "type": "apoli:selector_action",
+        "selector": "@e[tag=zy.hb1]",
+        "bientity_action": {
+          "type": "apoli:target_action",
+          "action": {
+            "type": "apoli:heal",
+            "amount": 0.1
+          }
+        }
+      },
+      {
+        "type": "apoli:execute_command",
+        "command": "function zy:type/life/heal_done"
+      }
+    ]
+  }
+}

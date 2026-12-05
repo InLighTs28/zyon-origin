@@ -6,4 +6,4 @@ execute if score @s zy.sel matches 4 run return run function zy:msg/select/alter
 execute if score @s zy.sel matches 5 run return run function zy:msg/select/erase
 execute if score @s zy.sel matches 6 run return run function zy:msg/select/essence
 execute if score @s zy.sel matches 7 run return run function zy:msg/select/anchor
-execute if score @s zy.sel matches 8 run return run function zy:msg/select/reveal
+execute if score @s zy.sel matches 8 run return run function zy:msg/select/erase

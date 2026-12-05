@@ -19,10 +19,10 @@ It is a **control and support** origin, built to be **complex**: you win by read
 
 **⬢ Seal the living**
 Charge your hand, touch a being: it becomes a node of your network. Friend, foe or yourself.
-**Nine seal protocols** unlock as you grow: drain, shared wounds, relays, pull, shared effects, erasure, revelation, borrowed strength, recall.
+**Eight seal protocols** unlock as you grow: drain, shared wounds, relays, speed, shared effects, perception, transfusion, recall. One link = one seal, each with its own channels.
 
 **⬢ Run the network**
-Every node is linked to you. Distance weakens the signal; relays carry it further. Lose a node too far away and the network bites back.
+Every node is linked to you by two channels: **IN** (what it sends you) and **OUT** (what your network sends it). Distance weakens the signal; relays carry it further. Lose a node too far away and the network bites back.
 
 **⬢ Feed on the flow**
 Your hunger bar is your **Flux**. Food barely feeds you and you never heal on your own: only what you drain through your network keeps you alive.
@@ -38,14 +38,14 @@ Augment points shape your style in a skill tree.
 Everything you need lives around your crosshair: Flux, Resonance, Sync, bandwidth, and a ring of **timers** (Pulse, Oath, lock, charged hand, incidents, drift, fading seals). Learn to read it, and you know your network.
 
 **⬢ Forge your Emitter**
-Mine deep enough and you will feel **Sigilite** in the deepslate. Forge it into a **Link Emitter**, an off-hand focus in four tiers that throws your seal a few blocks away. It deals no damage. It only gives you reach.
+Mine deep enough and you will feel **Sigilite** in the deepslate. Forge it into a **Link Emitter**, in four tiers. In the off hand it throws your seal a few blocks away, without damage. In the main hand it is your **tuner**: aim at a bearer, dose what flows each way, and switch from one of its seals to the next.
 
 ---
 
 ## ⬡ The Price
 
 - **No natural healing.** Healing is halved; only your drains regenerate you.
-- **Short signal.** Arrows, thrown weapons and spells (vanilla or modded) deal **40 % less damage** in your hands. Get close.
+- **Support, not damage.** Everything you deal is **40 % weaker**; arrows, thrown weapons and spells (vanilla or modded) **55 %**.
 - **Hunted.** While your network is up, hostiles lock onto you.
 - **Fragile network.** Run out of Flux and everything collapses.
 
@@ -53,7 +53,7 @@ Mine deep enough and you will feel **Sigilite** in the deepslate. Forge it into 
 
 ## ⬡ Multiplayer
 
-Seal your allies: share wounds, effects, strength and positions with them. Several operators can run their own networks side by side.
+Seal your allies: share wounds, effects, strength and positions with them. Sealing another player asks for their consent with a **pact** they can break at any time. Several operators can run their own networks side by side.
 
 ---
 

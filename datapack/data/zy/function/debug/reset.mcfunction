@@ -16,7 +16,7 @@ scoreboard players set @s zy.sppend 0
 scoreboard players set @s zy.spreset 1
 scoreboard players set @s zy.sync 0
 scoreboard players set @s zy.idle 0
-scoreboard players set @s zy.evcd 25
+scoreboard players set @s zy.evcd 120
 advancement revoke @s from zy:zyon/root
 advancement grant @s only zy:zyon/root
 function zy:core/stats
