@@ -6,7 +6,7 @@
 
 ## ⬡ The Origin
 
-**ZyoN** is an origin for **Origins**: a network operator. You lay circles of light beneath the living, link them together, and route energy between them.
+**ZyoN** is a new origin for **Origins** (works with **Overgrown's Origins**): a network operator. You lay circles of light beneath the living, link them together, and route energy between them.
 What hits one, hits all.
 
 It is a **control and support** origin, built to be **complex**: you win by reading your network, not by hitting harder.

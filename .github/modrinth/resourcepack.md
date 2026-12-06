@@ -6,7 +6,7 @@
 
 ## ⬡ What it is
 
-The visual and audio half of the **ZyoN** origin: the reticle HUD with its timers and tuner gauges, seal rings, the seal dial, the Link Emitter and Sigilite models, original sound effects, and the English / French texts.
+The visual and audio half of the **ZyoN** origin for **Origins** / **Overgrown's Origins**: the reticle HUD with its timers and tuner gauges, seal rings, the seal dial, the Link Emitter and Sigilite models, original sound effects, and the English / French texts.
 
 It is **required** by the ZyoN datapack, and does nothing on its own.
 
