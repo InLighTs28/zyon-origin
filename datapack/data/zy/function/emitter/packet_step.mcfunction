@@ -1,3 +1,13 @@
+#> zy:emitter/packet_step
+#
+# Un pas de 0,5 bloc : disparaît contre un bloc solide ; s'arrête sur un être vivant.
+#
+# Appelée par : zy:emitter/packet_tick
+# Scores :
+#   zy.pstep   sur un paquet en vol : pas restants avant qu'il s'éteigne.
+#   zy.owner   sur un sceau : l'identifiant (zy.id) du ZyoN qui l'a posé. Sans propriétaire, le sceau est nettoyé.
+#   zy.id      identifiant du ZyoN. Chaque sceau qu'il pose reçoit le même nombre dans zy.owner.
+
 tp @s ^ ^ ^0.5
 scoreboard players remove @s zy.pstep 1
 execute at @s unless block ~ ~ ~ #zy:packet_pass run return run function zy:emitter/packet_fizzle

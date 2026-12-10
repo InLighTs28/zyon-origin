@@ -1,4 +1,14 @@
-# as the bearer in sight: LIN +/- one notch (25 %)
+#> zy:tune/in
+#
+# ENTRÉE ± un cran (0 à 4 = 0 à 100 %) sur le brouillon zy.lin.
+#
+# Exécutée en tant que le porteur visé.
+#
+# Appelée par : zy:tune/down, zy:tune/up
+# Scores :
+#   zy.lin     brouillon du régleur : entrée du sceau affiché, avant validation.
+
+# en tant que porteur visé : LIN +/- un cran (25 %)
 scoreboard players operation #old zy.tmp = @s zy.lin
 scoreboard players operation @s zy.lin += #dir zy.tmp
 execute if score @s zy.lin matches ..-1 run scoreboard players set @s zy.lin 0

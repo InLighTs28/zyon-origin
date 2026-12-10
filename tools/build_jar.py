@@ -27,14 +27,14 @@ side="BOTH"
 [[dependencies.zyon]]
 modId="origins"
 type="required"
-versionRange="*"
+versionRange="[1.55.0,)"
 ordering="AFTER"
 side="BOTH"
 
 [[dependencies.zyon]]
 modId="apoli"
 type="required"
-versionRange="*"
+versionRange="[1.147.0,)"
 ordering="AFTER"
 side="BOTH"
 '''

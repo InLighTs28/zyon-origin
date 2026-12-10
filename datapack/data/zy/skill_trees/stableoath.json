@@ -1,5 +1,5 @@
 {
-  "parent": "zy:zyon",
+  "parent": "zy:hiflow",
   "name": {
     "translate": "zy.aug.stableoath.n",
     "fallback": "Stable Oath"
@@ -18,8 +18,8 @@
     "points": 4
   },
   "placement": [
-    7.5,
-    0
+    9,
+    1
   ],
   "powers": [
     "zy:aug/flag/stableoath"

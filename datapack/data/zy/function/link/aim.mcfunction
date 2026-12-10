@@ -1,12 +1,27 @@
-# every tick from core/tick. Emitter in the main hand = tuner (zy.tmode 1); V held = read-only view (zy.tmode 2).
+#> zy:link/aim
+#
+# Le régleur, à chaque tick. Émetteur en main principale = réglage (zy.tmode 1) ; touche V maintenue = lecture
+# seule (zy.tmode 2). Lance un rayon depuis les yeux pour trouver le porteur visé, lit ses canaux, calcule
+# quelles jauges il possède (zy.tch, un masque : 1 ENTRÉE, 2 SORTIE, 4 OPTION) puis envoie la carte au HUD.
+#
+# Exécutée en tant que le ZyoN, depuis core/tick.
+#
+# Appelée par : zy:core/tick, zy:tune/down, zy:tune/next_seal, zy:tune/up
+# Scores : zy.tmode, zy.hkp, zy.lcard, zy.con, zy.mtier, zy.lpk, zy.uid, zy.lpu, zy.lsi, zy.lsn, zy.lct,
+# zy.lmd et 12 autres (définitions dans docs/GLOSSAIRE.md)
+
+# chaque tick depuis core/tick. Émetteur en main principale = régleur (zy.tmode 1) ; V maintenu = vue en lecture seule (zy.tmode 2).
 tag @e[tag=zy.lsel] remove zy.lsel
+scoreboard players operation #hkp zy.tmp = @s zy.hkp
+scoreboard players set @s zy.hkp 0
 scoreboard players set @s zy.lcard 0
 function zy:emitter/tier
 scoreboard players set @s zy.tmode 0
 execute if score @s zy.con matches 1 run scoreboard players set @s zy.tmode 2
 execute if score @s zy.mtier matches 1.. run scoreboard players set @s zy.tmode 1
 execute if score @s zy.tmode matches 0 run return run function zy:tune/push
-# reach in half-blocks: emitter Mk I-IV 12 / 16 / 20 / 24 blocks, view 32
+function zy:multi/team/tun
+# portée en demi-blocs : Émetteur Mk I-IV 12 / 16 / 20 / 24 blocs, vue 32
 scoreboard players set #rmax zy.tmp 64
 execute if score @s zy.mtier matches 1 run scoreboard players set #rmax zy.tmp 24
 execute if score @s zy.mtier matches 2 run scoreboard players set #rmax zy.tmp 32
@@ -16,10 +31,11 @@ scoreboard players set @s zy.lcard 2
 scoreboard players set #ray zy.tmp 0
 execute anchored eyes positioned ^ ^ ^0.6 run function zy:link/step
 execute unless entity @e[tag=zy.lsel,limit=1] run return run function zy:link/net
+execute if entity @e[tag=zy.lsel,tag=zy.tunx,limit=1] run return run function zy:multi/hack/aim
 scoreboard players set @s zy.lcard 1
 scoreboard players set #v1 zy.tmp 0
 scoreboard players set #v2 zy.tmp 0
-# a new bearer in sight starts on its first seal; zy.lpk = which of its seals is shown
+# un nouveau porteur visé commence sur son premier sceau ; zy.lpk = lequel de ses sceaux est affiché
 scoreboard players set #u zy.tmp -1
 execute store result score #u zy.tmp run scoreboard players get @e[tag=zy.lsel,limit=1] zy.uid
 execute unless score @s zy.lpu = #u zy.tmp run scoreboard players set @s zy.lpk 0
@@ -53,6 +69,11 @@ execute if score @s zy.lct matches 5 run scoreboard players add @s zy.tch 4
 execute if score @s zy.lct matches 6 run scoreboard players add @s zy.tch 4
 execute if score @s zy.lct matches 7 run scoreboard players add @s zy.tch 4
 execute if score @s zy.lct matches 8 run scoreboard players add @s zy.tch 4
+# porteur du partenaire : ses jauges oui, tes options valables pour tout le réseau (Vie, Relais, Altération, Ancre) non
+execute if entity @e[tag=zy.lsel,tag=zy.tunm,limit=1] if score @s zy.lct matches 1..2 run scoreboard players remove @s zy.tch 4
+execute if entity @e[tag=zy.lsel,tag=zy.tunm,limit=1] if score @s zy.lct matches 4 run scoreboard players remove @s zy.tch 4
+execute if entity @e[tag=zy.lsel,tag=zy.tunm,limit=1] if score @s zy.lct matches 7 run scoreboard players remove @s zy.tch 4
+execute if entity @e[tag=zy.lsel,tag=zy.tunm,limit=1] at @e[tag=zy.lsel,limit=1] run particle minecraft:dust{color:[0.4,0.9,0.45],scale:0.8} ~ ~0.1 ~ 0.45 0 0.45 0 3 force @s
 scoreboard players set @s zy.lop 0
 execute if score @s zy.lct matches 1 run scoreboard players operation @s zy.lop = @s zy.p3
 execute if score @s zy.lct matches 2 run scoreboard players operation @s zy.lop = @s zy.p12

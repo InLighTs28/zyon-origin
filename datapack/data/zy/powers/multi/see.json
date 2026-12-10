@@ -1,0 +1,13 @@
+{
+  "type": "apoli:see_invisible",
+  "hidden": true,
+  "source": "any",
+  "opacity": 0.55,
+  "bientity_condition": {
+    "type": "apoli:target_condition",
+    "condition": {
+      "type": "apoli:has_command_tag",
+      "command_tag": "zy.revd"
+    }
+  }
+}

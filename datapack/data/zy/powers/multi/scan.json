@@ -1,0 +1,46 @@
+{
+  "type": "apoli:action_over_time",
+  "hidden": true,
+  "interval": 20,
+  "entity_action": {
+    "type": "apoli:selector_action",
+    "selector": "@e[tag=zy.m,distance=..64]",
+    "bientity_action": {
+      "type": "apoli:target_action",
+      "action": {
+        "type": "apoli:and",
+        "actions": [
+          {
+            "type": "apoli:if_else",
+            "condition": {
+              "type": "apoli:invisible"
+            },
+            "if_action": {
+              "type": "apoli:execute_command",
+              "command": "tag @s add zy.xinv"
+            },
+            "else_action": {
+              "type": "apoli:execute_command",
+              "command": "tag @s remove zy.xinv"
+            }
+          },
+          {
+            "type": "apoli:if_else",
+            "condition": {
+              "type": "apoli:power_type",
+              "power_type": "apoli:invulnerability"
+            },
+            "if_action": {
+              "type": "apoli:execute_command",
+              "command": "tag @s add zy.xfp"
+            },
+            "else_action": {
+              "type": "apoli:execute_command",
+              "command": "tag @s remove zy.xfp"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

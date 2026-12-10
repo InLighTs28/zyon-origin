@@ -1,5 +1,5 @@
 {
-  "parent": "zy:quickpulse",
+  "parent": "zy:remote",
   "name": {
     "translate": "zy.aug.firewall.n",
     "fallback": "Firewall"
@@ -18,8 +18,8 @@
     "points": 3
   },
   "placement": [
-    7,
-    1
+    3.5,
+    2
   ],
   "powers": [
     "zy:aug/flag/firewall"

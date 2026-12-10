@@ -6,14 +6,14 @@
 
 An origin for **Origins** (Minecraft **1.21.1**, **NeoForge**): a network operator who lays circles of light beneath the living and routes them as one network: what hits one hits all.
 
-Made of two packs that are always used together:
+Made of two packs. With Apoli 1.147+ the datapack zip also carries the resources, so the resource pack is optional:
 
 | Folder | Pack | Install in |
 |---|---|---|
 | [`datapack/`](datapack) | **ZyoN**: the origin, its seals, network and logic | `saves/<world>/datapacks/` |
 | [`resourcepack/`](resourcepack) | **ZyoN - Resources**: HUD, seals, models, sounds, texts (EN/FR) | `resourcepacks/` |
 
-**Requirements:** Origins 1.53+ and Apoli 1.139+ (NeoForge 1.21.1), tested with Origins 1.55.0 and Apoli 1.147.0. No other mod needed.
+**Requirements:** Origins 1.55.0+ and Apoli 1.147.0+ (NeoForge 1.21.1), the same Apoli version on client and server. No other mod needed.
 
 > **Beta**: ZyoN is in public beta. Expect balance changes; report anything odd in the [issues](../../issues/new/choose).
 

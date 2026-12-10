@@ -1,0 +1,31 @@
+{
+  "parent": "zy:persist",
+  "name": {
+    "translate": "zy.aug.key_control.n",
+    "fallback": "Containment Field"
+  },
+  "description": {
+    "translate": "zy.aug.key_control.d",
+    "fallback": "CONTROL KEYSTONE · A Momentum bearer on a leash holds the ground: unsealed hostiles within 4 blocks are slowed and weakened."
+  },
+  "icon": {
+    "texture": "zy:textures/gui/badge/warn.png",
+    "width": 16,
+    "height": 16
+  },
+  "frame": "challenge",
+  "cost": {
+    "points": 4
+  },
+  "placement": [
+    4.5,
+    3
+  ],
+  "excludes": [
+    "zy:key_support",
+    "zy:key_siphon"
+  ],
+  "powers": [
+    "zy:aug/flag/key_control"
+  ]
+}

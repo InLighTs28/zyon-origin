@@ -1018,17 +1018,8 @@
           "type": "apoli:and",
           "actions": [
             {
-              "type": "apoli:raycast",
-              "distance": 6,
-              "block": true,
-              "entity": true,
-              "bientity_action": {
-                "type": "apoli:target_action",
-                "action": {
-                  "type": "apoli:execute_command",
-                  "command": "tag @s add zy.tgt"
-                }
-              }
+              "type": "apoli:execute_command",
+              "command": "function zy:aim/remote"
             },
             {
               "type": "apoli:execute_command",

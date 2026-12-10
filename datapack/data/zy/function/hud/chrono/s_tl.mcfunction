@@ -1,3 +1,11 @@
+#> zy:hud/chrono/s_tl
+#
+# Choisit le minuteur de l'arc haut-gauche (main chargée).
+#
+# Appelée par : zy:hud/chrono
+# Scores :
+#   zy.view    1 quand le HUD est affiché (0 avec le tag zy.hudoff).
+
 scoreboard players set #tm zy.tmp 0
 scoreboard players set #tr zy.tmp 0
 scoreboard players set #tl zy.tmp 1

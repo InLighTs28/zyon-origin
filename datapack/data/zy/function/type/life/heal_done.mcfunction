@@ -1,3 +1,11 @@
+#> zy:type/life/heal_done
+#
+# Retire les tags de bits une fois le soin appliqué.
+#
+# Appelée par : pouvoir lifeheal
+# Scores :
+#   zy.lheal   1 quand le pouvoir zy:lifeheal doit soigner le ZyoN (sceau de Vie).
+
 tag @e[tag=zy.hb128] remove zy.hb128
 tag @e[tag=zy.hb64] remove zy.hb64
 tag @e[tag=zy.hb32] remove zy.hb32

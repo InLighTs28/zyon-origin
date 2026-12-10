@@ -1,3 +1,12 @@
+#> zy:core/cycle_prev_step
+#
+# Recule d'un cran et recommence tant que le sceau est verrouillé (récursif).
+#
+# Appelée par : zy:core/cycle_prev
+# Scores :
+#   zy.sel     sceau sélectionné : 0 Siphon, 1 Vie, 2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre.
+#   zy.tier    palier actuel, de 0 à 7. Il fixe le plafond de sceaux, la portée et la puissance.
+
 scoreboard players remove @s zy.sel 1
 execute if score @s zy.sel matches ..-1 run scoreboard players set @s zy.sel 7
 function zy:seal/required

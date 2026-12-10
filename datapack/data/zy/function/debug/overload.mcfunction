@@ -1,3 +1,13 @@
+#> zy:debug/overload
+#
+# Prépare une surcharge pour la tester.
+#
+# Appelée par : zy:debug/help
+# Scores :
+#   zy.tier    palier actuel, de 0 à 7. Il fixe le plafond de sceaux, la portée et la puissance.
+#   zy.dbg     affichage de debug (tableau latéral) ; ses noms sont des libellés, pas des joueurs.
+#   zy.sel     sceau sélectionné : 0 Siphon, 1 Vie, 2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre.
+
 function zy:debug/guard
 execute if score @s zy.tier matches ..2 run function zy:debug/tier/3
 execute unless entity @e[tag=zy.dbg,limit=1] run function zy:debug/dummies

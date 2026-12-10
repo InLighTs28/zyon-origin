@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:recovery_compass"
+    },
+    "title": {
+      "translate": "zy.adv.explore_3.t",
+      "fallback": "Nowhere Unknown"
+    },
+    "description": {
+      "translate": "zy.adv.explore_3.d",
+      "fallback": "20 discoveries. There is no blank left on your file."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "zy:zyon/root"
+}

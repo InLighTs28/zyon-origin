@@ -1,3 +1,11 @@
+#> zy:aim/shatter
+#
+# Visée de rupture : cherche, dans la direction du regard, un de TES sceaux à briser.
+#
+# Appelée par : zy:input/charge_shatter
+# Scores :
+#   zy.id      identifiant du ZyoN. Chaque sceau qu'il pose reçoit le même nombre dans zy.owner.
+
 scoreboard players operation #ao zy.tmp = @s zy.id
 scoreboard players set #ray zy.tmp 0
 tag @e[tag=zy.tgt] remove zy.tgt

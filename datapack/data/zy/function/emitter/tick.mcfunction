@@ -1,6 +1,20 @@
-# per ZyoN player, every tick (core/tick)
+#> zy:emitter/tick
+#
+# Émetteur, à chaque tick : en main principale c'est le régleur (clic droit = jauge suivante), en main
+# secondaire le lanceur (clic droit = tirer un paquet). Gère aussi la recharge des paquets et l'affichage.
+#
+# Exécutée en tant que chaque ZyoN, depuis core/tick.
+#
+# Appelée par : zy:core/tick
+# Scores :
+#   zy.mtier   niveau de l'Émetteur tenu en main principale (0 = aucun).
+#   zy.use     clics droits avec un champignon biscornu sur bâton (l'objet de base de l'Émetteur).
+#   zy.etier   niveau de l'Émetteur tenu en main secondaire (0 = aucun, 1 à 4 = Mk I à IV).
+#   zy.epk     paquets chargés dans l'Émetteur.
+
+# pour chaque joueur ZyoN, chaque tick (core/tick)
 function zy:emitter/tier
-# main hand = tuner: right-click picks the gauge, never throws
+# main principale = régleur : le clic droit choisit la jauge, il ne lance jamais rien
 execute if score @s zy.mtier matches 1.. if score @s zy.use matches 1.. run function zy:tune/click
 execute if score @s zy.mtier matches 1.. run scoreboard players set @s zy.use 0
 execute if score @s zy.etier matches 0 run return run function zy:emitter/none

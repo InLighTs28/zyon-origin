@@ -38,7 +38,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/info.png",
       "text": {
         "translate": "zy.badge.console.params",
-        "fallback": "§d§lOPTIONS §8(emitter, OPTION gauge)\n§f§cLife §8→ §7you linked / isolated\n§f§6Relay §8→ §7range 50 / 75 / 100 %\n§f§9Momentum §8→ §7pull / push / leash §8(per bearer)\n§f§aAlteration §8→ §7harmful (+ fire) / beneficial / all\n§f§fPerception §8→ §7erase / reveal §8(per bearer)\n§f§eTransfusion §8→ §7armor / attack / health §8(per bearer)\n§f§dAnchor §8→ §7recall / swap\n§fNetwork §8→ §7overload allowed (a 4th seal on one being makes it explode after 2 s) / blocked (3 seals max)"
+        "fallback": "§d§lOPTIONS §8(emitter, OPTION gauge)\n§f§cLife §8→ §7you linked / send only\n§f§6Relay §8→ §7range 50 / 75 / 100 %\n§f§9Momentum §8→ §7pull / push / leash §8(per bearer)\n§f§aAlteration §8→ §7harmful (+ fire) / beneficial / all\n§f§fPerception §8→ §7erase / reveal §8(per bearer)\n§f§eTransfusion §8→ §7armor / attack / health §8(per bearer)\n§f§dAnchor §8→ §7recall / swap\n§fNetwork §8→ §7overload allowed (a 4th seal on one being makes it explode after 2 s) / blocked (3 seals max)"
       }
     }
   ]

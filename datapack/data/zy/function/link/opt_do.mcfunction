@@ -1,3 +1,13 @@
+#> zy:link/opt_do
+#
+# Aiguillage de l'option selon le type de sceau affiché (zy.lct) : options du réseau entier (p3, p6, p12, p15,
+# p16) ou option propre au porteur (bopt/t3, t5, t6, t8).
+#
+# Appelée par : zy:link/opt
+# Scores :
+#   zy.lcard   carte affichée par le régleur (1 sceau, 2 options du réseau…).
+#   zy.lct     type du sceau affiché par le régleur (même numérotation que zy.sel).
+
 execute if score @s zy.lcard matches 2 run return run function zy:link/opt/p16
 execute unless score @s zy.lcard matches 1 run return 0
 execute if score @s zy.lct matches 1 run return run function zy:link/opt/p3

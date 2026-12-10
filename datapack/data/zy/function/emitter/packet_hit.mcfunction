@@ -1,3 +1,13 @@
+#> zy:emitter/packet_hit
+#
+# Le paquet a touché un être : le désigne comme cible et prévient le ZyoN qui l'a tiré.
+#
+# Appelée par : zy:emitter/packet_step
+# Scores :
+#   zy.owner   sur un sceau : l'identifiant (zy.id) du ZyoN qui l'a posé. Sans propriétaire, le sceau est nettoyé.
+#   zy.cmode   mode du toucher chargé (1 normal, 2 à travers les blocs…).
+#   zy.id      identifiant du ZyoN. Chaque sceau qu'il pose reçoit le même nombre dans zy.owner.
+
 tag @e[tag=zy.pcand,sort=nearest,limit=1] add zy.ptgt
 tag @e[tag=zy.pcand] remove zy.pcand
 scoreboard players operation #po zy.tmp = @s zy.owner

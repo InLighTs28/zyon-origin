@@ -41,6 +41,7 @@ NEVER = ["bad_omen", "raid_omen", "trial_omen", "instant_health", "instant_damag
 cat = ",".join([f'"minecraft:{e}":1' for e in HARM] + [f'"minecraft:{e}":2' for e in GOOD] + [f'"minecraft:{e}":3' for e in NEVER])
 line = "data modify storage zy:alt cat set value {" + cat + "}"
 s = re.sub(r"\ndata modify storage zy:alt cat set value \{[^\n]*", "", s)
+s = re.sub(r"\nscoreboard players set #80 zy\.tmp 80(?=\n)", "", s)  # une seule ligne #80, même après plusieurs passages
 s = s.rstrip("\n") + "\n" + line + "\nscoreboard players set #80 zy.tmp 80\n"
 open(lp, "w", encoding="utf-8", newline="\n").write(s)
 

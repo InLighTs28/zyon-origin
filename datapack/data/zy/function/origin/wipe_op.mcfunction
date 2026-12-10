@@ -1,3 +1,11 @@
+#> zy:origin/wipe_op
+#
+# Efface les scores d'opérateur du joueur mais garde ceux de porteur : il reste scellé par un autre ZyoN.
+#
+# Appelée par : zy:origin/wipe
+# Scores : zy.id, zy.sel, zy.res, zy.tier, zy.tierold, zy.cap, zy.range, zy.rate, zy.mul, zy.blast, zy.acc,
+# zy.gain et 130 autres (définitions dans docs/GLOSSAIRE.md)
+
 scoreboard players reset @s zy.id
 scoreboard players reset @s zy.sel
 scoreboard players reset @s zy.res
@@ -116,3 +124,43 @@ scoreboard players reset @s zy.ecd
 scoreboard players reset @s zy.ehit
 scoreboard players reset @s zy.qemit
 scoreboard players reset @s zy.use
+# Empreintes, découvertes, usure du Siphon (zy_prints.py)
+scoreboard players reset @s zy.pr2
+scoreboard players reset @s zy.pr3
+scoreboard players reset @s zy.pr4
+scoreboard players reset @s zy.pr5
+scoreboard players reset @s zy.pr6
+scoreboard players reset @s zy.pr7
+scoreboard players reset @s zy.prn
+scoreboard players reset @s zy.hlt
+scoreboard players reset @s zy.dkt
+scoreboard players reset @s zy.dvn
+scoreboard players reset @s zy.dve
+scoreboard players reset @s zy.mvt
+scoreboard players reset @s zy.ept
+scoreboard players reset @s zy.epx
+scoreboard players reset @s zy.epz
+scoreboard players reset @s zy.disc
+scoreboard players reset @s zy.sdim
+scoreboard players reset @s zy.sst
+scoreboard players reset @s zy.sid
+scoreboard players reset @s zy.sgs
+scoreboard players reset @s zy.sact
+scoreboard players reset @s zy.rlast
+scoreboard players reset @s zy.khl
+scoreboard players reset @s zy.pch
+scoreboard players reset @s zy.prv
+scoreboard players reset @s zy.trv
+scoreboard players reset @s zy.a15
+scoreboard players reset @s zy.a16
+scoreboard players reset @s zy.a17
+advancement revoke @s from zy:disc/root
+advancement revoke @s only zy:zyon/print_relay
+advancement revoke @s only zy:zyon/print_momentum
+advancement revoke @s only zy:zyon/print_alteration
+advancement revoke @s only zy:zyon/print_perception
+advancement revoke @s only zy:zyon/print_transfusion
+advancement revoke @s only zy:zyon/print_anchor
+advancement revoke @s only zy:zyon/explore_1
+advancement revoke @s only zy:zyon/explore_2
+advancement revoke @s only zy:zyon/explore_3

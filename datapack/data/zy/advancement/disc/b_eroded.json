@@ -1,0 +1,24 @@
+{
+  "parent": "zy:disc/root",
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "minecraft:eroded_badlands"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "zy:prog/disc/r/b_eroded"
+  }
+}

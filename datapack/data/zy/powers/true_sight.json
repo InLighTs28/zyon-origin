@@ -1,0 +1,26 @@
+{
+  "type": "apoli:see_invisible",
+  "hidden": true,
+  "source": "effect",
+  "opacity": 0.45,
+  "condition": {
+    "type": "apoli:and",
+    "conditions": [
+      {
+        "type": "apoli:has_command_tag",
+        "command_tag": "zy.s8"
+      },
+      {
+        "type": "apoli:scoreboard",
+        "objective": "zy.o5",
+        "comparison": ">=",
+        "compare_to": 1
+      }
+    ]
+  },
+  "bientity_condition": {
+    "type": "apoli:distance",
+    "comparison": "<=",
+    "compare_to": 32
+  }
+}

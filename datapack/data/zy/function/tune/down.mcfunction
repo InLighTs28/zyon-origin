@@ -1,4 +1,15 @@
-# wheel down with the emitter in the main hand
+#> zy:tune/down
+#
+# Molette vers le bas (accroupi) : baisse la jauge sélectionnée d'un cran.
+#
+# Appelée par : pouvoir input/tune_down
+# Scores :
+#   zy.tmode   1 quand le ZyoN tient l'Émetteur en main principale (mode régleur).
+#   zy.lct     type du sceau affiché par le régleur (même numérotation que zy.sel).
+#   zy.lcard   carte affichée par le régleur (1 sceau, 2 options du réseau…).
+#   zy.tsel    ligne choisie dans le régleur (1 entrée, 2 sortie, 3 option…).
+
+# molette vers le bas avec l'Émetteur en main principale
 scoreboard players set #dir zy.tmp -1
 execute unless score @s zy.tmode matches 1 run return 0
 tag @s add zy.cur

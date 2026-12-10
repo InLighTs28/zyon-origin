@@ -1,3 +1,15 @@
+#> zy:tune/pack
+#
+# Range tout l'état du régleur dans un seul entier pour le HUD.
+#
+# Appelée par : zy:tune/push
+# Scores :
+#   zy.tmode   1 quand le ZyoN tient l'Émetteur en main principale (mode régleur).
+#   zy.tsel    ligne choisie dans le régleur (1 entrée, 2 sortie, 3 option…).
+#   zy.lct     type du sceau affiché par le régleur (même numérotation que zy.sel).
+#   zy.tin     valeur d'entrée affichée par le régleur.
+#   zy.tout    valeur de sortie affichée par le régleur.
+
 function zy:tune/bits
 scoreboard players operation #tq zy.tmp = @s zy.tmode
 scoreboard players operation #tq zy.tmp *= #10 zy.tmp

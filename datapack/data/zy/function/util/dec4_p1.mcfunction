@@ -1,1 +1,7 @@
+#> zy:util/dec4_p1
+#
+# Écrit « $(w).$(f) » avec 1 zéro(s) de remplissage après la virgule. Macro.
+#
+# Appelée par : zy:util/dec4
+
 $data modify storage zy:m dec.s set value "$(w).0$(f)"

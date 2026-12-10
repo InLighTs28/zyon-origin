@@ -1,4 +1,20 @@
+#> zy:seal/measure
+#
+# Mesure la demi-largeur de la hitbox de l'être, au vingtième de bloc, pour adapter la taille de l'anneau.
+# Astuce : @s[dx=0,dy=0,dz=0] ne réussit que si la hitbox touche le volume testé ; on décale le volume de 0,05
+# en 0,05 et on garde le dernier qui touche.
+#
+# Exécutée en tant que et à la position de l'être.
+#
+# Appelée par : zy:seal/new
+# Scores :
+#   zy.hw      sur un porteur : demi-largeur mesurée de sa hitbox, en centièmes de bloc (voir seal/measure).
+#   zy.rs      sur un porteur : rayon de l'anneau calculé à partir de zy.hw.
+
 scoreboard players set @s zy.hw 25
+# Astuce de mesure : @s[dx=0,dy=0,dz=0] est vrai si la hitbox de l'entité touche le bloc de 1×1×1 qui part de
+# la position. En décalant cette position de 5 centièmes à chaque ligne, la dernière ligne vraie donne la
+# demi-largeur de la hitbox. Les lignes sont dans l'ordre croissant : chaque ligne vraie écrase la précédente.
 execute positioned ~0.05 ~0.05 ~-0.5 if entity @s[dx=0,dy=0,dz=0] run scoreboard players set @s zy.hw 5
 execute positioned ~0.10 ~0.05 ~-0.5 if entity @s[dx=0,dy=0,dz=0] run scoreboard players set @s zy.hw 10
 execute positioned ~0.15 ~0.05 ~-0.5 if entity @s[dx=0,dy=0,dz=0] run scoreboard players set @s zy.hw 15

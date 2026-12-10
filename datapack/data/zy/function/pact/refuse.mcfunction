@@ -1,3 +1,12 @@
+#> zy:pact/refuse
+#
+# Refus : prévient le ZyoN.
+#
+# Appelée par : zy:pact/neg
+# Scores :
+#   zy.req     demande de pacte en attente : identifiant (zy.pid) du demandeur.
+#   zy.pid     identifiant permanent du pacte : il ne change pas à la mort, contrairement à zy.id.
+
 scoreboard players operation #pp zy.tmp = @s zy.req
 scoreboard players reset @s zy.req
 tag @s add zy.pactme

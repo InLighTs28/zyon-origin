@@ -1,5 +1,20 @@
-# as the bearer in sight. In: #pk = which of its seals (player's zy.lpk). Out: #lt type, #li / #ln = seal index / count,
-# #lm mode, #v1 / #v2 live values for the line under the ring.
+#> zy:link/read
+#
+# Lit le sceau affiché du porteur visé : type (#lt), rang et nombre de ses sceaux (#li / #ln), mode (#lm) et
+# valeurs en direct (#v1 / #v2) pour la ligne sous l'anneau.
+#
+# Exécutée en tant que le porteur visé.
+#
+# Appelée par : zy:link/aim
+# Scores :
+#   zy.lpk     lequel des sceaux du porteur visé est affiché.
+#   zy.stack   sur une entité : nombre de sceaux qu'elle porte (4 au plus).
+#   zy.rr2     sur un Relais : carré de sa portée, pour comparer les distances sans racine carrée.
+#   zy.i4      Altération : débit d'entrée (0 à 4).
+#   zy.o4      Altération : débit de sortie (0 à 4).
+
+# en tant que porteur visé. Entrée : #pk = lequel de ses sceaux (zy.lpk du joueur). Sortie : #lt type, #li / #ln = rang / nombre de sceaux,
+# #lm mode, #v1 / #v2 valeurs en direct pour la ligne sous l'anneau.
 function zy:seal/stack
 scoreboard players operation #ln zy.tmp = @s zy.stack
 execute if score #ln zy.tmp matches ..0 run scoreboard players set #ln zy.tmp 1

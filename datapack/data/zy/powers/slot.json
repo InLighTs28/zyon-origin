@@ -1,0 +1,16 @@
+{
+  "type": "apoli:action_on_callback",
+  "hidden": true,
+  "entity_action_gained": {
+    "type": "apoli:execute_command",
+    "command": "function zy:slots/claim"
+  },
+  "entity_action_added": {
+    "type": "apoli:execute_command",
+    "command": "function zy:slots/claim"
+  },
+  "entity_action_lost": {
+    "type": "apoli:execute_command",
+    "command": "function zy:slots/release"
+  }
+}

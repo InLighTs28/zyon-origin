@@ -1,3 +1,9 @@
+#> zy:network/flow_step
+#
+# Un pas des impulsions le long du lien (récursif).
+#
+# Appelée par : zy:network/flow_link
+
 scoreboard players add #s zy.tmp 1
 scoreboard players remove #b zy.tmp 1
 scoreboard players operation #m zy.tmp = #s zy.tmp

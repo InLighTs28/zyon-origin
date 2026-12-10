@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "zy.adv.print_momentum.t",
+      "fallback": "Print · Momentum"
+    },
+    "description": {
+      "translate": "zy.adv.print_momentum.d",
+      "fallback": "The world blurs past. Your circuit learns what speed weighs."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "zy:zyon/root"
+}

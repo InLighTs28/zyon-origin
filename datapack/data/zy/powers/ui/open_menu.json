@@ -1,0 +1,8 @@
+{
+  "type": "apoli:action_on_callback",
+  "hidden": true,
+  "entity_action_gained": {
+    "type": "apoli:open_gui",
+    "power": "zy:menu"
+  }
+}

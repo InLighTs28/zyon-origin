@@ -1,4 +1,10 @@
-# #v (ten-thousandths, >= 0) -> storage zy:m dec.s
+#> zy:util/dec4
+#
+# Même conversion avec 4 décimales (#v en dix-millièmes).
+#
+# Appelée par : zy:type/momentum/drain, zy:type/momentum/gain
+
+# #v (dix-millièmes, >= 0) -> stockage zy:m dec.s
 scoreboard players set #k zy.tmp 10000
 scoreboard players operation #w zy.tmp = #v zy.tmp
 scoreboard players operation #w zy.tmp /= #k zy.tmp

@@ -1,5 +1,5 @@
 {
-  "parent": "zy:jammer",
+  "parent": "zy:thermal",
   "name": {
     "translate": "zy.aug.breaker.n",
     "fallback": "Circuit Breaker"
@@ -18,8 +18,8 @@
     "points": 3
   },
   "placement": [
-    0,
-    3
+    2,
+    2
   ],
   "powers": [
     "zy:aug/flag/breaker"

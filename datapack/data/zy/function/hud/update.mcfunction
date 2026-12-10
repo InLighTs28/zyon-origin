@@ -1,3 +1,12 @@
+#> zy:hud/update
+#
+# Recalcule les pourcentages du HUD (Résonance dans le palier, jauge du sceau, Impulsion / Serment) puis
+# appelle hud/state.
+#
+# Appelée par : zy:core/death, zy:core/half, zy:core/pulse, zy:core/sever, zy:debug/reset, zy:debug/seal_dummies, et 21 autres
+# Scores : zy.tier, zy.rpct, zy.res, zy.lpct, zy.count, zy.cap, zy.sel, zy.siphons, zy.ppct, zy.pulse, zy.oath
+# (définitions dans docs/GLOSSAIRE.md)
+
 execute if score @s zy.tier matches 0 run scoreboard players operation @s zy.rpct = @s zy.res
 execute if score @s zy.tier matches 0 run scoreboard players remove @s zy.rpct 0
 execute if score @s zy.tier matches 0 run scoreboard players operation @s zy.rpct *= #100 zy.tmp

@@ -1,4 +1,13 @@
-# #dir: 0 outward (operator → bearer), 1 inward (bearer → operator), 2 both
+#> zy:network/flow_col
+#
+# Choisit la couleur et le sens des impulsions de ce lien (#dir : 0 vers le porteur, 1 vers le ZyoN, 2 les
+# deux).
+#
+# Appelée par : zy:network/flow_link
+# Scores : zy.evt, zy.over, zy.integ, zy.i0, zy.i1, zy.i4, zy.i6, zy.i3, zy.o1, zy.o3, zy.o4, zy.o5
+# (définitions dans docs/GLOSSAIRE.md)
+
+# #dir : 0 vers l'extérieur (ZyoN → porteur), 1 vers l'intérieur (porteur → ZyoN), 2 les deux
 scoreboard players set #dir zy.tmp 0
 scoreboard players set #hot zy.tmp 0
 scoreboard players set #fl zy.tmp 0
@@ -34,7 +43,7 @@ execute if entity @s[tag=zy.s8] run scoreboard players operation #eout zy.tmp > 
 execute if score #ein zy.tmp matches 1.. run scoreboard players set #dir zy.tmp 1
 execute if score #eout zy.tmp matches 1.. run scoreboard players set #dir zy.tmp 0
 execute if score #ein zy.tmp matches 1.. if score #eout zy.tmp matches 1.. run scoreboard players set #dir zy.tmp 2
-# both channels closed on a seal that uses them: link paused, no pulse
+# les deux canaux fermés sur un sceau qui les utilise : lien en pause, pas d'impulsion
 execute if score #ein zy.tmp matches 0 if score #eout zy.tmp matches 0 unless entity @s[tag=zy.s2] unless entity @s[tag=zy.s7] run scoreboard players set #fl zy.tmp 1
 scoreboard players operation #lv zy.tmp = #ein zy.tmp
 scoreboard players operation #lv zy.tmp > #eout zy.tmp

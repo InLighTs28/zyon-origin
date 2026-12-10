@@ -1,3 +1,12 @@
+#> zy:hud/chrono/s_ring
+#
+# Choisit le minuteur de l'anneau, par priorité : verrou, Serment, Impulsion, recharge, Transfusion, prêt. Le
+# premier « t_* » qui renvoie 1 gagne.
+#
+# Appelée par : zy:hud/chrono
+# Scores :
+#   zy.view    1 quand le HUD est affiché (0 avec le tag zy.hudoff).
+
 scoreboard players set #tm zy.tmp 0
 scoreboard players set #tr zy.tmp 0
 scoreboard players set #tl zy.tmp 1

@@ -1,0 +1,31 @@
+{
+  "parent": "zy:jammer",
+  "name": {
+    "translate": "zy.aug.key_siphon.n",
+    "fallback": "Overcharge"
+  },
+  "description": {
+    "translate": "zy.aug.key_siphon.d",
+    "fallback": "SIPHON KEYSTONE · Surplus Flux charges the Pulse: 10 s faster per 3 Flux, and a second charge when it is ready."
+  },
+  "icon": {
+    "texture": "zy:textures/gui/badge/warn.png",
+    "width": 16,
+    "height": 16
+  },
+  "frame": "challenge",
+  "cost": {
+    "points": 4
+  },
+  "placement": [
+    8,
+    2
+  ],
+  "excludes": [
+    "zy:key_support",
+    "zy:key_control"
+  ],
+  "powers": [
+    "zy:aug/flag/key_siphon"
+  ]
+}

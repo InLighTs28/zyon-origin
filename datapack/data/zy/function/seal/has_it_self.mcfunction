@@ -1,3 +1,11 @@
+#> zy:seal/has_it_self
+#
+# Même question, vue depuis l'être lui-même.
+#
+# Appelée par : zy:debug/force_apply
+# Scores :
+#   zy.sel     sceau sélectionné : 0 Siphon, 1 Vie, 2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre.
+
 scoreboard players set #d zy.tmp 0
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 0 if entity @s[tag=zy.s0] run scoreboard players set #d zy.tmp 1
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 1 if entity @s[tag=zy.s1] run scoreboard players set #d zy.tmp 1

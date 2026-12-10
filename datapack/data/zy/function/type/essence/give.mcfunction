@@ -1,4 +1,17 @@
-# as a receiving bearer (support mode): it takes up to its cap x IN/4 x efficiency from your pool
+#> zy:type/essence/give
+#
+# Un porteur reçoit de ta réserve (mode soutien).
+#
+# Exécutée en tant que le porteur qui reçoit.
+#
+# Appelée par : zy:type/essence/support
+# Scores :
+#   zy.xs      sur un porteur de Transfusion : son modificateur, en centièmes (négatif = il perd).
+#   zy.i6      Transfusion : débit d'entrée (0 à 4).
+#   zy.eff     sur un sceau : efficacité finale = signal corrigé par la résistance magique (zy.mr).
+#   zy.xg      sur un porteur de Transfusion : gain en cours à reverser au ZyoN.
+
+# en tant que porteur qui reçoit (mode soutien) : il prend jusqu'à son plafond x ENTRÉE/4 x efficacité dans ta réserve
 scoreboard players set #x zy.tmp 0
 execute if score @s zy.xs matches 0 run scoreboard players set #x zy.tmp 600
 execute if score @s zy.xs matches 1 run scoreboard players set #x zy.tmp 200

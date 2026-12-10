@@ -1,0 +1,170 @@
+{
+  "type": "apoli:action_over_time",
+  "hidden": true,
+  "interval": 1,
+  "condition": {
+    "type": "apoli:scoreboard",
+    "objective": "zy.khl",
+    "comparison": ">=",
+    "compare_to": 1
+  },
+  "entity_action": {
+    "type": "apoli:and",
+    "actions": [
+      {
+        "type": "apoli:if_else",
+        "condition": {
+          "type": "apoli:scoreboard",
+          "objective": "zy.khl",
+          "comparison": ">=",
+          "compare_to": 64
+        },
+        "if_action": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:heal",
+              "amount": 6.4
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players remove @s zy.khl 64"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:if_else",
+        "condition": {
+          "type": "apoli:scoreboard",
+          "objective": "zy.khl",
+          "comparison": ">=",
+          "compare_to": 32
+        },
+        "if_action": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:heal",
+              "amount": 3.2
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players remove @s zy.khl 32"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:if_else",
+        "condition": {
+          "type": "apoli:scoreboard",
+          "objective": "zy.khl",
+          "comparison": ">=",
+          "compare_to": 16
+        },
+        "if_action": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:heal",
+              "amount": 1.6
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players remove @s zy.khl 16"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:if_else",
+        "condition": {
+          "type": "apoli:scoreboard",
+          "objective": "zy.khl",
+          "comparison": ">=",
+          "compare_to": 8
+        },
+        "if_action": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:heal",
+              "amount": 0.8
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players remove @s zy.khl 8"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:if_else",
+        "condition": {
+          "type": "apoli:scoreboard",
+          "objective": "zy.khl",
+          "comparison": ">=",
+          "compare_to": 4
+        },
+        "if_action": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:heal",
+              "amount": 0.4
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players remove @s zy.khl 4"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:if_else",
+        "condition": {
+          "type": "apoli:scoreboard",
+          "objective": "zy.khl",
+          "comparison": ">=",
+          "compare_to": 2
+        },
+        "if_action": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:heal",
+              "amount": 0.2
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players remove @s zy.khl 2"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:if_else",
+        "condition": {
+          "type": "apoli:scoreboard",
+          "objective": "zy.khl",
+          "comparison": ">=",
+          "compare_to": 1
+        },
+        "if_action": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:heal",
+              "amount": 0.1
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players remove @s zy.khl 1"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

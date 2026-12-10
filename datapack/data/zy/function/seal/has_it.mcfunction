@@ -1,3 +1,11 @@
+#> zy:seal/has_it
+#
+# Le sceau sélectionné est-il déjà sur la cible ? (#d = 1 si oui).
+#
+# Appelée par : zy:seal/place_check
+# Scores :
+#   zy.sel     sceau sélectionné : 0 Siphon, 1 Vie, 2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre.
+
 scoreboard players set #d zy.tmp 0
 execute if score @s zy.sel matches 0 if entity @e[tag=zy.tgt,tag=zy.s0] run scoreboard players set #d zy.tmp 1
 execute if score @s zy.sel matches 1 if entity @e[tag=zy.tgt,tag=zy.s1] run scoreboard players set #d zy.tmp 1

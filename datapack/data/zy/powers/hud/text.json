@@ -3401,6 +3401,1527 @@
                 }
               ]
             }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ff5a5a"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_slots_full",
+                  "fallback": "ZYON PLACES FULL ▸ CHOOSE ANOTHER ORIGIN",
+                  "color": "#ff5a5a",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 120
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_mate_bearer",
+                  "fallback": "PARTNER'S BEARER ▸ TUNE IT WITH THE EMITTER",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 121
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_interfered",
+                  "fallback": "INTERFERENCE ▸ A ZYON TRIED TO SEAL YOUR BEARER",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 122
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_hack_hint",
+                  "fallback": "PVP ▸ SNEAK TO HACK THIS SEAL",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 130
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ff5a5a"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_hack_alert",
+                  "fallback": "INTRUSION ▸ A ZYON IS HACKING ONE OF YOUR SEALS",
+                  "color": "#ff5a5a",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 131
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#a569f0"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_hacking",
+                  "fallback": "HACKING ▸ HOLD THE AIM",
+                  "color": "#a569f0",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 132
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_hack_stolen",
+                  "fallback": "SEAL HACKED ▸ IT NOW RUNS ON YOUR NETWORK",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 133
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_hack_cut",
+                  "fallback": "SEAL HACKED ▸ NO ROOM, THE LINK IS CUT",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 134
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ff5a5a"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_hack_lost",
+                  "fallback": "A SEAL WAS HACKED AWAY FROM YOUR NETWORK",
+                  "color": "#ff5a5a",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 135
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_ct_new",
+                  "fallback": "NEW NETWORK CONTRACT ▸ DETAILS IN CHAT",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 140
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_ct_done",
+                  "fallback": "CONTRACT FULFILLED ▸ RESONANCE PAID",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 141
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_ct_duo",
+                  "fallback": "CONTRACT FULFILLED AS A DUO ▸ +50 % RESONANCE",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 142
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ff5a5a"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_boss",
+                  "fallback": "THE DRIFT HAS MANIFESTED ▸ DEFEAT IT TOGETHER",
+                  "color": "#ff5a5a",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 150
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ff5a5a"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_boss_steal",
+                  "fallback": "THE DRIFT STOLE A SEAL ▸ -1 SLOT UNTIL IT FALLS",
+                  "color": "#ff5a5a",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 151
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_boss_won",
+                  "fallback": "THE DRIFT IS DEFEATED ▸ SEALS RECOVERED",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 152
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_boss_gone",
+                  "fallback": "THE DRIFT FADED AWAY ▸ SLOTS RESTORED",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 153
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof1",
+                  "fallback": "PROFILE ▸ SUPPORT",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 160
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof2",
+                  "fallback": "PROFILE ▸ CONTROL",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 161
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof3",
+                  "fallback": "PROFILE ▸ SIPHON",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 162
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof0",
+                  "fallback": "PROFILE OFF ▸ DOSES KEPT AS THEY ARE",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 163
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof_saved",
+                  "fallback": "PROFILE SAVED ▸ DOSES OF THE LAST TUNED BEARER",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 164
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof_sent",
+                  "fallback": "PROFILE SENT TO YOUR PARTNER",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 165
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#a569f0"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof_got",
+                  "fallback": "YOUR PARTNER SENT YOU A PROFILE",
+                  "color": "#a569f0",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 166
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_no_mate",
+                  "fallback": "NO PACT PARTNER ONLINE",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 167
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof_none",
+                  "fallback": "NO PROFILE ACTIVE ▸ PICK ONE FIRST",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 168
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.mp_prof_noaim",
+                  "fallback": "NOTHING TO SAVE ▸ TUNE A BEARER FIRST",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 169
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_missing",
+                  "fallback": "SEAL LOCKED ▸ GET ITS PRINT (CFG 8)",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 170
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_relay",
+                  "fallback": "PRINT ACQUIRED ▸ RELAY SEAL UNLOCKED",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 172
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_momentum",
+                  "fallback": "PRINT ACQUIRED ▸ MOMENTUM SEAL UNLOCKED",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 173
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_alteration",
+                  "fallback": "PRINT ACQUIRED ▸ ALTERATION SEAL UNLOCKED",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 174
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_perception",
+                  "fallback": "PRINT ACQUIRED ▸ PERCEPTION SEAL UNLOCKED",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 175
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_transfusion",
+                  "fallback": "PRINT ACQUIRED ▸ TRANSFUSION SEAL UNLOCKED",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 176
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_anchor",
+                  "fallback": "PRINT ACQUIRED ▸ ANCHOR SEAL UNLOCKED",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 177
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#a569f0"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.disc_s",
+                  "fallback": "DISCOVERY ▸ +800 RESONANCE",
+                  "color": "#a569f0",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 178
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#a569f0"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.disc_b",
+                  "fallback": "RARE BIOME ▸ +400 RESONANCE",
+                  "color": "#a569f0",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 179
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.explore",
+                  "fallback": "EXPLORER RANK ▸ +1 AUGMENT POINT",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 180
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.siph_worn",
+                  "fallback": "SIPHON WORN ▸ ITS RESONANCE -10 %",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 181
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#60dc60"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.siph_fresh",
+                  "fallback": "SIPHON RESTED ▸ FULL RESONANCE AGAIN",
+                  "color": "#60dc60",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 182
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.tree_rebuilt",
+                  "fallback": "AUGMENT TREE REBUILT ▸ POINTS REFUNDED",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 183
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
           }
         ],
         "fadein": 0,
@@ -3884,7 +5405,7 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr2",
                   "comparison": ">=",
                   "compare_to": 1
                 }
@@ -3893,8 +5414,8 @@
           },
           {
             "text": {
-              "translate": "zy.hud.dial.lock1",
-              "fallback": "TIER 1 REQUIRED",
+              "translate": "zy.hud.dial.lockp",
+              "fallback": "PRINT REQUIRED",
               "color": "#ff5252",
               "font": "zy:term"
             },
@@ -3920,7 +5441,7 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr2",
                   "comparison": "<",
                   "compare_to": 1
                 }
@@ -3956,17 +5477,17 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr3",
                   "comparison": ">=",
-                  "compare_to": 2
+                  "compare_to": 1
                 }
               ]
             }
           },
           {
             "text": {
-              "translate": "zy.hud.dial.lock2",
-              "fallback": "TIER 2 REQUIRED",
+              "translate": "zy.hud.dial.lockp",
+              "fallback": "PRINT REQUIRED",
               "color": "#ff5252",
               "font": "zy:term"
             },
@@ -3992,9 +5513,9 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr3",
                   "comparison": "<",
-                  "compare_to": 2
+                  "compare_to": 1
                 }
               ]
             }
@@ -4028,17 +5549,17 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr4",
                   "comparison": ">=",
-                  "compare_to": 3
+                  "compare_to": 1
                 }
               ]
             }
           },
           {
             "text": {
-              "translate": "zy.hud.dial.lock3",
-              "fallback": "TIER 3 REQUIRED",
+              "translate": "zy.hud.dial.lockp",
+              "fallback": "PRINT REQUIRED",
               "color": "#ff5252",
               "font": "zy:term"
             },
@@ -4064,9 +5585,9 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr4",
                   "comparison": "<",
-                  "compare_to": 3
+                  "compare_to": 1
                 }
               ]
             }
@@ -4100,17 +5621,17 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr5",
                   "comparison": ">=",
-                  "compare_to": 4
+                  "compare_to": 1
                 }
               ]
             }
           },
           {
             "text": {
-              "translate": "zy.hud.dial.lock4",
-              "fallback": "TIER 4 REQUIRED",
+              "translate": "zy.hud.dial.lockp",
+              "fallback": "PRINT REQUIRED",
               "color": "#ff5252",
               "font": "zy:term"
             },
@@ -4136,9 +5657,9 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr5",
                   "comparison": "<",
-                  "compare_to": 4
+                  "compare_to": 1
                 }
               ]
             }
@@ -4172,17 +5693,17 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr6",
                   "comparison": ">=",
-                  "compare_to": 5
+                  "compare_to": 1
                 }
               ]
             }
           },
           {
             "text": {
-              "translate": "zy.hud.dial.lock5",
-              "fallback": "TIER 5 REQUIRED",
+              "translate": "zy.hud.dial.lockp",
+              "fallback": "PRINT REQUIRED",
               "color": "#ff5252",
               "font": "zy:term"
             },
@@ -4208,9 +5729,9 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr6",
                   "comparison": "<",
-                  "compare_to": 5
+                  "compare_to": 1
                 }
               ]
             }
@@ -4244,17 +5765,17 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr7",
                   "comparison": ">=",
-                  "compare_to": 6
+                  "compare_to": 1
                 }
               ]
             }
           },
           {
             "text": {
-              "translate": "zy.hud.dial.lock6",
-              "fallback": "TIER 6 REQUIRED",
+              "translate": "zy.hud.dial.lockp",
+              "fallback": "PRINT REQUIRED",
               "color": "#ff5252",
               "font": "zy:term"
             },
@@ -4280,9 +5801,9 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr7",
                   "comparison": "<",
-                  "compare_to": 6
+                  "compare_to": 1
                 }
               ]
             }
@@ -4316,17 +5837,17 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr5",
                   "comparison": ">=",
-                  "compare_to": 4
+                  "compare_to": 1
                 }
               ]
             }
           },
           {
             "text": {
-              "translate": "zy.hud.dial.lock4",
-              "fallback": "TIER 4 REQUIRED",
+              "translate": "zy.hud.dial.lockp",
+              "fallback": "PRINT REQUIRED",
               "color": "#ff5252",
               "font": "zy:term"
             },
@@ -4352,9 +5873,9 @@
                 },
                 {
                   "type": "apoli:scoreboard",
-                  "objective": "zy.tier",
+                  "objective": "zy.pr5",
                   "comparison": "<",
-                  "compare_to": 4
+                  "compare_to": 1
                 }
               ]
             }
@@ -10697,7 +12218,7 @@
           {
             "text": {
               "translate": "zy.tune.you.1",
-              "fallback": "YOU: ISOLATED",
+              "fallback": "YOU: SEND ONLY",
               "font": "zy:tune",
               "color": "#e6f7ff"
             },

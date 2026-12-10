@@ -1,3 +1,13 @@
+#> zy:hud/plate_lookup
+#
+# Table « numéro de notification → largeur de la plaque en pixels » (#pw), calculée par zy_plate.py en
+# mesurant le texte anglais et français. Une table de « return run » est la façon la plus rapide de faire un
+# switch en mcfunction.
+#
+# Appelée par : zy:hud/plate_new
+# Scores :
+#   zy.note    numéro de la dernière notification. Le texte est dans powers/hud/text.json et le fichier lang.
+
 execute if score @s zy.note matches 1 run return run scoreboard players set #pw zy.tmp 191
 execute if score @s zy.note matches 2 run return run scoreboard players set #pw zy.tmp 93
 execute if score @s zy.note matches 3 run return run scoreboard players set #pw zy.tmp 199
@@ -85,3 +95,42 @@ execute if score @s zy.note matches 90 run return run scoreboard players set #pw
 execute if score @s zy.note matches 91 run return run scoreboard players set #pw zy.tmp 161
 execute if score @s zy.note matches 92 run return run scoreboard players set #pw zy.tmp 173
 execute if score @s zy.note matches 93 run return run scoreboard players set #pw zy.tmp 1265
+execute if score @s zy.note matches 120 run return run scoreboard players set #pw zy.tmp 264
+execute if score @s zy.note matches 121 run return run scoreboard players set #pw zy.tmp 2262
+execute if score @s zy.note matches 122 run return run scoreboard players set #pw zy.tmp 1274
+execute if score @s zy.note matches 130 run return run scoreboard players set #pw zy.tmp 1238
+execute if score @s zy.note matches 131 run return run scoreboard players set #pw zy.tmp 268
+execute if score @s zy.note matches 132 run return run scoreboard players set #pw zy.tmp 3150
+execute if score @s zy.note matches 133 run return run scoreboard players set #pw zy.tmp 4240
+execute if score @s zy.note matches 134 run return run scoreboard players set #pw zy.tmp 4224
+execute if score @s zy.note matches 135 run return run scoreboard players set #pw zy.tmp 239
+execute if score @s zy.note matches 140 run return run scoreboard players set #pw zy.tmp 2266
+execute if score @s zy.note matches 141 run return run scoreboard players set #pw zy.tmp 4210
+execute if score @s zy.note matches 142 run return run scoreboard players set #pw zy.tmp 4264
+execute if score @s zy.note matches 150 run return run scoreboard players set #pw zy.tmp 266
+execute if score @s zy.note matches 151 run return run scoreboard players set #pw zy.tmp 299
+execute if score @s zy.note matches 152 run return run scoreboard players set #pw zy.tmp 4236
+execute if score @s zy.note matches 153 run return run scoreboard players set #pw zy.tmp 1236
+execute if score @s zy.note matches 160 run return run scoreboard players set #pw zy.tmp 2108
+execute if score @s zy.note matches 161 run return run scoreboard players set #pw zy.tmp 2108
+execute if score @s zy.note matches 162 run return run scoreboard players set #pw zy.tmp 2100
+execute if score @s zy.note matches 163 run return run scoreboard players set #pw zy.tmp 2212
+execute if score @s zy.note matches 164 run return run scoreboard players set #pw zy.tmp 4270
+execute if score @s zy.note matches 165 run return run scoreboard players set #pw zy.tmp 4181
+execute if score @s zy.note matches 166 run return run scoreboard players set #pw zy.tmp 3205
+execute if score @s zy.note matches 167 run return run scoreboard players set #pw zy.tmp 1203
+execute if score @s zy.note matches 168 run return run scoreboard players set #pw zy.tmp 1196
+execute if score @s zy.note matches 169 run return run scoreboard players set #pw zy.tmp 1260
+execute if score @s zy.note matches 170 run return run scoreboard players set #pw zy.tmp 1234
+execute if score @s zy.note matches 172 run return run scoreboard players set #pw zy.tmp 4214
+execute if score @s zy.note matches 173 run return run scoreboard players set #pw zy.tmp 4232
+execute if score @s zy.note matches 174 run return run scoreboard players set #pw zy.tmp 4242
+execute if score @s zy.note matches 175 run return run scoreboard players set #pw zy.tmp 4242
+execute if score @s zy.note matches 176 run return run scoreboard players set #pw zy.tmp 4248
+execute if score @s zy.note matches 177 run return run scoreboard players set #pw zy.tmp 4220
+execute if score @s zy.note matches 178 run return run scoreboard players set #pw zy.tmp 3168
+execute if score @s zy.note matches 179 run return run scoreboard players set #pw zy.tmp 3164
+execute if score @s zy.note matches 180 run return run scoreboard players set #pw zy.tmp 4225
+execute if score @s zy.note matches 181 run return run scoreboard players set #pw zy.tmp 1191
+execute if score @s zy.note matches 182 run return run scoreboard players set #pw zy.tmp 4214
+execute if score @s zy.note matches 183 run return run scoreboard players set #pw zy.tmp 2226

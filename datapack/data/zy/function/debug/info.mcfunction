@@ -1,3 +1,11 @@
+#> zy:debug/info
+#
+# Affiche l'état du réseau dans le chat.
+#
+# Appelée par : zy:debug/help
+# Scores : zy.dbg, zy.tier, zy.res, zy.count, zy.cap, zy.siphons, zy.range, zy.rate, zy.ndorm, zy.food,
+# zy.pulsecd, zy.lock (définitions dans docs/GLOSSAIRE.md)
+
 function zy:debug/guard
 function zy:core/begin
 function zy:core/count

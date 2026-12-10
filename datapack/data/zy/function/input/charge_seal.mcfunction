@@ -1,3 +1,13 @@
+#> zy:input/charge_seal
+#
+# Charge la main pour sceller (5 s, 10 s avec l'augmentation Main tenace).
+#
+# Appelée par : zy:dial/close, zy:input/p_release
+# Scores :
+#   zy.charge  1 pendant qu'un toucher chargé est armé.
+#   zy.cmode   mode du toucher chargé (1 normal, 2 à travers les blocs…).
+#   zy.a11     augmentation « Charge persistante » : rang acheté (0 = non prise).
+
 scoreboard players set @s zy.charge 100
 scoreboard players set @s zy.cmode 1
 function zy:msg/charge_seal

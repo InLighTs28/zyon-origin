@@ -1,0 +1,1599 @@
+{
+  "type": "apoli:gui",
+  "hidden": true,
+  "id": "zy:menu",
+  "open_with_key": false,
+  "show_inventory": false,
+  "show_vanilla_background": true,
+  "memory": false,
+  "width": 320,
+  "height": 214,
+  "elements": [
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.menu.tab.keys",
+        "fallback": "Controls"
+      },
+      "x": 6,
+      "y": 6,
+      "width": 48,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "press_condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "!=",
+        "compare_to": 1
+      },
+      "action_on_press": {
+        "type": "apoli:and",
+        "actions": [
+          {
+            "type": "apoli:execute_command",
+            "command": "scoreboard players set @s zy.mpage 1"
+          },
+          {
+            "type": "apoli:execute_command",
+            "command": "playsound zy:ui.blip player @s ~ ~ ~ 0.5 1.4"
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.menu.tab.hud",
+        "fallback": "HUD"
+      },
+      "x": 56,
+      "y": 6,
+      "width": 48,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "press_condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "!=",
+        "compare_to": 2
+      },
+      "action_on_press": {
+        "type": "apoli:and",
+        "actions": [
+          {
+            "type": "apoli:execute_command",
+            "command": "scoreboard players set @s zy.mpage 2"
+          },
+          {
+            "type": "apoli:execute_command",
+            "command": "playsound zy:ui.blip player @s ~ ~ ~ 0.5 1.4"
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.menu.tab.net",
+        "fallback": "Network"
+      },
+      "x": 106,
+      "y": 6,
+      "width": 48,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "press_condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "!=",
+        "compare_to": 3
+      },
+      "action_on_press": {
+        "type": "apoli:and",
+        "actions": [
+          {
+            "type": "apoli:execute_command",
+            "command": "scoreboard players set @s zy.mpage 3"
+          },
+          {
+            "type": "apoli:execute_command",
+            "command": "playsound zy:ui.blip player @s ~ ~ ~ 0.5 1.4"
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.menu.close",
+        "fallback": "Close"
+      },
+      "x": 258,
+      "y": 6,
+      "width": 56,
+      "height": 18,
+      "text_color": "#FFC040",
+      "action_on_press": {
+        "type": "apoli:close_gui",
+        "gui": "zy:menu"
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": [
+        "",
+        {
+          "translate": "zy.cfg.keys_title",
+          "fallback": "━━ ZYON · CONTROLS ━━",
+          "color": "aqua",
+          "bold": true
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k1",
+          "fallback": "▸ Primary key (tap): charge your hand, then RIGHT-CLICK a being to seal it (no hit, no aggro)",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k1b",
+          "fallback": "▸ Sneak + primary key: seal yourself",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k2",
+          "fallback": "▸ Primary key (hold 0.5 s): shatter the bearer you aim at (up to 48 m; otherwise right-click it)",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k3",
+          "fallback": "▸ Primary key (hold 1.5 s): dissolve your whole network",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k4",
+          "fallback": "▸ Hold the secondary key: seal dial, move the mouse left/right, release to charge",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k5",
+          "fallback": "▸ Sneak + scroll: next / previous seal",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k6",
+          "fallback": "▸ 3rd key: tap = Siphon ⇄ last seal · hold = network card (read only)",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k10",
+          "fallback": "▸ Link Emitter in the main hand: aim at a bearer, sneak + wheel = dose, right-click = next gauge / seal",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k7",
+          "fallback": "▸ Sneak + secondary key: Pulse / Great Oath",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k9",
+          "fallback": "▸ \"Open Skill Tree\" key (Apoli): augmentation tree",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k11",
+          "fallback": "▸ This console: /trigger zy.cfg set 2 (controls), 3 (HUD), 5 (network)",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k12",
+          "fallback": "▸ Emitter in hand, aimed at nothing, right-click: next profile (Support → Control → Siphon)",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.k13",
+          "fallback": "▸ Team console: /trigger zy.cfg set 7 · contract of the day: /trigger zy.cfg set 6",
+          "color": "gray"
+        }
+      ],
+      "x": 10,
+      "y": 30,
+      "width": 300,
+      "scale": 0.85,
+      "condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "==",
+        "compare_to": 1
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": [
+        "",
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "zy.cfg.g_title",
+          "fallback": "━━ ZYON · READING THE HUD ━━",
+          "color": "aqua",
+          "bold": true
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g1",
+          "fallback": "Flux (left arc): your hunger, the fuel",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g2",
+          "fallback": "Resonance (right arc): progress to the next tier",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g3",
+          "fallback": "Tier pips (far right): 0 to 7",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g4",
+          "fallback": "Sync (top arc): ≥75% overclock, 0% drift",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g5",
+          "fallback": "Bandwidth (bottom arc): seals used / max",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g6",
+          "fallback": "Dots under it: active Siphons",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g7",
+          "fallback": "Top sigil: armed seal; its ring = charged hand",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g8",
+          "fallback": "Alert icon (right)",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.g9",
+          "fallback": "Large circle: Pulse (gold) / Oath (violet) / lock (red) timer",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.gA",
+          "fallback": "Diamond (bottom): Pulse ready",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        " ",
+        {
+          "translate": "zy.cfg.gB",
+          "fallback": "Small ring (centre): hold progress",
+          "color": "gray"
+        },
+        "\n",
+        "   ",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        {
+          "translate": "zy.cfg.ga1",
+          "fallback": "  gold: a node is dormant, get back in range",
+          "color": "gray"
+        },
+        "\n",
+        "   ",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        {
+          "translate": "zy.cfg.ga2",
+          "fallback": "  red: overload armed, hands off",
+          "color": "gray"
+        },
+        "\n",
+        "   ",
+        {
+          "text": "",
+          "font": "zy:ui",
+          "color": "white"
+        },
+        {
+          "translate": "zy.cfg.ga3",
+          "fallback": "  drop: Flux ≤ 6, eat or siphon now",
+          "color": "gray"
+        },
+        "\n",
+        {
+          "translate": "zy.cfg.g_more",
+          "fallback": "Full diagram: origin screen › HUD.",
+          "color": "dark_aqua"
+        }
+      ],
+      "x": 10,
+      "y": 30,
+      "width": 300,
+      "scale": 0.85,
+      "condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "==",
+        "compare_to": 2
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": [
+        "",
+        {
+          "translate": "zy.menu.net.title",
+          "fallback": "━━ YOUR NETWORK, LIVE ━━",
+          "color": "aqua",
+          "bold": true
+        },
+        "\n",
+        {
+          "translate": "zy.menu.net.flux",
+          "fallback": "Flux",
+          "color": "#ffc040"
+        },
+        {
+          "text": " $(resource(zy:hud/flux)) / 10",
+          "color": "white"
+        },
+        "   ",
+        {
+          "translate": "zy.menu.net.sync",
+          "fallback": "Sync",
+          "color": "#5ae6ff"
+        },
+        {
+          "text": " $(resource(zy:hud/sync) * 10) %",
+          "color": "white"
+        },
+        "\n",
+        {
+          "translate": "zy.menu.net.res",
+          "fallback": "Resonance",
+          "color": "#a569f0"
+        },
+        {
+          "text": " $(resource(zy:hud/res) * 10) %",
+          "color": "white"
+        },
+        "   ",
+        {
+          "translate": "zy.menu.net.tier",
+          "fallback": "tier",
+          "color": "gray"
+        },
+        {
+          "text": " $(resource(zy:hud/tier)) / 7",
+          "color": "white"
+        },
+        "\n",
+        {
+          "translate": "zy.menu.net.seals",
+          "fallback": "Seals used",
+          "color": "#60dc60"
+        },
+        {
+          "text": " $(resource(zy:hud/used)) / $(resource(zy:hud/cap))",
+          "color": "white"
+        },
+        "   ",
+        {
+          "translate": "zy.menu.net.siph",
+          "fallback": "Siphons",
+          "color": "#ff5a5a"
+        },
+        {
+          "text": " $(resource(zy:hud/siph))",
+          "color": "white"
+        },
+        "\n",
+        "\n",
+        {
+          "translate": "zy.menu.net.hint",
+          "fallback": "Tune each link with the Link Emitter in your main hand. Sync ≥ 75 % overclocks the network, 0 % makes it drift. Flux ≤ 3/10: eat or siphon now.",
+          "color": "dark_aqua"
+        }
+      ],
+      "x": 10,
+      "y": 30,
+      "width": 300,
+      "scale": 0.95,
+      "condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "==",
+        "compare_to": 3
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.menu.hud_toggle",
+        "fallback": "HUD on / off"
+      },
+      "anchor": "bottom_right",
+      "x": -8,
+      "y": -6,
+      "width": 96,
+      "height": 16,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": ">=",
+            "compare_to": 2
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "<=",
+            "compare_to": 3
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:cfg/hud_cycle"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.menu.tab.team",
+        "fallback": "Team"
+      },
+      "x": 156,
+      "y": 6,
+      "width": 48,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "press_condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "!=",
+        "compare_to": 4
+      },
+      "action_on_press": {
+        "type": "apoli:and",
+        "actions": [
+          {
+            "type": "apoli:execute_command",
+            "command": "scoreboard players set @s zy.mpage 4"
+          },
+          {
+            "type": "apoli:execute_command",
+            "command": "playsound zy:ui.blip player @s ~ ~ ~ 0.5 1.4"
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.mp.menu.title",
+        "fallback": "━━ EMITTER PROFILES ━━",
+        "color": "aqua",
+        "bold": true
+      },
+      "x": 10,
+      "y": 30,
+      "width": 300,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.mp.menu.hint",
+        "fallback": "A profile sets every gauge of your bearers at once, and of each new seal. Save = the doses of the last bearer you tuned. Emitter aimed at nothing + right-click = next profile.",
+        "color": "gray"
+      },
+      "x": 10,
+      "y": 44,
+      "width": 300,
+      "scale": 0.8,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": [
+        "▶ ",
+        {
+          "translate": "zy.mp.prof.1",
+          "fallback": "Support"
+        }
+      ],
+      "x": 10,
+      "y": 84,
+      "width": 72,
+      "height": 18,
+      "text_color": "#FFC040",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.prof",
+            "comparison": "==",
+            "compare_to": 1
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/use1"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.mp.prof.1",
+        "fallback": "Support"
+      },
+      "x": 10,
+      "y": 84,
+      "width": 72,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.prof",
+            "comparison": "==",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/use1"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": [
+        "▶ ",
+        {
+          "translate": "zy.mp.prof.2",
+          "fallback": "Control"
+        }
+      ],
+      "x": 86,
+      "y": 84,
+      "width": 72,
+      "height": 18,
+      "text_color": "#FFC040",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.prof",
+            "comparison": "==",
+            "compare_to": 2
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/use2"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.mp.prof.2",
+        "fallback": "Control"
+      },
+      "x": 86,
+      "y": 84,
+      "width": 72,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.prof",
+            "comparison": "==",
+            "compare_to": 2,
+            "inverted": true
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/use2"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": [
+        "▶ ",
+        {
+          "translate": "zy.mp.prof.3",
+          "fallback": "Siphon"
+        }
+      ],
+      "x": 162,
+      "y": 84,
+      "width": 72,
+      "height": 18,
+      "text_color": "#FFC040",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.prof",
+            "comparison": "==",
+            "compare_to": 3
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/use3"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.mp.prof.3",
+        "fallback": "Siphon"
+      },
+      "x": 162,
+      "y": 84,
+      "width": 72,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.prof",
+            "comparison": "==",
+            "compare_to": 3,
+            "inverted": true
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/use3"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.mp.prof.off",
+        "fallback": "Off"
+      },
+      "x": 238,
+      "y": 84,
+      "width": 72,
+      "height": 18,
+      "text_color": "#A8A8C0",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/off"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.mp.prof.save",
+        "fallback": "Save the last tuned bearer"
+      },
+      "x": 10,
+      "y": 108,
+      "width": 148,
+      "height": 18,
+      "text_color": "#60DC60",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          }
+        ]
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/save"
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.mp.prof.share",
+        "fallback": "Send to my partner"
+      },
+      "x": 162,
+      "y": 108,
+      "width": 148,
+      "height": 18,
+      "text_color": "#C896FF",
+      "hover_text_color": "#FFFFFF",
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          }
+        ]
+      },
+      "press_condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mate",
+        "comparison": ">=",
+        "compare_to": 1
+      },
+      "action_on_press": {
+        "type": "apoli:execute_command",
+        "command": "function zy:multi/prof/share"
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.mp.menu.mate_on",
+        "fallback": "Pact partner online: shared Flux, each tunes the other's seals at the Emitter.",
+        "color": "#60dc60"
+      },
+      "x": 10,
+      "y": 136,
+      "width": 300,
+      "scale": 0.85,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mate",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.mp.menu.mate_off",
+        "fallback": "No ZyoN partner: seal another ZyoN with their consent to pair up.",
+        "color": "#a8a8c0"
+      },
+      "x": 10,
+      "y": 136,
+      "width": 300,
+      "scale": 0.85,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mate",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.mp.menu.more",
+        "fallback": "Contract of the day: /trigger zy.cfg set 6. PvP mode: aim at a rival's bearer with the Emitter and stay crouched to hack it.",
+        "color": "dark_aqua"
+      },
+      "x": 10,
+      "y": 160,
+      "width": 300,
+      "scale": 0.8,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 4
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:button",
+      "text": {
+        "translate": "zy.menu.tab.prints",
+        "fallback": "Prints"
+      },
+      "x": 206,
+      "y": 6,
+      "width": 50,
+      "height": 18,
+      "text_color": "#A0E8FF",
+      "hover_text_color": "#FFFFFF",
+      "press_condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mpage",
+        "comparison": "!=",
+        "compare_to": 5
+      },
+      "action_on_press": {
+        "type": "apoli:and",
+        "actions": [
+          {
+            "type": "apoli:execute_command",
+            "command": "scoreboard players set @s zy.mpage 5"
+          },
+          {
+            "type": "apoli:execute_command",
+            "command": "playsound zy:ui.blip player @s ~ ~ ~ 0.5 1.4"
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.title",
+        "fallback": "━━ SEAL PRINTS ━━",
+        "color": "aqua",
+        "bold": true
+      },
+      "x": 10,
+      "y": 30,
+      "width": 300,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.base",
+        "fallback": "Siphon and Life: from the start. The others, in any order:",
+        "color": "gray"
+      },
+      "x": 10,
+      "y": 44,
+      "width": 300,
+      "scale": 0.8,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.relay",
+        "fallback": "Relay",
+        "color": "#ff9628",
+        "bold": true
+      },
+      "x": 10,
+      "y": 58,
+      "width": 80,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.ok",
+        "fallback": "✔ acquired",
+        "color": "#60dc60"
+      },
+      "x": 92,
+      "y": 58,
+      "width": 218,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr2",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.relay.hint",
+        "fallback": "Have 2 bearers sealed at once, more than 10 blocks apart.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 58,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr2",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.momentum",
+        "fallback": "Momentum",
+        "color": "#409cff",
+        "bold": true
+      },
+      "x": 10,
+      "y": 79,
+      "width": 80,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.ok",
+        "fallback": "✔ acquired",
+        "color": "#60dc60"
+      },
+      "x": 92,
+      "y": 79,
+      "width": 218,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr3",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.momentum.hint",
+        "fallback": "Travel fast for 15 s in a row (8+ blocks/s: elytra, horse, boat, minecart, sprint under Speed).",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 79,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr3",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.alteration",
+        "fallback": "Alteration",
+        "color": "#60dc60",
+        "bold": true
+      },
+      "x": 10,
+      "y": 100,
+      "width": 80,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.ok",
+        "fallback": "✔ acquired",
+        "color": "#60dc60"
+      },
+      "x": 92,
+      "y": 100,
+      "width": 218,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr4",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.alteration.hint",
+        "fallback": "Carry 3 different visible effects at once (potions, beacon, food...).",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 100,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr4",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.perception",
+        "fallback": "Perception",
+        "color": "#dce4ff",
+        "bold": true
+      },
+      "x": 10,
+      "y": 121,
+      "width": 80,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.ok",
+        "fallback": "✔ acquired",
+        "color": "#60dc60"
+      },
+      "x": 92,
+      "y": 121,
+      "width": 218,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr5",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.perception.hint",
+        "fallback": "Kill an invisible or erased being, or spend 60 s in total darkness or in an Ancient City.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 121,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr5",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.transfusion",
+        "fallback": "Transfusion",
+        "color": "#ffc838",
+        "bold": true
+      },
+      "x": 10,
+      "y": 142,
+      "width": 80,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.ok",
+        "fallback": "✔ acquired",
+        "color": "#60dc60"
+      },
+      "x": 92,
+      "y": 142,
+      "width": 218,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr6",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.transfusion.hint",
+        "fallback": "Let your Life seals heal allied bearers for 40 HP in total (not monsters, not yourself).",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 142,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr6",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.anchor",
+        "fallback": "Anchor",
+        "color": "#e850e8",
+        "bold": true
+      },
+      "x": 10,
+      "y": 163,
+      "width": 80,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.ok",
+        "fallback": "✔ acquired",
+        "color": "#60dc60"
+      },
+      "x": 92,
+      "y": 163,
+      "width": 218,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr7",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.anchor.hint",
+        "fallback": "Set foot in the Nether and in the End, or travel 30+ blocks with one ender pearl.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 163,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr7",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.menu.more",
+        "fallback": "Tiers still give the power (seals, range, upgrades). /trigger zy.cfg set 8: discoveries and Siphon wear in the chat.",
+        "color": "dark_aqua"
+      },
+      "x": 10,
+      "y": 188,
+      "width": 300,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          }
+        ]
+      }
+    }
+  ]
+}

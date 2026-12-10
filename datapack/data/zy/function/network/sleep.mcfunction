@@ -1,3 +1,14 @@
+#> zy:network/sleep
+#
+# Le porteur sort de portée : son sceau s'endort (tag zy.dormant), il ne coûte ni ne rapporte plus.
+#
+# Exécutée en tant que le porteur.
+#
+# Appelée par : zy:core/critical, zy:debug/collapse, zy:network/links
+# Scores :
+#   zy.dorm    sur un sceau : ticks restants avant le sommeil quand il est trop loin de son ZyoN.
+#   zy.over    1 quand le ZyoN est en surcharge (plus de sceaux que son plafond).
+
 tag @s add zy.dormant
 tag @s remove zy.mine
 scoreboard players set @s zy.dorm 0

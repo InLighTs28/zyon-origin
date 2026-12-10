@@ -1,3 +1,13 @@
+#> zy:hud/chrono/s_tl_push
+#
+# Envoie l'arc haut-gauche au client s'il a changé (même principe que s_ring_push).
+#
+# Appelée par : zy:hud/chrono/s_tl
+# Scores :
+#   zy.qtla    arc haut-gauche : 1 quand une animation est en cours.
+#   zy.qtle    arc haut-gauche : fin déjà envoyée (le client anime l'arc seul).
+#   zy.qtlm    arc haut-gauche : durée totale déjà envoyée.
+
 execute if score #tm zy.tmp matches 0 if score @s zy.qtla matches 1 run apoli:resource set @s zy:hud/chrono_tl_a 0
 execute if score #tm zy.tmp matches 0 run return run scoreboard players set @s zy.qtla 0
 scoreboard players operation #te zy.tmp = #gt zy.tmp

@@ -1,9 +1,23 @@
-# as a giving bearer: share = its stat x efficiency x IN/4 x network rate, never more than what is left of your cap
+#> zy:type/essence/take
+#
+# Part cédée par un porteur : statistique × efficacité × ENTRÉE/4 × débit, sans dépasser ce qu'il reste du
+# plafond. Ce qu'il donne déjà est rajouté pour lire sa vraie valeur.
+#
+# Exécutée en tant que le porteur.
+#
+# Appelée par : zy:type/essence/drain
+# Scores :
+#   zy.xs      sur un porteur de Transfusion : son modificateur, en centièmes (négatif = il perd).
+#   zy.xg      sur un porteur de Transfusion : gain en cours à reverser au ZyoN.
+#   zy.eff     sur un sceau : efficacité finale = signal corrigé par la résistance magique (zy.mr).
+#   zy.i6      Transfusion : débit d'entrée (0 à 4).
+
+# en tant que porteur qui donne : part = sa statistique x efficacité x ENTRÉE/4 x débit du réseau, jamais plus que ce qui reste sous ton plafond
 scoreboard players set #x zy.tmp 0
 execute if score @s zy.xs matches 0 store result score #x zy.tmp run attribute @s minecraft:generic.armor get 100
 execute if score @s zy.xs matches 1 store result score #x zy.tmp run attribute @s minecraft:generic.attack_damage get 100
 execute if score @s zy.xs matches 2 store result score #x zy.tmp run attribute @s minecraft:generic.max_health get 100
-# what it already gives is part of its real stat
+# ce qu'il donne déjà fait partie de sa vraie statistique
 scoreboard players operation #x zy.tmp -= @s zy.xg
 execute if score #x zy.tmp matches ..0 run scoreboard players set #x zy.tmp 0
 scoreboard players operation #x zy.tmp *= @s zy.eff

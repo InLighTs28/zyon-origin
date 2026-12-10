@@ -1,0 +1,61 @@
+{
+  "type": "apoli:action_over_time",
+  "hidden": true,
+  "interval": 5,
+  "condition": {
+    "type": "apoli:and",
+    "conditions": [
+      {
+        "type": "apoli:scoreboard",
+        "objective": "zy.gld",
+        "comparison": ">=",
+        "compare_to": 1
+      },
+      {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mgp",
+        "comparison": ">=",
+        "compare_to": 1
+      }
+    ]
+  },
+  "entity_action": {
+    "type": "apoli:if_else",
+    "condition": {
+      "type": "apoli:scoreboard",
+      "objective": "zy.mgp",
+      "comparison": ">=",
+      "compare_to": 200
+    },
+    "if_action": {
+      "type": "apoli:add_velocity",
+      "reference": "rotation",
+      "x": 0,
+      "y": 0,
+      "z": 0.05
+    },
+    "else_action": {
+      "type": "apoli:if_else",
+      "condition": {
+        "type": "apoli:scoreboard",
+        "objective": "zy.mgp",
+        "comparison": ">=",
+        "compare_to": 100
+      },
+      "if_action": {
+        "type": "apoli:add_velocity",
+        "reference": "rotation",
+        "x": 0,
+        "y": 0,
+        "z": 0.035
+      },
+      "else_action": {
+        "type": "apoli:add_velocity",
+        "reference": "rotation",
+        "x": 0,
+        "y": 0,
+        "z": 0.02
+      }
+    }
+  }
+}

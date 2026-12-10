@@ -1,3 +1,15 @@
+#> zy:core/tick
+#
+# Cœur d'un ZyoN, à chaque tick : ouvre le contexte, gère les entrées (touches maintenues, main chargée), les
+# minuteurs, le HUD, le flux, l'Émetteur, et appelle core/second une fois par seconde. Se termine par
+# core/end.
+#
+# Exécutée en tant que et à la position de chaque joueur ZyoN (tag zy.z), depuis zy:tick.
+#
+# Appelée par : zy:tick
+# Scores : zy.charge, zy.over, zy.sec, zy.pulse, zy.oath, zy.lock, zy.msg, zy.pulsecd, zy.esskeep, zy.adot,
+# zy.mtier (définitions dans docs/GLOSSAIRE.md)
+
 function zy:core/begin
 execute if entity @s[tag=zy.holdp] run function zy:input/p_hold
 execute if entity @s[tag=zy.conp] run function zy:rcon/hold
@@ -19,5 +31,7 @@ function zy:hud/chrono
 function zy:hud/plate
 function zy:network/flow
 function zy:link/aim
+execute unless score @s zy.adot matches 1 if score @s zy.charge matches 1.. run function zy:aim/dot
+execute unless score @s zy.adot matches 1 unless score @s zy.charge matches 1.. if score @s zy.mtier matches 1.. run function zy:aim/dot
 function zy:emitter/tick
 function zy:core/end

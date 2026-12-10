@@ -5,7 +5,7 @@
   },
   "description": {
     "translate": "zy.tree.desc",
-    "fallback": "Points: 2 per Resonance tier, 1 per feat of your PD file."
+    "fallback": "Three branches: Support (left), Control (centre), Siphon (right); one keystone at the end of each, only one keystone in all. Points: 2 per tier, 1 per feat, 1 per Print, 1 per explorer rank."
   },
   "icon": {
     "texture": "zy:textures/gui/origin/zyon.png",

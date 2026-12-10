@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "nbt": "{Tags:[\"zy.dboss\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "zy:multi/boss/won"
+  }
+}

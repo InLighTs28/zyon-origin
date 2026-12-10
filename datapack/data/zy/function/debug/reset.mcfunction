@@ -1,3 +1,11 @@
+#> zy:debug/reset
+#
+# Remet le ZyoN à zéro (réseau, Résonance, augmentations).
+#
+# Appelée par : zy:debug/help
+# Scores : zy.res, zy.tier, zy.tierold, zy.sel, zy.last, zy.pulse, zy.oath, zy.spgiven, zy.sppend, zy.spreset,
+# zy.sync, zy.idle et 2 autres (définitions dans docs/GLOSSAIRE.md)
+
 function zy:debug/guard
 function zy:core/begin
 execute as @e[tag=zy.owned] run function zy:seal/clear

@@ -1,4 +1,11 @@
-# nothing in sight: network card, only the overload interlock can be set
+#> zy:link/net
+#
+# Rien en vue : carte « réseau », où seul le verrou de surcharge se règle.
+#
+# Appelée par : zy:link/aim
+# Scores : zy.lct, zy.tch, zy.tsel, zy.ntot, zy.lop, zy.p16, zy.lsn (définitions dans docs/GLOSSAIRE.md)
+
+# rien de visé : carte du réseau, seul le verrou de surcharge se règle
 scoreboard players set @s zy.lct 9
 scoreboard players set @s zy.tch 4
 scoreboard players set @s zy.tsel 3

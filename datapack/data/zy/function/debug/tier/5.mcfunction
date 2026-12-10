@@ -1,3 +1,13 @@
+#> zy:debug/tier/5
+#
+# Place le ZyoN au palier 5 (Résonance au seuil exact).
+#
+# Appelée par : zy:debug/help
+# Scores :
+#   zy.res     Résonance accumulée : l'expérience du ZyoN, qui fait monter le palier.
+#   zy.tierold palier de la seconde précédente : s'il diffère de zy.tier, on annonce la montée.
+#   zy.dbg     affichage de debug (tableau latéral) ; ses noms sont des libellés, pas des joueurs.
+
 function zy:debug/guard
 scoreboard players set @s zy.res 50000
 scoreboard players set @s zy.tierold 4

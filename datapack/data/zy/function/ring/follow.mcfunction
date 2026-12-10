@@ -1,9 +1,30 @@
+#> zy:ring/follow
+#
+# Chaque tick, l'anneau suit son porteur. Chemin rapide : l'anneau CHEVAUCHE son porteur (ride), la
+# vérification du lien, le recalage en hauteur (deux lectures NBT) et le masquage ne se font alors qu'un tick
+# sur 5, décalé selon zy.uid pour étaler la charge. Un anneau qui grandit ou se pose, ou qui suit un joueur
+# par téléportation (pas de ride possible), travaille à chaque tick. Si le porteur a perdu son sceau, l'anneau
+# est retiré.
+#
+# Exécutée en tant que chaque anneau, depuis zy:tick.
+#
+# Appelée par : zy:tick
+# Scores :
+#   zy.uid     numéro unique d'une entité visée. Le compteur global est le joueur factice #uid.
+#   zy.t       horloge : #t compte les ticks de 0 à 19, puis global_second s'exécute.
+#   zy.age     sur un anneau ou un effet : âge ou durée restante en ticks.
+#   zy.layer   sur un sceau : sa couche dans la pile de l'entité (1 = la plus proche du corps).
+
 execute if entity @s[tag=zy.dying] run return run function zy:ring/dying
 scoreboard players operation #u zy.tmp = @s zy.uid
-# #lk: 2 = riding its bearer (fast path, no entity scan) · 1 = found by scan · 0 = bearer gone
+# #lk : 2 = monté sur son porteur (chemin rapide, sans recherche d'entité) · 1 = trouvé par recherche · 0 = porteur disparu
 scoreboard players set #lk zy.tmp 0
 scoreboard players set #rid zy.tmp 0
 execute on vehicle run scoreboard players set #rid zy.tmp 1
+scoreboard players operation #rf zy.tmp = #t zy.t
+scoreboard players operation #rf zy.tmp += @s zy.uid
+scoreboard players operation #rf zy.tmp %= #k5 zy.tmp
+execute if score #rid zy.tmp matches 1 unless score #rf zy.tmp matches 0 unless score @s zy.age matches -20.. run return 0
 execute if score #rid zy.tmp matches 1 on vehicle if entity @s[tag=zy.m] if score @s zy.uid = #u zy.tmp run scoreboard players set #lk zy.tmp 2
 execute if score #lk zy.tmp matches 2 on vehicle run tag @s add zy.linked
 execute if score #lk zy.tmp matches 0 as @e[tag=zy.m] if score @s zy.uid = #u zy.tmp run tag @s add zy.linked

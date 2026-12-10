@@ -1,3 +1,10 @@
+#> zy:ring/glyph
+#
+# Choisit la couleur et le modèle de l'anneau selon le type de sceau (#type) et la couche (#lay), dans le
+# stockage zy:m ring.
+#
+# Appelée par : zy:ring/add, zy:ring/burst, zy:ring/recolor_one, zy:ring/shift_in
+
 execute if score #type zy.tmp matches 0 run data modify storage zy:m ring.c set value 10840560
 execute if score #type zy.tmp matches 0 if score #lay zy.tmp matches ..1 run data modify storage zy:m ring.m set value 7100
 execute if score #type zy.tmp matches 1 run data modify storage zy:m ring.c set value 15745096

@@ -1,5 +1,5 @@
 {
-  "parent": "zy:hiflow",
+  "parent": "zy:antenna",
   "name": {
     "translate": "zy.aug.remote.n",
     "fallback": "Remote Contact"

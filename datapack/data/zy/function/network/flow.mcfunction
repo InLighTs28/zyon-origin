@@ -1,4 +1,13 @@
-# animated link pulses, every 2 ticks (visible to the operator only) · colour = seal, direction = flow, state = overload / incident / fading
+#> zy:network/flow
+#
+# Impulsions animées le long des liens, tous les 2 ticks, visibles par le ZyoN seul : couleur = sceau, sens =
+# sens du flux, état = surcharge / incident / extinction.
+#
+# Appelée par : zy:core/tick
+# Scores :
+#   zy.t       horloge : #t compte les ticks de 0 à 19, puis global_second s'exécute.
+
+# impulsions animées sur les liens, tous les 2 ticks (visibles du seul ZyoN) · couleur = sceau, sens = flux, état = surcharge / incident / extinction
 scoreboard players operation #par zy.tmp = #t zy.t
 scoreboard players operation #par zy.tmp %= #2 zy.tmp
 execute if score #par zy.tmp matches 1 run return 0

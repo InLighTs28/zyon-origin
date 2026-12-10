@@ -1,0 +1,27 @@
+{
+  "parent": "zy:disc/root",
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "minecraft:ocean_ruin_cold",
+                  "minecraft:ocean_ruin_warm"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "zy:prog/disc/r/s_ocean_ruin"
+  }
+}

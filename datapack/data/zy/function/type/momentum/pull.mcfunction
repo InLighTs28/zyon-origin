@@ -1,7 +1,18 @@
-# nudge toward the ZyoN (#dir 1) or away (#dir -1), strength = OUT (1-4 = 25-100 %). No damage, no hurt animation, no aggro.
+#> zy:type/momentum/pull
+#
+# Pousse le porteur vers le ZyoN ou à l'opposé, sans dégât ni agressivité. Créature : on pose un marqueur à 1
+# bloc dans la direction du ZyoN pour obtenir un vecteur, puis on écrit Motion. Joueur : Motion ne marche pas,
+# on pose un tag lu par le pouvoir zy:momentum_drift (apoli:add_velocity).
+#
+# Appelée par : zy:type/momentum/drift
+# Scores :
+#   zy.o3      Élan : débit de sortie (0 à 4).
+
+# pousse vers le ZyoN (#dir 1) ou l'éloigne (#dir -1), force = SORTIE (1 à 4 = 25 à 100 %). Sans dégât, sans animation de blessure, sans attirer l'agressivité.
+execute if entity @s[tag=zy.glide] run return 0
 execute if entity @s[type=player] if score #dir zy.tmp matches 1 run function zy:type/momentum/tag_pull
 execute if entity @s[type=player] if score #dir zy.tmp matches -1 run function zy:type/momentum/tag_push
-particle dust{color:[0.25,0.61,1.00],scale:0.9} ~ ~1 ~ 0.3 0.5 0.3 0 5 force
+particle dust{color:[0.25,0.61,1.00],scale:0.9} ~ ~1 ~ 0.3 0.5 0.3 0 5 normal
 execute if entity @s[type=player] run return 0
 execute facing entity @a[tag=zy.cur,limit=1] feet run summon minecraft:marker ^ ^ ^1 {Tags:["zy.vec"]}
 execute store result score #x0 zy.tmp run data get entity @s Pos[0] 1000
@@ -15,6 +26,6 @@ scoreboard players operation #x1 zy.tmp *= #dir zy.tmp
 scoreboard players operation #z1 zy.tmp *= #dir zy.tmp
 scoreboard players operation #x1 zy.tmp *= @s zy.o3
 scoreboard players operation #z1 zy.tmp *= @s zy.o3
-# OUT 4 = about 0.35 block/tick, gone in a few ticks with ground friction: a steady drift of ~1.5 blocks per second
+# SORTIE 4 = environ 0,35 bloc par tick, amorti en quelques ticks par le frottement du sol : une dérive régulière d'environ 1,5 bloc par seconde
 execute store result entity @s Motion[0] double 0.0000875 run scoreboard players get #x1 zy.tmp
 execute store result entity @s Motion[2] double 0.0000875 run scoreboard players get #z1 zy.tmp

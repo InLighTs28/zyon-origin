@@ -1,0 +1,21 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {
+        "structures": "minecraft:ancient_city"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {
+        "light": {
+          "light": {
+            "max": 0
+          }
+        }
+      }
+    }
+  ]
+}

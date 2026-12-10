@@ -1,3 +1,14 @@
+#> zy:seal/clear
+#
+# Retire complètement tous les sceaux d'un être : tags, scores, effets, anneaux. C'est la fonction de
+# nettoyage à appeler dans tous les cas de fin.
+#
+# Exécutée en tant que l'être.
+#
+# Appelée par : zy:core/blackout, zy:core/death, zy:core/oath_end, zy:core/remove, zy:core/sever, zy:debug/reset, et 12 autres
+# Scores : zy.owner, zy.mom, zy.over, zy.acc, zy.given, zy.stack, zy.evt, zy.integ, zy.lin, zy.lout, zy.tpk,
+# zy.i0 et 10 autres (définitions dans docs/GLOSSAIRE.md)
+
 tag @s remove zy.s0
 tag @s remove zy.s1
 tag @s remove zy.s2
@@ -28,6 +39,9 @@ scoreboard players reset @s zy.evt
 scoreboard players reset @s zy.integ
 scoreboard players reset @s zy.lin
 scoreboard players reset @s zy.lout
+scoreboard players reset @s zy.tpk
+tag @s remove zy.far
+tag @s remove zy.glide
 scoreboard players reset @s zy.i0
 scoreboard players reset @s zy.i1
 scoreboard players reset @s zy.o1

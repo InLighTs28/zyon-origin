@@ -1,5 +1,5 @@
 {
-  "parent": "zy:antenna",
+  "parent": "zy:vital",
   "name": {
     "translate": "zy.aug.redundancy.n",
     "fallback": "Redundancy"
@@ -18,7 +18,7 @@
     "points": 2
   },
   "placement": [
-    2,
+    0,
     2
   ],
   "powers": [

@@ -1,12 +1,12 @@
 {
-  "parent": "zy:zyon",
+  "parent": "zy:flux_buffer",
   "name": {
     "translate": "zy.aug.vital.n",
     "fallback": "Reinforced Life Link"
   },
   "description": {
     "translate": "zy.aug.vital.d",
-    "fallback": "+15% Life transfer. Excludes the High-Flow Siphon."
+    "fallback": "+15% Life transfer."
   },
   "icon": {
     "texture": "zy:textures/gui/badge/cost.png",
@@ -18,13 +18,10 @@
     "points": 2
   },
   "placement": [
-    5,
-    0
+    0,
+    1
   ],
   "powers": [
     "zy:aug/flag/vital"
-  ],
-  "excludes": [
-    "zy:hiflow"
   ]
 }

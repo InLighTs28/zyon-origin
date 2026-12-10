@@ -1,4 +1,14 @@
-# as a receiver: seconds = ticks x IN/4 x OUT/4 / 20
+#> zy:type/alteration/give
+#
+# Porteur qui reçoit : calcule la durée (ticks × ENTRÉE/4 × SORTIE/4) et donne l'effet.
+#
+# Exécutée en tant que le porteur qui reçoit.
+#
+# Appelée par : zy:type/alteration/pick
+# Scores :
+#   zy.o4      Altération : débit de sortie (0 à 4).
+
+# en tant que receveur : secondes = ticks x ENTRÉE/4 x SORTIE/4 / 20
 scoreboard players set #lo zy.tmp 4
 execute if score #rel zy.tmp matches 0 run scoreboard players operation #lo zy.tmp = @s zy.o4
 scoreboard players operation #t zy.tmp = #dt zy.tmp

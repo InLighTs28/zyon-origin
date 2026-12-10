@@ -1,3 +1,11 @@
+#> zy:core/count_detail
+#
+# Détail du comptage : un score par type de sceau (zy.n0 Siphon … zy.n8 Révéler).
+#
+# Appelée par : zy:core/count
+# Scores : zy.n0, zy.n1, zy.n2, zy.n3, zy.n4, zy.n5, zy.n6, zy.n7, zy.n8, zy.ndorm, zy.hov, zy.over et 1
+# autres (définitions dans docs/GLOSSAIRE.md)
+
 execute store result score @s zy.n0 if entity @e[tag=zy.owned,tag=zy.s0]
 execute store result score @s zy.n1 if entity @e[tag=zy.owned,tag=zy.s1]
 execute store result score @s zy.n2 if entity @e[tag=zy.owned,tag=zy.s2]

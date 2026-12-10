@@ -1,3 +1,14 @@
+#> zy:network/signal
+#
+# Force du signal d'un porteur : baisse de 20 % par saut (10 % avec l'augmentation Antenne).
+#
+# Appelée par : zy:network/links
+# Scores :
+#   zy.a6      augmentation « Amplificateur » : rang acheté (0 = non prise).
+#   zy.sig     sur un sceau : force du signal, en pourcentage (baisse avec les sauts et la distance).
+#   zy.hop     sur un sceau : nombre de sauts jusqu'au ZyoN dans le réseau (1 = relié directement).
+#   zy.sigmin  sur le ZyoN : signal le plus faible de son réseau, affiché par le HUD.
+
 scoreboard players set #k zy.tmp 20
 execute if score @a[tag=zy.cur,limit=1] zy.a6 matches 1 run scoreboard players set #k zy.tmp 10
 scoreboard players operation @s zy.sig = @s zy.hop

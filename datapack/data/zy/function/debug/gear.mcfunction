@@ -1,4 +1,12 @@
-# /function zy:debug/gear: the four Link Emitters + 16 Sigilite shards
+#> zy:debug/gear
+#
+# Donne les 4 Émetteurs et 16 éclats de Sigilite.
+#
+# Appelée par : zy:debug/help
+# Scores :
+#   zy.dbg     affichage de debug (tableau latéral) ; ses noms sont des libellés, pas des joueurs.
+
+# /function zy:debug/gear : les quatre Émetteurs de lien + 16 éclats de Sigilite
 give @s minecraft:warped_fungus_on_a_stick[custom_model_data=7311,item_name='{"translate": "zy.item.emitter.1", "fallback": "Link Emitter Mk I"}',lore=['{"translate": "zy.item.emitter.1.l1", "fallback": "Iron frame · 2 packets · 6 blocks · recharge 10 s", "color": "aqua", "italic": false}','{"translate": "zy.item.emitter.l2", "fallback": "Off-hand: launcher · Main hand: tuner · ZyoN only", "color": "gray", "italic": false}','{"translate": "zy.item.emitter.l3", "fallback": "Main hand: aim at a bearer, sneak + wheel = dose, right-click = next gauge.", "color": "dark_gray", "italic": false}'],rarity="common",enchantment_glint_override=false,custom_data={'zy': {'emitter': 1}}] 1
 give @s minecraft:warped_fungus_on_a_stick[custom_model_data=7312,item_name='{"translate": "zy.item.emitter.2", "fallback": "Link Emitter Mk II"}',lore=['{"translate": "zy.item.emitter.2.l1", "fallback": "Gold frame · 3 packets · 8 blocks · recharge 8 s", "color": "aqua", "italic": false}','{"translate": "zy.item.emitter.l2", "fallback": "Off-hand: launcher · Main hand: tuner · ZyoN only", "color": "gray", "italic": false}','{"translate": "zy.item.emitter.l3", "fallback": "Main hand: aim at a bearer, sneak + wheel = dose, right-click = next gauge.", "color": "dark_gray", "italic": false}'],rarity="uncommon",enchantment_glint_override=false,custom_data={'zy': {'emitter': 1}}] 1
 give @s minecraft:warped_fungus_on_a_stick[custom_model_data=7313,item_name='{"translate": "zy.item.emitter.3", "fallback": "Link Emitter Mk III"}',lore=['{"translate": "zy.item.emitter.3.l1", "fallback": "Diamond frame · 3 packets · 10 blocks · recharge 7 s", "color": "aqua", "italic": false}','{"translate": "zy.item.emitter.l2", "fallback": "Off-hand: launcher · Main hand: tuner · ZyoN only", "color": "gray", "italic": false}','{"translate": "zy.item.emitter.l3", "fallback": "Main hand: aim at a bearer, sneak + wheel = dose, right-click = next gauge.", "color": "dark_gray", "italic": false}'],rarity="rare",enchantment_glint_override=false,custom_data={'zy': {'emitter': 1}}] 1

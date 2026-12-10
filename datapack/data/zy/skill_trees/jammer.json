@@ -1,5 +1,5 @@
 {
-  "parent": "zy:thermal",
+  "parent": "zy:hiflow",
   "name": {
     "translate": "zy.aug.jammer.n",
     "fallback": "Signature Jammer"
@@ -18,8 +18,8 @@
     "points": 2
   },
   "placement": [
-    0,
-    2
+    8,
+    1
   ],
   "powers": [
     "zy:aug/flag/jammer"

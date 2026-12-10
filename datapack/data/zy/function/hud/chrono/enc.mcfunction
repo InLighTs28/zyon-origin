@@ -1,3 +1,10 @@
+#> zy:hud/chrono/enc
+#
+# Encode un minuteur (couleur, unité, nombre de crans, crans remplis) en un seul entier pour une ressource
+# Apoli. Entrées : #ct temps restant, #cm durée totale, #cn nombre de crans, #cr sens. Sortie : #ce.
+#
+# Appelée par : zy:hud/chrono/drift, zy:hud/chrono/event, zy:hud/chrono/integ
+
 scoreboard players operation #cf zy.tmp = #ct zy.tmp
 execute if score #cr zy.tmp matches 1 run scoreboard players operation #cf zy.tmp = #cm zy.tmp
 execute if score #cr zy.tmp matches 1 run scoreboard players operation #cf zy.tmp -= #ct zy.tmp

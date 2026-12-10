@@ -6,7 +6,7 @@
   },
   "description": {
     "translate": "zy.power.seals.desc",
-    "fallback": "§7Nine link protocols, §bunlocked by Resonance§7."
+    "fallback": "§7Eight link protocols: §5Siphon§7 and §cLife§7 from the start, the others §bunlocked by their Print§7, in any order."
   },
   "badges": [
     {
@@ -15,7 +15,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/info.png",
       "text": {
         "translate": "zy.badge.seals.t01",
-        "fallback": "§b§lTIERS 0-1\n§f§5Siphon §8→ §7feeds + regenerates you\n§f§cLife §8→ §7wounds split 30→65 %, the wounded is healed\n§f§6Relay §8→ §7repeater ×1.5 (T5 hub ×2)"
+        "fallback": "§b§lFROM THE START\n§f§5Siphon §8→ §7feeds + regenerates you\n§f§cLife §8→ §7wounds split 30→65 %, the wounded is healed\n§b§lPRINTS §7(any order)\n§f§6Relay §8→ §72 bearers 10+ blocks apart"
       }
     },
     {

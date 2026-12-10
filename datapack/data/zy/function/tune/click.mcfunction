@@ -1,5 +1,17 @@
-# right-click with the emitter in the main hand (after link/aim this tick): next gauge; after the last gauge of a seal,
-# the next seal of the same bearer (IN > OUT > OPTION > next seal...)
+#> zy:tune/click
+#
+# Clic droit avec l'Émetteur en main principale : jauge suivante (ENTRÉE → SORTIE → OPTION), puis sceau
+# suivant du même porteur. Rien de visé : profil suivant.
+#
+# Appelée par : zy:emitter/tick
+# Scores :
+#   zy.lcard   carte affichée par le régleur (1 sceau, 2 options du réseau…).
+#   zy.tsel    ligne choisie dans le régleur (1 entrée, 2 sortie, 3 option…).
+#   zy.lsn     nombre de sceaux du porteur visé.
+
+# clic droit avec l'Émetteur en main principale (après link/aim ce tick) : jauge suivante ; après la dernière jauge d'un sceau,
+# le sceau suivant du même porteur (ENTRÉE > SORTIE > OPTION > sceau suivant...)
+execute if score @s zy.lcard matches 2 run return run function zy:multi/prof/cycle
 execute unless score @s zy.lcard matches 1.. run return 0
 function zy:tune/bits
 scoreboard players set #last zy.tmp 1

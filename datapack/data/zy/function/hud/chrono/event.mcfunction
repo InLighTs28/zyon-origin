@@ -1,3 +1,12 @@
+#> zy:hud/chrono/event
+#
+# Arc haut-droit : temps restant de l'événement réseau en cours. Renvoie 1 s'il y a quelque chose à afficher
+# (« return 1 »), 0 sinon : l'appelant le lit avec « execute store result ».
+#
+# Appelée par : zy:hud/chrono
+# Scores :
+#   zy.evt     sur un sceau : ticks restants de l'événement en cours (Cascade, Dérive, Intrusion…).
+
 scoreboard players set #ct zy.tmp 0
 execute as @e[tag=zy.owned,scores={zy.evt=1..}] run scoreboard players operation #ct zy.tmp > @s zy.evt
 execute unless score #ct zy.tmp matches 1.. run return 0

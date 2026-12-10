@@ -1,3 +1,17 @@
+#> zy:ring/spin
+#
+# Fait tourner l'anneau d'un quart de tour par seconde, dans un sens ou l'autre selon la couche. La rotation
+# est interpolée par le client (interpolation_duration 20) : un seul ordre par seconde suffit pour une
+# animation fluide.
+#
+# Exécutée en tant que chaque anneau, une fois par seconde.
+#
+# Appelée par : zy:global_second
+# Scores :
+#   zy.uid     numéro unique d'une entité visée. Le compteur global est le joueur factice #uid.
+#   zy.spin    sur un anneau : angle de rotation, avancé chaque seconde.
+#   zy.layer   sur un sceau : sa couche dans la pile de l'entité (1 = la plus proche du corps).
+
 execute if entity @s[tag=zy.dying] run return 0
 scoreboard players operation #u zy.tmp = @s zy.uid
 execute as @e[tag=zy.dormant] if score @s zy.uid = #u zy.tmp run return run scoreboard players set #u zy.tmp -1

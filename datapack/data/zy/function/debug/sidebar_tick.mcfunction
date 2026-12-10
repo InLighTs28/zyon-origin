@@ -1,3 +1,12 @@
+#> zy:debug/sidebar_tick
+#
+# Recopie les valeurs du ZyoN dans le tableau latéral zy.dbg (les noms de lignes sont des joueurs factices : «
+# tier », « resonance »…).
+#
+# Appelée par : zy:global_second
+# Scores : zy.dbg, zy.tier, zy.res, zy.count, zy.cap, zy.siphons, zy.range, zy.rate, zy.ndorm, zy.food,
+# zy.hold (définitions dans docs/GLOSSAIRE.md)
+
 scoreboard players operation tier zy.dbg = @s zy.tier
 scoreboard players operation resonance zy.dbg = @s zy.res
 scoreboard players operation seals zy.dbg = @s zy.count

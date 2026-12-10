@@ -1,0 +1,31 @@
+{
+  "parent": "zy:redundancy",
+  "name": {
+    "translate": "zy.aug.key_support.n",
+    "fallback": "Vital Echo"
+  },
+  "description": {
+    "translate": "zy.aug.key_support.d",
+    "fallback": "SUPPORT KEYSTONE · When Life heals an allied bearer, you are healed by a third of it."
+  },
+  "icon": {
+    "texture": "zy:textures/gui/badge/warn.png",
+    "width": 16,
+    "height": 16
+  },
+  "frame": "challenge",
+  "cost": {
+    "points": 4
+  },
+  "placement": [
+    1,
+    3
+  ],
+  "excludes": [
+    "zy:key_control",
+    "zy:key_siphon"
+  ],
+  "powers": [
+    "zy:aug/flag/key_support"
+  ]
+}

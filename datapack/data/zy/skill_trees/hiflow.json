@@ -6,7 +6,7 @@
   },
   "description": {
     "translate": "zy.aug.hiflow.d",
-    "fallback": "3 Siphons instead of 2, +25% Flux siphoned. Excludes Reinforced Life Link."
+    "fallback": "3 Siphons instead of 2, +25% Flux siphoned."
   },
   "icon": {
     "texture": "zy:textures/gui/badge/cost.png",
@@ -18,13 +18,10 @@
     "points": 3
   },
   "placement": [
-    4,
+    8,
     0
   ],
   "powers": [
     "zy:aug/flag/hiflow"
-  ],
-  "excludes": [
-    "zy:vital"
   ]
 }

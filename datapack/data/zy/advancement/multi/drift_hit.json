@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "nbt": "{Tags:[\"zy.dboss\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "zy:multi/boss/hit"
+  }
+}

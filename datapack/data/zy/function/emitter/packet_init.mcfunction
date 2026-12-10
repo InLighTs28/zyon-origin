@@ -1,3 +1,15 @@
+#> zy:emitter/packet_init
+#
+# Initialise le paquet qui vient d'apparaître : tags, propriétaire, mode, portée, direction.
+#
+# Exécutée en tant que le paquet (item_display) tout juste invoqué.
+#
+# Appelée par : zy:emitter/fire
+# Scores :
+#   zy.owner   sur un sceau : l'identifiant (zy.id) du ZyoN qui l'a posé. Sans propriétaire, le sceau est nettoyé.
+#   zy.cmode   mode du toucher chargé (1 normal, 2 à travers les blocs…).
+#   zy.pstep   sur un paquet en vol : pas restants avant qu'il s'éteigne.
+
 tag @s add zy.pkt
 scoreboard players operation @s zy.owner = #po zy.tmp
 scoreboard players operation @s zy.cmode = #pm zy.tmp

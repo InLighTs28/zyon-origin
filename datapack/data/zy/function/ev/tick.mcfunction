@@ -1,3 +1,14 @@
+#> zy:ev/tick
+#
+# Chaque seconde, sur un porteur en événement : particules et compte à rebours ; à zéro, échec.
+#
+# Exécutée en tant que et à la position du porteur qui a l'événement.
+#
+# Appelée par : zy:core/pressure
+# Scores :
+#   zy.evt     sur un sceau : ticks restants de l'événement en cours (Cascade, Dérive, Intrusion…).
+#   zy.evp     sur un sceau : phase de l'événement en cours.
+
 scoreboard players remove @s zy.evt 1
 execute if entity @s[tag=zy.evspike] run particle minecraft:dust{color:[1.0,0.8,0.2],scale:1.2} ~ ~2.4 ~ 0.05 0.6 0.05 0 12 force @a[tag=zy.cur,limit=1]
 execute if entity @s[tag=zy.evintr] run particle minecraft:dust{color:[1.0,0.2,0.2],scale:1.2} ~ ~2.4 ~ 0.05 0.6 0.05 0 12 force @a[tag=zy.cur,limit=1]

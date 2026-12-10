@@ -68,7 +68,7 @@ mr_upload() { # project_id file changelog name loaders_json deps_json
     --form-string "data=$data" -F "file=@$2" "$MR/version" | jq -r '"Modrinth version " + .id'
 }
 DEPS='[]'
-[ -n "$MR_RP" ] && DEPS=$(jq -n --arg p "$MR_RP" '[{project_id: $p, dependency_type: "required"}]')
+[ -n "$MR_RP" ] && DEPS=$(jq -n --arg p "$MR_RP" '[{project_id: $p, dependency_type: "optional"}]')
 if want dp && [ -n "$MR_DP" ]; then mr_upload "$MR_DP" "$DP" "$CL/datapack.md" "$NAME_DP" '["datapack"]' "$DEPS"; fi
 if want rp && [ -n "$MR_RP" ]; then mr_upload "$MR_RP" "$RP" "$CL/resourcepack.md" "$NAME_RP" '["minecraft"]' '[]'; fi
 if want mod && [ -n "$MR_MOD" ] && [ -f "$JAR" ]; then mr_upload "$MR_MOD" "$JAR" "$CL_MOD" "$NAME_MOD" '["neoforge"]' '[]'; fi

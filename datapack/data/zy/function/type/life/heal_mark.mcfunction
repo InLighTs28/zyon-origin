@@ -1,4 +1,13 @@
-# tenths of HP to give back, as tags read by the power zy:lifeheal (Apoli heal works on players too)
+#> zy:type/life/heal_mark
+#
+# Rend des PV au porteur source : le montant est décomposé en bits (tags zy.hb128 … zy.hb1) parce que le
+# pouvoir Apoli zy:lifeheal ne lit que des conditions, pas de nombre. 8 tags suffisent pour 0 à 255.
+#
+# Appelée par : zy:type/life/spread
+# Scores :
+#   zy.lheal   1 quand le pouvoir zy:lifeheal doit soigner le ZyoN (sceau de Vie).
+
+# dixièmes de PV à rendre, sous forme de tags lus par le pouvoir zy:lifeheal (le soin Apoli marche aussi sur les joueurs)
 scoreboard players operation #h zy.tmp = #tot zy.tmp
 execute if score #h zy.tmp matches 256.. run scoreboard players set #h zy.tmp 255
 execute if score #h zy.tmp matches 128.. run tag @s add zy.hb128

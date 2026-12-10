@@ -1,0 +1,142 @@
+{
+  "type": "apoli:multiple",
+  "hidden": true,
+  "menu": {
+    "type": "apoli:gui",
+    "id": "zy:pact_menu",
+    "open_with_key": false,
+    "show_inventory": false,
+    "show_vanilla_background": true,
+    "memory": false,
+    "width": 270,
+    "height": 112,
+    "elements": [
+      {
+        "type": "apoli:text",
+        "text": {
+          "translate": "zy.pact.gui_title",
+          "fallback": "NETWORK PACT",
+          "color": "#5ae6ff",
+          "bold": true
+        },
+        "anchor": "top",
+        "y": 8,
+        "centered": true,
+        "width": 250
+      },
+      {
+        "type": "apoli:text",
+        "text": [
+          "",
+          {
+            "translate": "zy.pact.gui_body",
+            "fallback": "",
+            "color": "gray"
+          },
+          "\n",
+          {
+            "translate": "zy.mp.bond.gui_body",
+            "fallback": "Lasting bond: while this ZyoN's seal is on you, you share a little of its Resonance (light passive bonus) and its Anchor reaches you twice as far.",
+            "color": "#c896ff"
+          }
+        ],
+        "x": 10,
+        "y": 22,
+        "width": 250
+      },
+      {
+        "type": "apoli:button",
+        "text": {
+          "translate": "zy.pact.gui_accept",
+          "fallback": "Accept"
+        },
+        "anchor": "bottom",
+        "x": -88,
+        "y": -8,
+        "width": 80,
+        "text_color": "#60DC60",
+        "hover_text_color": "#FFFFFF",
+        "action_on_press": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players reset @s zy.lbo"
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players operation @s zy.ok = @s zy.req"
+            },
+            {
+              "type": "apoli:close_gui",
+              "gui": "zy:pact_menu"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:button",
+        "text": {
+          "translate": "zy.mp.bond.gui",
+          "fallback": "Lasting bond"
+        },
+        "anchor": "bottom",
+        "x": 0,
+        "y": -8,
+        "width": 88,
+        "text_color": "#C896FF",
+        "hover_text_color": "#FFFFFF",
+        "action_on_press": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players operation @s zy.lbo = @s zy.req"
+            },
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players operation @s zy.ok = @s zy.req"
+            },
+            {
+              "type": "apoli:close_gui",
+              "gui": "zy:pact_menu"
+            }
+          ]
+        }
+      },
+      {
+        "type": "apoli:button",
+        "text": {
+          "translate": "zy.pact.gui_refuse",
+          "fallback": "Refuse"
+        },
+        "anchor": "bottom",
+        "x": 88,
+        "y": -8,
+        "width": 80,
+        "text_color": "#FF5A5A",
+        "hover_text_color": "#FFFFFF",
+        "action_on_press": {
+          "type": "apoli:and",
+          "actions": [
+            {
+              "type": "apoli:execute_command",
+              "command": "scoreboard players set @s zy.ok -2"
+            },
+            {
+              "type": "apoli:close_gui",
+              "gui": "zy:pact_menu"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "open": {
+    "type": "apoli:action_on_callback",
+    "entity_action_gained": {
+      "type": "apoli:open_gui",
+      "power": "zy:pact_menu"
+    }
+  }
+}

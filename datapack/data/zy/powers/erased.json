@@ -55,6 +55,14 @@
           "condition": {
             "type": "apoli:living"
           }
+        },
+        {
+          "type": "apoli:target_condition",
+          "condition": {
+            "type": "apoli:power",
+            "power": "zy:void"
+          },
+          "inverted": true
         }
       ]
     }
@@ -144,5 +152,14 @@
   },
   "no_sprint": {
     "type": "apoli:prevent_sprinting"
+  },
+  "unseen": {
+    "type": "apoli:mobs_ignore",
+    "provokable": false,
+    "mob_condition": {
+      "type": "apoli:power",
+      "power": "zy:erased",
+      "inverted": true
+    }
   }
 }

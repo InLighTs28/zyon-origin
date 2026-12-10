@@ -1,3 +1,12 @@
+#> zy:input/charge_tick
+#
+# Main chargée, à chaque tick : décompte et particules près de la main.
+#
+# Appelée par : zy:core/tick
+# Scores :
+#   zy.charge  1 pendant qu'un toucher chargé est armé.
+#   zy.cmode   mode du toucher chargé (1 normal, 2 à travers les blocs…).
+
 scoreboard players remove @s zy.charge 1
 scoreboard players operation #ph zy.tmp = @s zy.charge
 scoreboard players set #k zy.tmp 3

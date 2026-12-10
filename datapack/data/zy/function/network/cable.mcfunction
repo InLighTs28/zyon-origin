@@ -1,3 +1,13 @@
+#> zy:network/cable
+#
+# Câble d'un porteur vers le nœud vers lequel il est relié (zy.up).
+#
+# Exécutée en tant que le porteur.
+#
+# Appelée par : zy:network/cables
+# Scores :
+#   zy.hop     sur un sceau : nombre de sauts jusqu'au ZyoN dans le réseau (1 = relié directement).
+
 tag @s add zy.self
 execute if entity @s[tag=zy.viarel] run tag @e[tag=zy.owned,tag=zy.s2,tag=!zy.self,tag=!zy.dormant,sort=nearest,limit=1] add zy.up
 scoreboard players operation #h zy.tmp = @s zy.hop

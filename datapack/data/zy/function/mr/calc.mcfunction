@@ -1,3 +1,17 @@
+#> zy:mr/calc
+#
+# Résistance magique de l'être : additionne des points selon chaque pièce d'armure (prédicats zy:mr/*), puis
+# décide s'il résiste au sceau (tag zy.reject) ou s'il en atténue l'effet (zy.resist).
+#
+# Exécutée en tant que l'être visé ou scellé.
+#
+# Appelée par : zy:core/second, zy:seal/place_check
+# Scores :
+#   zy.mr      sur un porteur : résistance magique, tirée de son armure (prédicats zy:mr/*).
+#   zy.a14     augmentation « Pare-feu » : rang acheté (0 = non prise).
+#   zy.sig     sur un sceau : force du signal, en pourcentage (baisse avec les sauts et la distance).
+#   zy.eff     sur un sceau : efficacité finale = signal corrigé par la résistance magique (zy.mr).
+
 scoreboard players set @s zy.mr 0
 tag @s remove zy.resist
 tag @s remove zy.reject
@@ -40,4 +54,4 @@ execute if score @s zy.mr matches 1.. store result score #r zy.tmp run random va
 execute if score @s zy.mr matches 1.. if score #r zy.tmp <= @s zy.mr run tag @s add zy.resist
 execute if score @s zy.mr matches 1.. run scoreboard players operation #r zy.tmp += #r zy.tmp
 execute if score @s zy.mr matches 1.. if score #r zy.tmp <= @s zy.mr run tag @s add zy.reject
-execute if entity @s[tag=zy.resist] at @s run particle minecraft:dust{color:[1.0,0.35,0.35],scale:0.7} ~ ~1 ~ 0.3 0.5 0.3 0 3 force
+execute if entity @s[tag=zy.resist] at @s run particle minecraft:dust{color:[1.0,0.35,0.35],scale:0.7} ~ ~1 ~ 0.3 0.5 0.3 0 3 normal

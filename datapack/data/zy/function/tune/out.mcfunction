@@ -1,4 +1,15 @@
-# as the bearer in sight: LOUT +/- one notch (25 %)
+#> zy:tune/out
+#
+# SORTIE ± un cran sur le brouillon zy.lout (canal tout-ou-rien pour la Perception).
+#
+# Exécutée en tant que le porteur visé.
+#
+# Appelée par : zy:tune/down, zy:tune/up
+# Scores :
+#   zy.lout    brouillon du régleur : sortie du sceau affiché, avant validation.
+#   zy.lct     type du sceau affiché par le régleur (même numérotation que zy.sel).
+
+# en tant que porteur visé : LOUT +/- un cran (25 %)
 scoreboard players operation #old zy.tmp = @s zy.lout
 execute if score @a[tag=zy.cur,limit=1] zy.lct matches 5 run function zy:tune/binary
 execute if score @a[tag=zy.cur,limit=1] zy.lct matches 8 run function zy:tune/binary

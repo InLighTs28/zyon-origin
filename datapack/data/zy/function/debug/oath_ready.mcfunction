@@ -1,3 +1,12 @@
+#> zy:debug/oath_ready
+#
+# Prépare un Serment : palier max, mannequins scellés.
+#
+# Appelée par : zy:debug/help
+# Scores :
+#   zy.dbg     affichage de debug (tableau latéral) ; ses noms sont des libellés, pas des joueurs.
+#   zy.sel     sceau sélectionné : 0 Siphon, 1 Vie, 2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre.
+
 function zy:debug/guard
 function zy:debug/max
 kill @e[tag=zy.dbg]

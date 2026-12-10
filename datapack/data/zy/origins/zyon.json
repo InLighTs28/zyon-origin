@@ -3,15 +3,16 @@
     "text": "",
     "extra": [
       {
-        "text": "",
-        "font": "zy:ui",
-        "color": "white"
+        "text": "Zy",
+        "color": "#5AE6FF"
       },
       {
-        "text": "",
-        "font": "zy:glitch_logo",
-        "color": "white",
-        "obfuscated": true
+        "text": "o",
+        "color": "#A569F0"
+      },
+      {
+        "text": "N",
+        "color": "#5AE6FF"
       }
     ]
   },
@@ -39,6 +40,7 @@
   "order": 100,
   "impact": 3,
   "powers": [
+    "zy:slot",
     "zy:void",
     "zy:place",
     "zy:shatter",
@@ -96,7 +98,15 @@
     "zy:aug/reset",
     "zy:input/tune_up",
     "zy:input/tune_down",
-    "zy:hud/tune"
+    "zy:hud/tune",
+    "zy:true_sight",
+    "zy:menu",
+    "zy:ui/open_menu",
+    "zy:multi/scan",
+    "zy:multi/see",
+    "zy:multi/glide",
+    "zy:prog/keyheal",
+    "zy:touch_through"
   ],
   "custom_gui": {
     "background": "zy:textures/gui/origin",

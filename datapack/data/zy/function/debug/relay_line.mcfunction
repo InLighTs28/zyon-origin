@@ -1,3 +1,12 @@
+#> zy:debug/relay_line
+#
+# Aligne des vaches à 5, 12, 19, 26 blocs pour tester la chaîne de Relais.
+#
+# Appelée par : zy:debug/help
+# Scores :
+#   zy.dbg     affichage de debug (tableau latéral) ; ses noms sont des libellés, pas des joueurs.
+#   zy.sel     sceau sélectionné : 0 Siphon, 1 Vie, 2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre.
+
 function zy:debug/guard
 execute rotated ~ 0 positioned ^ ^ ^5 run summon minecraft:cow ~ ~ ~ {NoAI:1b,PersistenceRequired:1b,Silent:1b,Tags:["zy.dbg","zy.dbgnew"],CustomName:'{"text":"RELAY","color":"aqua"}'}
 execute rotated ~ 0 positioned ^ ^ ^12 run summon minecraft:cow ~ ~ ~ {NoAI:1b,PersistenceRequired:1b,Silent:1b,Tags:["zy.dbg","zy.dbgnew"],CustomName:'{"text":"RELAY","color":"aqua"}'}

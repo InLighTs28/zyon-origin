@@ -1,4 +1,12 @@
-# option of the seal in sight, forward (wheel up) or back (wheel down)
+#> zy:tune/opt
+#
+# OPTION du sceau visé, dans un sens ou dans l'autre.
+#
+# Appelée par : zy:tune/down, zy:tune/up
+# Scores :
+#   zy.lct     type du sceau affiché par le régleur (même numérotation que zy.sel).
+
+# option du sceau visé, en avant (molette vers le haut) ou en arrière (molette vers le bas)
 execute if score @s zy.lct matches 3 as @e[tag=zy.lsel,limit=1] at @s run return run function zy:link/bopt/t3
 execute if score @s zy.lct matches 5 as @e[tag=zy.lsel,limit=1] at @s run return run function zy:link/bopt/t5
 execute if score @s zy.lct matches 6 as @e[tag=zy.lsel,limit=1] at @s run return run function zy:link/bopt/t6

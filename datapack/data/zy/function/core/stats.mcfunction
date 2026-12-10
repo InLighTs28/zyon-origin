@@ -1,3 +1,12 @@
+#> zy:core/stats
+#
+# Recalcule le palier à partir de la Résonance, puis toutes les valeurs qui en dépendent : nombre de sceaux
+# (zy.cap), portée (zy.range), débit, multiplicateurs. Les augmentations (zy.a*) ajustent ensuite.
+#
+# Appelée par : zy:core/begin, zy:core/cycle_next, zy:core/cycle_prev, zy:core/death, zy:core/sever, zy:debug/reset, et 14 autres
+# Scores : zy.tier, zy.res, zy.cap, zy.range, zy.rate, zy.mul, zy.blast, zy.a5, zy.a4, zy.a9, zy.sync,
+# zy.pulse et 3 autres (définitions dans docs/GLOSSAIRE.md)
+
 scoreboard players set @s zy.tier 0
 execute if score @s zy.res matches 2000.. run scoreboard players set @s zy.tier 1
 execute if score @s zy.res matches 6000.. run scoreboard players set @s zy.tier 2
@@ -56,3 +65,4 @@ execute if score @s zy.pulse matches 1.. run scoreboard players set #rate zy.tmp
 execute if score @s zy.oath matches 1.. run scoreboard players set #rate zy.tmp 100
 execute store result storage zy:m r.r int 1 run scoreboard players get @s zy.range
 execute if score @s zy.tier > @s zy.tierold run function zy:core/tier_up
+execute if score @s zy.stol matches 1.. run function zy:multi/boss/cap
