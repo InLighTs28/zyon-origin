@@ -14,11 +14,6 @@ It is **required** by the ZyoN datapack, and does nothing on its own.
 
 It does not replace any texture of Minecraft or of other mods. It only adds models to a few rarely used items (`tipped_arrow`, `debug_stick`, `warped_fungus_on_a_stick`), so it can sit next to other origin packs.
 
-## ⬡ Install
-
-1. Put the `.zip` in your `resourcepacks` folder.
-2. In **Options → Resource Packs**, move it to the right.
-
 ## ⬡ Requirements
 
 - Minecraft **1.21.1**

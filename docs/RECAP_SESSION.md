@@ -158,3 +158,4 @@ CurseForge game version id 1.21.1 = 11779 ; le mod CF demande aussi NeoForge + C
 
 Dernières sorties : beta.1 (20/11), beta.2 « Full Duplex » (03/12 — CurseForge 9981225/26/27, Modrinth tcqc1rVU / G4sdcy1k / V4fSm37C).
 beta.3 « Tuner » (05/12 — commit 9f20ce6, CurseForge 10051787/89/90, Modrinth 7TtVmmPC / wtmrh1bi / MIxQf7iK). Testé contre Origins 1.55.0 + Apoli 1.147.0.
+beta.4 « Multiplayer » (10/12 — commit 934af90 sur main, CurseForge 10185111/12/13 (datapack / resource pack / mod), Modrinth UOPY3cTA / Sdc845WA / Pnu27b11). Publiée sans test en jeu ; elle inclut la « Console » préparée le 05/12. Sur Modrinth, le resource pack est désormais une dépendance optionnelle du datapack.

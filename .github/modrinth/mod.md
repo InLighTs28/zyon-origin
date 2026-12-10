@@ -63,15 +63,6 @@ Seal your allies: share wounds, effects, strength and positions with them. Seali
 - **Origins** and **Apoli** *(see Relations)*
 - Nothing else: the datapack and the resource pack are inside the jar
 
-## ⬡ Install
-
-1. Put `ZyoN-NeoForge-x.y.z.jar` in your `mods/` folder, next to **Origins** and **Apoli**.
-2. Launch the game and choose **ZyoN** on the origin screen.
-
-The datapack and the resource pack are **inside the jar**: do not install the separate zips as well.
-
-In game: `/trigger zy.cfg set 2` lists all controls, `/trigger zy.cfg set 3` explains the HUD.
-
 ---
 
 ## ⬡ Also on CurseForge

@@ -63,14 +63,6 @@ Seal your allies: share wounds, effects, strength and positions with them. Seali
 - **Origins** and **Apoli** *(see Relations)*
 - **ZyoN - Resources** resource pack *(required)*
 
-## ⬡ Install
-
-1. Put the datapack `.zip` in `saves/<your world>/datapacks/`.
-2. Enable **ZyoN - Resources** in *Options → Resource Packs*.
-3. Open the world and choose **ZyoN** on the origin screen.
-
-In game: `/trigger zy.cfg set 2` lists all controls, `/trigger zy.cfg set 3` explains the HUD.
-
 ---
 
 ## ⬡ Also on CurseForge
