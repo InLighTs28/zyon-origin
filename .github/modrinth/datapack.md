@@ -61,7 +61,7 @@ Seal your allies: share wounds, effects, strength and positions with them. Seali
 
 - Minecraft **1.21.1** · **NeoForge**
 - **Origins** and **Apoli** *(see Relations)*
-- **ZyoN - Resources** resource pack *(required)*
+- **ZyoN - Resources** resource pack: *optional*, the datapack zip already carries it
 
 ---
 

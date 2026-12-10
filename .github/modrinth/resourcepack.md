@@ -8,7 +8,7 @@
 
 The visual and audio half of the **ZyoN** origin for **Origins** / **Overgrown's Origins**: the reticle HUD with its timers and tuner gauges, seal rings, the seal dial, the Link Emitter and Sigilite models, original sound effects, and the English / French texts.
 
-It is **required** by the ZyoN datapack, and does nothing on its own.
+Since beta.4 it is **optional**: the ZyoN datapack zip already carries these files (Apoli 1.147+). Keep it if you prefer to manage resources yourself; with both installed nothing changes. It does nothing on its own.
 
 ## ⬡ Compatibility
 
