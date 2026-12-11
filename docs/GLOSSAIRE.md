@@ -292,6 +292,38 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.epz` | dummy | perle lancée : Z de départ. |
 | `zy.rlt` | dummy | Empreinte du Relais : secondes d'affilée avec 2 porteurs à 24+ blocs l'un de l'autre. |
 | `zy.pwt` | dummy | palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais). |
+| `zy.avv` | dummy | 1 quand la migration des étapes d'aventure a été faite. |
+| `zy.avn` | dummy | palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier). |
+| `zy.av2` | dummy | étape d'aventure n° 2 (sous la couche 0) : 1 si atteinte. Elle ouvre le palier 2. |
+| `zy.av3` | dummy | étape d'aventure n° 3 (Nether) : 1 si atteinte. Elle ouvre le palier 3. |
+| `zy.av4` | dummy | étape d'aventure n° 4 (forteresse ou bastion) : 1 si atteinte. Elle ouvre le palier 4. |
+| `zy.av5` | dummy | étape d'aventure n° 5 (fort) : 1 si atteinte. Elle ouvre le palier 5. |
+| `zy.av6` | dummy | étape d'aventure n° 6 (dragon ou cité de l'End) : 1 si atteinte. Elle ouvre le palier 6. |
+| `zy.av7` | dummy | étape d'aventure n° 7 (Wither ou cité antique) : 1 si atteinte. Elle ouvre le palier 7. |
+| `zy.qx2` | dummy | Empreinte n° 2 (Relais) : X de la dernière trace. |
+| `zy.qx3` | dummy | Empreinte n° 3 (Élan) : X de la dernière trace. |
+| `zy.qx4` | dummy | Empreinte n° 4 (Altération) : X de la dernière trace. |
+| `zy.qx5` | dummy | Empreinte n° 5 (Perception) : X de la dernière trace. |
+| `zy.qx6` | dummy | Empreinte n° 6 (Transfusion) : X de la dernière trace. |
+| `zy.qx7` | dummy | Empreinte n° 7 (Ancre) : X de la dernière trace. |
+| `zy.qz2` | dummy | Empreinte n° 2 (Relais) : Z de la dernière trace. |
+| `zy.qz3` | dummy | Empreinte n° 3 (Élan) : Z de la dernière trace. |
+| `zy.qz4` | dummy | Empreinte n° 4 (Altération) : Z de la dernière trace. |
+| `zy.qz5` | dummy | Empreinte n° 5 (Perception) : Z de la dernière trace. |
+| `zy.qz6` | dummy | Empreinte n° 6 (Transfusion) : Z de la dernière trace. |
+| `zy.qz7` | dummy | Empreinte n° 7 (Ancre) : Z de la dernière trace. |
+| `zy.qd2` | dummy | Empreinte n° 2 (Relais) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End). |
+| `zy.qd3` | dummy | Empreinte n° 3 (Élan) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End). |
+| `zy.qd4` | dummy | Empreinte n° 4 (Altération) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End). |
+| `zy.qd5` | dummy | Empreinte n° 5 (Perception) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End). |
+| `zy.qd6` | dummy | Empreinte n° 6 (Transfusion) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End). |
+| `zy.qd7` | dummy | Empreinte n° 7 (Ancre) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End). |
+| `zy.qw2` | dummy | Empreinte n° 2 (Relais) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche. |
+| `zy.qw3` | dummy | Empreinte n° 3 (Élan) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche. |
+| `zy.qw4` | dummy | Empreinte n° 4 (Altération) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche. |
+| `zy.qw5` | dummy | Empreinte n° 5 (Perception) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche. |
+| `zy.qw6` | dummy | Empreinte n° 6 (Transfusion) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche. |
+| `zy.qw7` | dummy | Empreinte n° 7 (Ancre) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche. |
 | `zy.pt2` | dummy | Empreinte n° 2 (Relais) : traces déjà enregistrées (3 donnent l'Empreinte). |
 | `zy.pt3` | dummy | Empreinte n° 3 (Élan) : traces déjà enregistrées (3 donnent l'Empreinte). |
 | `zy.pt4` | dummy | Empreinte n° 4 (Altération) : traces déjà enregistrées (3 donnent l'Empreinte). |

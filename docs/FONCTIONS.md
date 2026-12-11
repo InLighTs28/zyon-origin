@@ -16,6 +16,7 @@ Commandes réservées aux opérateurs : places ZyoN, Empreintes, contrats, boss.
 
 | Fonction | Rôle | Appelée par |
 |---|---|---|
+| `zy:admin/adventure_all` | Commande d'op, sur soi : toutes les étapes de l'aventure (pour tester les hauts paliers). | — |
 | `zy:admin/contract_new` | Tire tout de suite un nouveau contrat du jour. | zy:admin/help |
 | `zy:admin/drift_end` | Fait disparaître la Dérive et rend les places volées. | — |
 | `zy:admin/drift_start` | Fait apparaître la Dérive ici, quel que soit le nombre de ZyoN (test). | zy:admin/help |
@@ -556,6 +557,17 @@ Progression : Empreintes, découvertes, usure du Siphon, clefs de l'arbre.
 
 | Fonction | Rôle | Appelée par |
 |---|---|---|
+| `zy:prog/av/c2` | Étape n° 2 de l'aventure (2 sous la couche 0, 3 Nether, 4 forteresse ou bastion, 5 fort, 6 dragon ou cité de l'End, 7 Wither ou cité antique) : la marque zy.av2 si elle est atteinte maintenant. | zy:prog/av/detect |
+| `zy:prog/av/c3` | Étape n° 3 de l'aventure (2 sous la couche 0, 3 Nether, 4 forteresse ou bastion, 5 fort, 6 dragon ou cité de l'End, 7 Wither ou cité antique) : la marque zy.av3 si elle est atteinte maintenant. | zy:prog/av/detect |
+| `zy:prog/av/c4` | Étape n° 4 de l'aventure (2 sous la couche 0, 3 Nether, 4 forteresse ou bastion, 5 fort, 6 dragon ou cité de l'End, 7 Wither ou cité antique) : la marque zy.av4 si elle est atteinte maintenant. | zy:prog/av/detect |
+| `zy:prog/av/c5` | Étape n° 5 de l'aventure (2 sous la couche 0, 3 Nether, 4 forteresse ou bastion, 5 fort, 6 dragon ou cité de l'End, 7 Wither ou cité antique) : la marque zy.av5 si elle est atteinte maintenant. | zy:prog/av/detect |
+| `zy:prog/av/c6` | Étape n° 6 de l'aventure (2 sous la couche 0, 3 Nether, 4 forteresse ou bastion, 5 fort, 6 dragon ou cité de l'End, 7 Wither ou cité antique) : la marque zy.av6 si elle est atteinte maintenant. | zy:prog/av/detect |
+| `zy:prog/av/c7` | Étape n° 7 de l'aventure (2 sous la couche 0, 3 Nether, 4 forteresse ou bastion, 5 fort, 6 dragon ou cité de l'End, 7 Wither ou cité antique) : la marque zy.av7 si elle est atteinte maintenant. | zy:prog/av/detect |
+| `zy:prog/av/capped` | Première fois que la Résonance bute à ce palier : notification « signal plafonné » et énigme de l'étape qui ouvre la suite (zy.avn). | zy:prog/gate |
+| `zy:prog/av/detect` | Chaque seconde : vérifie les étapes de l'aventure pas encore atteintes (prog/av/c2 à c7). | zy:prog/second |
+| `zy:prog/av/migrate` | Une seule fois par ZyoN (zy.avv) : donne les étapes des paliers déjà atteints, pour que personne ne perde de palier. | zy:prog/second |
+| `zy:prog/av/open` | Une étape vient d'être atteinte : le plafond peut se lever (prog/gate décide), notification si la Résonance était plafonnée (zy.avn). | zy:prog/av/c2, zy:prog/av/c3, zy:prog/av/c4, zy:prog/av/c5, zy:prog/av/c6, zy:prog/av/c7 |
+| `zy:prog/av/open_note` | Notification « le réseau s'ouvre » quand une étape débloque la Résonance. | zy:prog/av/open |
 | `zy:prog/count` | Compte les Empreintes obtenues (zy.prn). | zy:prog/migrate, zy:prog/print/g2, zy:prog/print/g3, zy:prog/print/g4, zy:prog/print/g5, zy:prog/print/g6, et 7 autres |
 | `zy:prog/detect` | Surveille les Empreintes qui manquent encore, chaque seconde : chacune est liée à un exploit du joueur (2 porteurs à 24 blocs pendant 30 s, élytres ou cheval 30 s, 4 effets, noir 3 min, 100 PV soignés, perle à 30 blocs après le Nether). Chaque exploit réussi appelle prog/print/trN (une trace). Décompte aussi les recharges zy.pcN. | zy:prog/second |
 | `zy:prog/disc/b` | Découverte d'un biome rare : Résonance (#rw), Sync, notification. | zy:prog/disc/r/b_bamboo, zy:prog/disc/r/b_basalt, zy:prog/disc/r/b_cherry, zy:prog/disc/r/b_deep_dark, zy:prog/disc/r/b_end_islands, zy:prog/disc/r/b_eroded, et 6 autres |
@@ -590,6 +602,7 @@ Progression : Empreintes, découvertes, usure du Siphon, clefs de l'arbre.
 | `zy:prog/disc/s` | Découverte d'une structure : Résonance (#rw), Sync, notification. | zy:prog/disc/r/s_ancient_city, zy:prog/disc/r/s_bastion, zy:prog/disc/r/s_desert_pyramid, zy:prog/disc/r/s_end_city, zy:prog/disc/r/s_fortress, zy:prog/disc/r/s_igloo, et 10 autres |
 | `zy:prog/explore` | Rangs d'explorateur : 3, 10 et 20 découvertes. | zy:prog/disc/b, zy:prog/disc/s |
 | `zy:prog/explore_note` | Notification : nouveau rang d'explorateur. | zy:prog/explore |
+| `zy:prog/gate` | Verrous d'aventure, juste après le calcul du palier (core/stats) : le palier k (2 à 7) demande l'étape zy.avk. Sans elle, le palier est ramené au dernier permis et la Résonance s'arrête juste sous le seuil suivant. Rien tant que la migration (zy.avv) n'a pas eu lieu. | zy:core/stats |
 | `zy:prog/heal` | Résonance pour les soins de Vie donnés à un allié (pas à un monstre ni à soi), ×2 par dixième de PV. | zy:type/life/spread |
 | `zy:prog/key/burst` | Clef Surcharge : la charge en réserve déclenche l'Impulsion pendant sa recharge. | zy:core/pulse_logic |
 | `zy:prog/key/overcharge` | Clef Surcharge : 3 Flux de surplus rechargent l'Impulsion 10 s plus vite, ou mettent une deuxième charge en réserve. | zy:type/siphon/overflow |
@@ -605,6 +618,18 @@ Progression : Empreintes, découvertes, usure du Siphon, clefs de l'arbre.
 | `zy:prog/print/g6` | Accorde l'Empreinte n° 6 (2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre) : score zy.pr6, progrès, notification. Ne fait rien si elle est déjà acquise (« return 0 » en tête). | zy:admin/print_all, zy:prog/print/give, zy:prog/print/tr6 |
 | `zy:prog/print/g7` | Accorde l'Empreinte n° 7 (2 Relais, 3 Élan, 4 Altération, 5 Perception, 6 Transfusion, 7 Ancre) : score zy.pr7, progrès, notification. Ne fait rien si elle est déjà acquise (« return 0 » en tête). | zy:admin/print_all, zy:prog/print/give, zy:prog/print/tr7 |
 | `zy:prog/print/give` | Aiguillage : accorde l'Empreinte n° #pn (admin/print_give). | zy:admin/print_give |
+| `zy:prog/print/near2` | Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace de l'Empreinte n° 2 (zy.qx2, zy.qz2). Appelée seulement dans la même dimension. | zy:prog/print/tr2 |
+| `zy:prog/print/near3` | Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace de l'Empreinte n° 3 (zy.qx3, zy.qz3). Appelée seulement dans la même dimension. | zy:prog/print/tr3 |
+| `zy:prog/print/near4` | Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace de l'Empreinte n° 4 (zy.qx4, zy.qz4). Appelée seulement dans la même dimension. | zy:prog/print/tr4 |
+| `zy:prog/print/near5` | Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace de l'Empreinte n° 5 (zy.qx5, zy.qz5). Appelée seulement dans la même dimension. | zy:prog/print/tr5 |
+| `zy:prog/print/near6` | Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace de l'Empreinte n° 6 (zy.qx6, zy.qz6). Appelée seulement dans la même dimension. | zy:prog/print/tr6 |
+| `zy:prog/print/near7` | Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace de l'Empreinte n° 7 (zy.qx7, zy.qz7). Appelée seulement dans la même dimension. | zy:prog/print/tr7 |
+| `zy:prog/print/same2` | L'exploit de l'Empreinte n° 2 a été refait trop près de sa dernière trace : rien n'est enregistré, notification « écho déjà entendu ici » une fois par trace (zy.qw2), puis 60 s sans nouvel essai. | zy:prog/print/tr2 |
+| `zy:prog/print/same3` | L'exploit de l'Empreinte n° 3 a été refait trop près de sa dernière trace : rien n'est enregistré, notification « écho déjà entendu ici » une fois par trace (zy.qw3), puis 60 s sans nouvel essai. | zy:prog/print/tr3 |
+| `zy:prog/print/same4` | L'exploit de l'Empreinte n° 4 a été refait trop près de sa dernière trace : rien n'est enregistré, notification « écho déjà entendu ici » une fois par trace (zy.qw4), puis 60 s sans nouvel essai. | zy:prog/print/tr4 |
+| `zy:prog/print/same5` | L'exploit de l'Empreinte n° 5 a été refait trop près de sa dernière trace : rien n'est enregistré, notification « écho déjà entendu ici » une fois par trace (zy.qw5), puis 60 s sans nouvel essai. | zy:prog/print/tr5 |
+| `zy:prog/print/same6` | L'exploit de l'Empreinte n° 6 a été refait trop près de sa dernière trace : rien n'est enregistré, notification « écho déjà entendu ici » une fois par trace (zy.qw6), puis 60 s sans nouvel essai. | zy:prog/print/tr6 |
+| `zy:prog/print/same7` | L'exploit de l'Empreinte n° 7 a été refait trop près de sa dernière trace : rien n'est enregistré, notification « écho déjà entendu ici » une fois par trace (zy.qw7), puis 60 s sans nouvel essai. | zy:prog/print/tr7 |
 | `zy:prog/print/t2` | Retire l'Empreinte n° 2 (commande d'admin) ; les sceaux déjà posés restent jusqu'à leur fin. | zy:prog/print/take |
 | `zy:prog/print/t3` | Retire l'Empreinte n° 3 (commande d'admin) ; les sceaux déjà posés restent jusqu'à leur fin. | zy:prog/print/take |
 | `zy:prog/print/t4` | Retire l'Empreinte n° 4 (commande d'admin) ; les sceaux déjà posés restent jusqu'à leur fin. | zy:prog/print/take |
@@ -634,6 +659,7 @@ Progression : Empreintes, découvertes, usure du Siphon, clefs de l'arbre.
 | `zy:prog/wear_down` | Résonance venue d'autre chose que le Siphon : l'usure baisse de 1 % par 25. | zy:prog/second |
 | `zy:prog/wear_rest` | Une minute sans siphonner : usure −10 %. | zy:prog/second |
 | `zy:prog/wear_up` | Siphon utilisé seul pendant une minute : usure +10 % (60 % au plus). | zy:prog/second |
+| `zy:prog/where` | Où se tient le ZyoN : #wx et #wz (blocs entiers), #wd = dimension (0 Surface, 1 Nether, 2 End, 3 autre). Remet #near à 0. | zy:prog/print/tr2, zy:prog/print/tr3, zy:prog/print/tr4, zy:prog/print/tr5, zy:prog/print/tr6, zy:prog/print/tr7 |
 
 ## `rcon/`
 

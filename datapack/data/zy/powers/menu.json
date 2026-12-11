@@ -1067,7 +1067,7 @@
       "type": "apoli:text",
       "text": {
         "translate": "zy.pr.menu.base",
-        "fallback": "Siphon and Life answer from the start. Six other protocols sleep, waiting for traces.",
+        "fallback": "Siphon and Life answer from the start. Six others sleep: leave traces, each one somewhere new.",
         "color": "gray"
       },
       "x": 10,

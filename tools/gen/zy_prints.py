@@ -64,6 +64,7 @@ def FN(path, ls): F_[path] = ls
 
 # ================================================================== the six Prints
 # n = seal index (zy.sel / tag zy.sN), id, colour, icon, names, how to get it (hint), advancement text
+TRV = 300                 # a new trace must be TRV+ blocks (x or z) from the previous trace of that Print, or in another dimension
 TRACES, TCD = 3, 1200     # traces per Print, seconds between two traces (1200 s = one Minecraft day)
 RLY_D, RLY_T = 24, 30     # Relay: 2 bearers RLY_D+ blocks apart for RLY_T s in a row
 MOV_T, ALT_N, DRK_T, HEAL_T = 30, 4, 180, 1000   # Momentum s, Alteration effects, Perception s of darkness, Transfusion HP x10
@@ -111,11 +112,20 @@ for n, pid, col, ic, en, fr, he, hf, ae, af in PR:
                                      T(f"zy.pr.{pid}", col, bold=True)], ensure_ascii=False),
         "tellraw @s " + json.dumps({"translate": f"zy.badge.seal.{SEALK[pid]}", "fallback": en}, ensure_ascii=False)])
     FN(f"prog/print/t{n}", [f"# as a player: take the {en} Print back (admin); seals already placed stay until they end",
-                            f"scoreboard players set @s zy.pr{n} 0", f"advancement revoke @s only zy:zyon/print_{pid}",
+                            f"scoreboard players set @s zy.pr{n} 0", f"scoreboard players set @s zy.pt{n} 0", f"scoreboard players set @s zy.pc{n} 0",
+                            f"advancement revoke @s only zy:zyon/print_{pid}",
                             "function zy:prog/count"])
 # traces: a feat only counts once the tier is high enough for your next Print, then TCD s pass before the next trace
 L("zy.pr.trace", "Trace of the Print", "Trace de l'Empreinte")
 NOTE(184, "print_trace", "net", "TRACE RECORDED ▸ THE PRINT TAKES SHAPE", "TRACE ENREGISTRÉE ▸ L'EMPREINTE SE DESSINE")
+NOTE(186, "print_same", "warn", "ECHO ALREADY HEARD HERE ▸ GO ELSEWHERE", "ÉCHO DÉJÀ ENTENDU ICI ▸ VA AILLEURS")
+FN("prog/where", ["# where the ZyoN stands: #wx #wz (blocks), #wd (0 overworld, 1 Nether, 2 End, 3 other); #near reset",
+                  "execute store result score #wx zy.tmp run data get entity @s Pos[0]",
+                  "execute store result score #wz zy.tmp run data get entity @s Pos[2]",
+                  "scoreboard players set #wd zy.tmp 3", "scoreboard players set #near zy.tmp 0",
+                  "execute if dimension minecraft:overworld run scoreboard players set #wd zy.tmp 0",
+                  "execute if dimension minecraft:the_nether run scoreboard players set #wd zy.tmp 1",
+                  "execute if dimension minecraft:the_end run scoreboard players set #wd zy.tmp 2"])
 NOTE(185, "print_weak", "warn", "SIGNAL TOO WEAK ▸ THE TRACE FADES", "SIGNAL TROP FAIBLE ▸ LA TRACE S'EFFACE")
 RESET = {2: "zy.rlt", 3: "zy.mvt", 5: "zy.dkt", 6: "zy.hlt"}   # the counter of the feat starts over after each trace
 for n, pid, col, ic, en, fr, *_ in PR:
@@ -125,12 +135,25 @@ for n, pid, col, ic, en, fr, *_ in PR:
        [f"execute if score @s zy.pc{n} matches 1.. run return 0",
         "scoreboard players operation #pg zy.tmp = @s zy.prn", "scoreboard players add #pg zy.tmp 1",
         f"execute if score @s zy.tier < #pg zy.tmp run return run function zy:prog/print/weak{n}",
+        "function zy:prog/where",
+        f"execute if score @s zy.pt{n} matches 1.. if score #wd zy.tmp = @s zy.qd{n} run function zy:prog/print/near{n}",
+        f"execute if score #near zy.tmp matches 1 run return run function zy:prog/print/same{n}",
+        f"scoreboard players operation @s zy.qx{n} = #wx zy.tmp", f"scoreboard players operation @s zy.qz{n} = #wz zy.tmp",
+        f"scoreboard players operation @s zy.qd{n} = #wd zy.tmp", f"scoreboard players set @s zy.qw{n} 0",
         f"scoreboard players add @s zy.pt{n} 1", f"scoreboard players set @s zy.pc{n} {TCD}",
         f"execute if score @s zy.pt{n} matches {TRACES}.. run return run function zy:prog/print/g{n}"] + msg(184) +
        ["playsound zy:net.confirm player @s ~ ~ ~ 0.8 0.9",
         "tellraw @s " + json.dumps(["", {"text": "◇ ", "color": col}, T("zy.pr.trace", "gray"), {"text": " "},
                                      T(f"zy.pr.{pid}", col), {"text": "  "}, {"score": {"name": "@s", "objective": f"zy.pt{n}"}, "color": "white"},
                                      {"text": f" / {TRACES}", "color": "white"}], ensure_ascii=False)])
+    FN(f"prog/print/near{n}", [f"# #near = 1 when this spot is less than {TRV} blocks (x and z) from the last trace of the {en} Print",
+                               f"scoreboard players operation #dx zy.tmp = #wx zy.tmp", f"scoreboard players operation #dx zy.tmp -= @s zy.qx{n}",
+                               f"scoreboard players operation #dz zy.tmp = #wz zy.tmp", f"scoreboard players operation #dz zy.tmp -= @s zy.qz{n}",
+                               f"execute if score #dx zy.tmp matches {-TRV + 1}..{TRV - 1} if score #dz zy.tmp matches {-TRV + 1}..{TRV - 1} run scoreboard players set #near zy.tmp 1"])
+    FN(f"prog/print/same{n}", [f"# the {en} feat again, too close to its last trace: nothing recorded (told once per trace)",
+                               f"scoreboard players set @s zy.pc{n} 60",
+                               f"execute if score @s zy.qw{n} matches 1 run return 0", f"scoreboard players set @s zy.qw{n} 1"] + msg(186) +
+       ["playsound zy:ui.blip player @s ~ ~ ~ 0.5 0.7"])
     FN(f"prog/print/weak{n}", [f"# the {en} feat was done below the tier of the next Print: nothing recorded (told once per tier)",
                                f"scoreboard players set @s zy.pc{n} 60",
                                "scoreboard players operation #pw zy.tmp = @s zy.tier", "scoreboard players add #pw zy.tmp 1",
@@ -427,10 +450,69 @@ before("core/pulse_logic.mcfunction", "execute if score @s zy.pulsecd matches 1.
 FN("prog/key/burst", ["# the stored charge fires the Pulse during its cooldown", "scoreboard players set @s zy.pch 0",
                       "scoreboard players set @s zy.pulsecd 0"])
 
+
+# ================================================================== adventure locks: the tiers follow the Minecraft journey
+# Tier k (2..7) needs milestone zy.avk; without it the Resonance stops just below the tier (prog/gate, from core/stats).
+TH = [0, 2000, 6000, 15000, 30000, 50000, 80000, 120000]
+AV = [(2, "deep", "Descend below the stone, where it turns dark.", "Descends sous la pierre, là où elle devient sombre.",
+       "execute if dimension minecraft:overworld if entity @s[y=-64,dy=63] run scoreboard players set @s zy.av2 1"),
+      (3, "nether", "Your signal looks for a heat that is not of this world.", "Ton signal cherche une chaleur qui n'est pas de ce monde.",
+       "execute if dimension minecraft:the_nether run scoreboard players set @s zy.av3 1"),
+      (4, "keep", "Black walls beyond the fire keep an echo.", "Des murs noirs, au-delà du feu, gardent un écho.",
+       "execute if entity @s[advancements={zy:disc/s_fortress=true}] run scoreboard players set @s zy.av4 1\n"
+       "execute if entity @s[advancements={zy:disc/s_bastion=true}] run scoreboard players set @s zy.av4 1"),
+      (5, "eye", "An eye will lead you underground, to a sleeping gate.", "Un œil te mènera sous la terre, vers une porte endormie.",
+       "execute if entity @s[advancements={zy:disc/s_stronghold=true}] run scoreboard players set @s zy.av5 1"),
+      (6, "void", "At the edge of the world, something rules the void.", "Au bout du monde, quelque chose règne sur le vide.",
+       "execute if entity @s[advancements={minecraft:end/kill_dragon=true}] run scoreboard players set @s zy.av6 1\n"
+       "execute if entity @s[advancements={zy:disc/s_end_city=true}] run scoreboard players set @s zy.av6 1"),
+      (7, "shade", "A three-headed shadow, or a city that listens in the dark.", "Une ombre à trois têtes, ou une cité qui écoute dans le noir.",
+       "execute if entity @s[advancements={minecraft:nether/summon_wither=true}] run scoreboard players set @s zy.av7 1\n"
+       "execute if entity @s[advancements={zy:disc/s_ancient_city=true}] run scoreboard players set @s zy.av7 1")]
+for k, key, en, fr, cond in AV: L(f"zy.av.{key}", en, fr)
+L("zy.av.capped", "Your signal hits a ceiling.", "Ton signal bute contre un plafond.")
+L("zy.av.opened", "The network opens wider.", "Le réseau s'ouvre davantage.")
+NOTE(187, "av_cap", "warn", "SIGNAL CAPPED ▸ THE WORLD IS WAITING", "SIGNAL PLAFONNÉ ▸ LE MONDE T'ATTEND")
+NOTE(188, "av_open", "net", "THE NETWORK OPENS ▸ RESONANCE FLOWS AGAIN", "LE RÉSEAU S'OUVRE ▸ LA RÉSONANCE REPREND")
+gate = ["# from core/stats, right after the tier: tier k (2..7) needs milestone zy.avk; the Resonance stops just below it",
+        "execute unless score @s zy.avv matches 1 run return 0",
+        "scoreboard players set #am zy.tmp 1"]
+for k, *_r in AV:
+    gate.append(f"execute if score #am zy.tmp matches {k - 1} if score @s zy.av{k} matches 1 run scoreboard players set #am zy.tmp {k}")
+gate += ["execute if score @s zy.tier <= #am zy.tmp run return 0", "scoreboard players operation @s zy.tier = #am zy.tmp"]
+for k in range(1, 7):
+    gate.append(f"execute if score #am zy.tmp matches {k} if score @s zy.res matches {TH[k + 1]}.. run scoreboard players set @s zy.res {TH[k + 1] - 1}")
+gate.append("execute unless score @s zy.avn = #am zy.tmp run function zy:prog/av/capped")
+FN("prog/gate", gate)
+FN("prog/av/capped", ["# first time the Resonance stops at this tier: a hint of the step that opens the next one",
+                      "scoreboard players operation @s zy.avn = #am zy.tmp"] + msg(187, 80) +
+   ["playsound zy:ui.blip player @s ~ ~ ~ 0.6 0.5"] +
+   [f"execute if score #am zy.tmp matches {k - 1} run tellraw @s " + json.dumps(["", {"text": "◇ ", "color": "#a569f0"}, T("zy.av.capped", "gray"),
+                                                                              {"text": " "}, T(f"zy.av.{key}", "#8a7aa8", italic=True)], ensure_ascii=False)
+    for k, key, *_r in AV])
+avd = ["# as a ZyoN, every second: the milestones of the journey (sticky)"]
+for k, key, en, fr, cond in AV:
+    avd += [f"execute unless score @s zy.av{k} matches 1 run function zy:prog/av/c{k}"]
+    FN(f"prog/av/c{k}", [f"# milestone {k} ({key}): seen now?"] + cond.split("\n") +
+       [f"execute if score @s zy.av{k} matches 1 run function zy:prog/av/open"])
+FN("prog/av/detect", avd)
+FN("prog/av/open", ["# a milestone was just reached: the cap may be lifted (prog/gate decides)",
+                    "execute if score @s zy.avn matches 1.. run function zy:prog/av/open_note", "scoreboard players set @s zy.avn 0"])
+FN("prog/av/open_note", msg(188) + ["playsound zy:net.up player @s ~ ~ ~ 0.8 1.0",
+                                    "tellraw @s " + json.dumps(["", {"text": "◆ ", "color": "#a569f0"}, T("zy.av.opened", "white")], ensure_ascii=False)])
+FN("prog/av/migrate", ["# as a ZyoN, once (zy.avv): the milestones of the tier it already has, so that nobody drops a tier"] +
+   [f"execute if score @s zy.tier matches {k}.. run scoreboard players set @s zy.av{k} 1" for k, *_r in AV] +
+   ["scoreboard players set @s zy.avv 1"])
+FN("admin/adventure_all", ["# op, as yourself: every milestone of the journey (to test the high tiers)"] +
+   [f"scoreboard players set @s zy.av{k} 1" for k, *_r in AV] + ["scoreboard players set @s zy.avn 0"])
+after("core/stats.mcfunction", "execute if score @s zy.res matches 120000.. run scoreboard players set @s zy.tier 7",
+      ["function zy:prog/gate"], "zy:prog/gate")
+
 # ================================================================== per second, migration, tree refund
 NOTE(183, "tree_rebuilt", "info", "AUGMENT TREE REBUILT ▸ POINTS REFUNDED", "ARBRE REFAIT ▸ POINTS REMBOURSÉS")
 OBJ0 = ["zy.pr2", "zy.pr3", "zy.pr4", "zy.pr5", "zy.pr6", "zy.pr7", "zy.prn", "zy.hlt", "zy.dkt", "zy.dvn", "zy.dve", "zy.mvt",
-        "zy.ept", "zy.epx", "zy.epz", "zy.rlt", "zy.pwt"] + [f"zy.p{k}{n}" for k in "tc" for n in range(2, 8)] + [ "zy.disc", "zy.sdim", "zy.sst", "zy.sid", "zy.sgs", "zy.sact", "zy.rlast", "zy.khl", "zy.pch"]
+        "zy.ept", "zy.epx", "zy.epz", "zy.rlt", "zy.pwt", "zy.avv", "zy.avn"] + [f"zy.av{k}" for k in range(2, 8)] + \
+       [f"zy.q{k}{n}" for k in "xzdw" for n in range(2, 8)] + [f"zy.p{k}{n}" for k in "tc" for n in range(2, 8)] + [ "zy.disc", "zy.sdim", "zy.sst", "zy.sid", "zy.sgs", "zy.sact", "zy.rlast", "zy.khl", "zy.pch"]
 OLD = {2: 1, 3: 2, 4: 3, 5: 4, 6: 5, 7: 6}   # tier that used to unlock each seal
 mig = ["# as a ZyoN, once: Prints from the tier you already had (no toast spam for the others)"] + \
       [f"scoreboard players add @s {o_} 0" for o_ in OBJ0] + \
@@ -449,6 +531,8 @@ FN("prog/second", ["# as a ZyoN, every second (core/second; zy_prints.py)",
                    "execute unless score @s zy.prv matches 1.. run function zy:prog/migrate",
                    "execute unless score @s zy.trv matches 1.. run function zy:prog/tree1",
                    "execute if score @s zy.trv matches 1 if score @s zy.spreset matches 0 run function zy:prog/tree2",
+                   "execute unless score @s zy.avv matches 1 run function zy:prog/av/migrate",
+                   "function zy:prog/av/detect",
                    "function zy:prog/detect",
                    # Siphon wear
                    "execute if score @s zy.sact matches 1 run scoreboard players add @s zy.sst 1",
@@ -475,7 +559,10 @@ WIPE = [f"scoreboard players reset @s {o_}" for o_ in OBJ0 + ["zy.prv", "zy.trv"
        ["advancement revoke @s from zy:disc/root"] + [f"advancement revoke @s only zy:zyon/print_{pid}" for _, pid, *_ in PR] + \
        [f"advancement revoke @s only zy:zyon/explore_{i}" for i in (1, 2, 3)]
 for f_ in ("origin/wipe_all.mcfunction", "origin/wipe_op.mcfunction"):
-    append(f_, ["# Prints, discoveries, Siphon wear (zy_prints.py)"] + WIPE, "zy_prints.py")
+    # rebuilt on every pass (the list grows with new scores): drop the old block, write it again
+    _w = set(WIPE) | {"# Prints, discoveries, Siphon wear (zy_prints.py)"}
+    _s = [l for l in rd(f_).rstrip("\n").split("\n") if l not in _w]
+    wr(f_, "\n".join(_s + ["# Prints, discoveries, Siphon wear (zy_prints.py)"] + WIPE) + "\n")
 
 # a stale doc line left in load.mcfunction by an older doc pass (zy_doc --retirer does not see it)
 _ld = rd("load.mcfunction")
@@ -535,8 +622,8 @@ L("zy.tree.desc", "Three branches: Support (left), Control (centre), Siphon (rig
 # ================================================================== console: Prints tab (page 5), trigger 8, help, admin
 L("zy.menu.tab.prints", "Prints", "Empreintes")
 L("zy.pr.menu.title", "━━ SEAL PRINTS ━━", "━━ EMPREINTES DE SCEAUX ━━")
-L("zy.pr.menu.base", "Siphon and Life answer from the start. Six other protocols sleep, waiting for traces.",
-  "Siphon et Vie répondent dès le départ. Six autres protocoles dorment, en attente de traces.")
+L("zy.pr.menu.base", "Siphon and Life answer from the start. Six others sleep: leave traces, each one somewhere new.",
+  "Siphon et Vie répondent dès le départ. Six autres dorment : laisse des traces, chacune dans un lieu nouveau.")
 L("zy.pr.menu.ok", "✔ acquired", "✔ acquise")
 L("zy.pr.menu.unknown", "? ? ?", "? ? ?")
 RIDDLE = {"relay": ("Two lights, far from each other. Does the thread hold?", "Deux lumières, loin l'une de l'autre. Le fil tient-il ?"),
@@ -585,7 +672,7 @@ jd(mp_, m)
 L("zy.pr.st.title", "━━ PROGRESSION ━━", "━━ PROGRESSION ━━")
 L("zy.pr.st.prints", "Prints", "Empreintes"); L("zy.pr.st.disc", "Discoveries", "Découvertes")
 L("zy.pr.st.wear", "Siphon wear (its Resonance)", "Usure du Siphon (sa Résonance)")
-L("zy.pr.st.heal", "Life healing given to allies (HP ×10)", "Soins de Vie donnés aux alliés (PV ×10)")
+L("zy.pr.st.heal", "Life healing given to allies since the last trace (HP ×10)", "Soins de Vie donnés aux alliés depuis la dernière trace (PV ×10)")
 def sc(o_): return {"score": {"name": "@s", "objective": o_}, "color": "white"}
 FN("prog/status", ["# trigger zy.cfg 8 (with the Prints tab)",
                    "tellraw @s " + json.dumps(["", T("zy.pr.st.title", "aqua", bold=True), "\n",
