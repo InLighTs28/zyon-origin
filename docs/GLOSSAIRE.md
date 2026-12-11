@@ -282,7 +282,7 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.pr6` | dummy | Empreinte n° 6 (Vie) : 1 si obtenue. Elle débloque ce sceau. |
 | `zy.pr7` | dummy | Empreinte n° 7 (Ancre) : 1 si obtenue. Elle débloque ce sceau. |
 | `zy.prn` | dummy | nombre d'Empreintes obtenues. |
-| `zy.hlt` | dummy | Empreinte de la Vie : PV soignés aux alliés (400 pour l'obtenir). |
+| `zy.hlt` | dummy | Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite). |
 | `zy.dkt` | dummy | Empreinte de la Perception : secondes passées dans le noir. |
 | `zy.dvn` | dummy | Empreinte de l'Ancre : 1 après une visite du Nether. |
 | `zy.dve` | dummy | Empreinte de l'Ancre : 1 après une visite de l'End. |
@@ -290,6 +290,20 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.ept` | dummy | perle lancée : secondes avant de vérifier la distance parcourue. |
 | `zy.epx` | dummy | perle lancée : X de départ. |
 | `zy.epz` | dummy | perle lancée : Z de départ. |
+| `zy.rlt` | dummy | Empreinte du Relais : secondes d'affilée avec 2 porteurs à 24+ blocs l'un de l'autre. |
+| `zy.pwt` | dummy | palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais). |
+| `zy.pt2` | dummy | Empreinte n° 2 (Relais) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt3` | dummy | Empreinte n° 3 (Élan) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt4` | dummy | Empreinte n° 4 (Altération) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt5` | dummy | Empreinte n° 5 (Perception) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt6` | dummy | Empreinte n° 6 (Transfusion) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt7` | dummy | Empreinte n° 7 (Ancre) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pc2` | dummy | Empreinte n° 2 (Relais) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc3` | dummy | Empreinte n° 3 (Élan) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc4` | dummy | Empreinte n° 4 (Altération) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc5` | dummy | Empreinte n° 5 (Perception) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc6` | dummy | Empreinte n° 6 (Transfusion) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc7` | dummy | Empreinte n° 7 (Ancre) : secondes avant qu'une nouvelle trace puisse compter. |
 | `zy.disc` | dummy | nombre de découvertes (biomes rares et structures). |
 | `zy.sdim` | dummy | usure du Siphon, en pour cent : réduit la Résonance qu'il donne. |
 | `zy.sst` | dummy | secondes d'affilée à siphonner. |

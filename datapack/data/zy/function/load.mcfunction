@@ -595,7 +595,7 @@ scoreboard objectives add zy.pr6 dummy
 scoreboard objectives add zy.pr7 dummy
 # zy.prn : nombre d'Empreintes obtenues.
 scoreboard objectives add zy.prn dummy
-# zy.hlt : Empreinte de la Vie : PV soignés aux alliés (400 pour l'obtenir).
+# zy.hlt : Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite).
 scoreboard objectives add zy.hlt dummy
 # zy.dkt : Empreinte de la Perception : secondes passées dans le noir.
 scoreboard objectives add zy.dkt dummy
@@ -611,6 +611,34 @@ scoreboard objectives add zy.ept dummy
 scoreboard objectives add zy.epx dummy
 # zy.epz : perle lancée : Z de départ.
 scoreboard objectives add zy.epz dummy
+# zy.rlt : Empreinte du Relais : secondes d'affilée avec 2 porteurs à 24+ blocs l'un de l'autre.
+scoreboard objectives add zy.rlt dummy
+# zy.pwt : palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais).
+scoreboard objectives add zy.pwt dummy
+# zy.pt2 : Empreinte n° 2 (Relais) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt2 dummy
+# zy.pt3 : Empreinte n° 3 (Élan) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt3 dummy
+# zy.pt4 : Empreinte n° 4 (Altération) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt4 dummy
+# zy.pt5 : Empreinte n° 5 (Perception) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt5 dummy
+# zy.pt6 : Empreinte n° 6 (Transfusion) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt6 dummy
+# zy.pt7 : Empreinte n° 7 (Ancre) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt7 dummy
+# zy.pc2 : Empreinte n° 2 (Relais) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc2 dummy
+# zy.pc3 : Empreinte n° 3 (Élan) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc3 dummy
+# zy.pc4 : Empreinte n° 4 (Altération) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc4 dummy
+# zy.pc5 : Empreinte n° 5 (Perception) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc5 dummy
+# zy.pc6 : Empreinte n° 6 (Transfusion) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc6 dummy
+# zy.pc7 : Empreinte n° 7 (Ancre) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc7 dummy
 # zy.disc : nombre de découvertes (biomes rares et structures).
 scoreboard objectives add zy.disc dummy
 # zy.sdim : usure du Siphon, en pour cent : réduit la Résonance qu'il donne.

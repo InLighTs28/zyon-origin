@@ -4922,6 +4922,84 @@
                 }
               ]
             }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#a569f0"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_trace",
+                  "fallback": "TRACE RECORDED ▸ THE PRINT TAKES SHAPE",
+                  "color": "#a569f0",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 184
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_weak",
+                  "fallback": "SIGNAL TOO WEAK ▸ THE TRACE FADES",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 185
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
           }
         ],
         "fadein": 0,

@@ -154,7 +154,7 @@ La fiche de l'origine : icône, impact, et la liste des pouvoirs.
 
 | Fichier | Type | Taille | Rôle |
 |---|---|---|---|
-| `zyon.json` |  | 2.4 Ko | L'origine : liste de tous les pouvoirs ZyoN. Point de départ de la lecture. Le nom est du texte coloré (et non une image en police custom) : Origins réutilise ce nom tel quel dans la liste « Random », dans /origin et dans le chat (voir zy_list.py). |
+| `zyon.json` |  | 2.5 Ko | L'origine : liste de tous les pouvoirs ZyoN. Point de départ de la lecture. Le nom est du texte coloré (et non une image en police custom) : Origins réutilise ce nom tel quel dans la liste « Random », dans /origin et dans le chat (voir zy_list.py). |
 
 ## `zy/powers/`
 
@@ -172,7 +172,7 @@ Les pouvoirs Apoli de l'origine. Ce sont eux qui donnent la main aux fonctions.
 | `hollow_heal.json` | `apoli:modify_healing` | 0.1 Ko | Soins reçus réduits de moitié. |
 | `lifecycle.json` | `apoli:action_on_callback` | 1.8 Ko | Gain et perte de l'origine : appelle origin/wipe pour repartir propre. |
 | `lifeheal.json` | `apoli:action_over_time` | 2.5 Ko | Soin de Vie : lit les tags de bits zy.hb* et soigne le joueur. |
-| `menu.json` | `apoli:gui` | 37.5 Ko | La console graphique (apoli:gui) : pages, boutons, valeurs lues dans les scores. |
+| `menu.json` | `apoli:gui` | 61.1 Ko | La console graphique (apoli:gui) : pages, boutons, valeurs lues dans les scores. |
 | `momentum_drift.json` | `apoli:action_over_time` | 2.4 Ko | Élan sur les joueurs : pousse ou tire selon les tags zy.mp*/zy.mq*. |
 | `pact.json` | `apoli:multiple` | 3.5 Ko | La fenêtre du pacte (apoli:gui). |
 | `place.json` | `apoli:action_on_key_press` | 73.5 Ko | Touche principale : poser ou retirer un sceau (écrit zy.act). |
@@ -247,6 +247,12 @@ Le HUD : chaque fichier est une ressource Apoli (un nombre) ou un affichage. Les
 | `frame.json` | `apoli:overlay` | 93.8 Ko | Ressource du HUD : frame (nombre écrit par les fonctions, lu par l'affichage). |
 | `hold.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : hold (nombre écrit par les fonctions, lu par l'affichage). |
 | `mode.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : mode (nombre écrit par les fonctions, lu par l'affichage). |
+| `p2.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : p2 (nombre écrit par les fonctions, lu par l'affichage). |
+| `p3.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : p3 (nombre écrit par les fonctions, lu par l'affichage). |
+| `p4.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : p4 (nombre écrit par les fonctions, lu par l'affichage). |
+| `p5.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : p5 (nombre écrit par les fonctions, lu par l'affichage). |
+| `p6.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : p6 (nombre écrit par les fonctions, lu par l'affichage). |
+| `p7.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : p7 (nombre écrit par les fonctions, lu par l'affichage). |
 | `pcur.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : pcur (nombre écrit par les fonctions, lu par l'affichage). |
 | `plate.json` | `apoli:multiple` | 15.6 Ko | Ressource du HUD : plate (nombre écrit par les fonctions, lu par l'affichage). |
 | `pready.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : pready (nombre écrit par les fonctions, lu par l'affichage). |
@@ -254,7 +260,7 @@ Le HUD : chaque fichier est une ressource Apoli (un nombre) ou un affichage. Les
 | `sel.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : sel (nombre écrit par les fonctions, lu par l'affichage). |
 | `siph.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : siph (nombre écrit par les fonctions, lu par l'affichage). |
 | `sync.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : sync (nombre écrit par les fonctions, lu par l'affichage). |
-| `text.json` | `apoli:action_over_time` | 607.0 Ko | Tous les textes du HUD, choisis selon les scores (fichier énorme car chaque cas est écrit en entier). |
+| `text.json` | `apoli:action_over_time` | 609.2 Ko | Tous les textes du HUD, choisis selon les scores (fichier énorme car chaque cas est écrit en entier). |
 | `tier.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : tier (nombre écrit par les fonctions, lu par l'affichage). |
 | `tune.json` | `apoli:multiple` | 17.9 Ko | Ressource du HUD : tune (nombre écrit par les fonctions, lu par l'affichage). |
 | `used.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : used (nombre écrit par les fonctions, lu par l'affichage). |
@@ -283,7 +289,7 @@ Pages d'explication affichées dans l'écran de choix d'origine.
 | `hud.json` | `apoli:simple` | 6.6 Ko | Page d'explication dans l'écran d'origine : hud. |
 | `network.json` | `apoli:simple` | 2.5 Ko | Page d'explication dans l'écran d'origine : network. |
 | `resonance.json` | `apoli:simple` | 1.5 Ko | Page d'explication dans l'écran d'origine : resonance. |
-| `seals.json` | `apoli:simple` | 1.6 Ko | Page d'explication dans l'écran d'origine : seals. |
+| `seals.json` | `apoli:simple` | 1.5 Ko | Page d'explication dans l'écran d'origine : seals. |
 | `sync.json` | `apoli:simple` | 1.5 Ko | Page d'explication dans l'écran d'origine : sync. |
 
 ## `zy/powers/multi/`
