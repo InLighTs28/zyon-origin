@@ -260,3 +260,16 @@ for root, _, files in os.walk(PW):
             p = os.path.join(root, f); o = json.load(open(p, encoding="utf-8")); b = json.dumps(o); _sync(o)
             if json.dumps(o) != b: json.dump(o, open(p, "w", encoding="utf-8", newline="\n"), indent=2, ensure_ascii=False)
 print("life one-way applied")
+
+# ------------------------------------------------------------------ 1. origin icon (Chris, 11/12): a plain 16 px icon
+# The origin's icon (tipped_arrow, custom_model_data 7150) used the model zy:item/origin_frame, a leftover of the old
+# Origins screen: it drew the whole 352x368 neon page frame, scaled x4 and shifted (+65, -68), wherever the icon is drawn.
+# Origins 1.55 draws icons in its grid too, so an empty ZyoN frame covered the bottom-left of the origin grid. The page
+# itself is dressed by custom_gui (textures/gui/origin/*), so the icon becomes the animated emblem, like any item.
+RPA = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy")
+OF = os.path.join(RPA, "models", "item", "origin_frame.json")
+json.dump({"parent": "minecraft:item/generated", "textures": {"layer0": "zy:item/blank", "layer1": "zy:item/emblem"}},
+          open(OF, "w", encoding="utf-8", newline="\n"), indent=2)
+OT = os.path.join(RPA, "textures", "item", "origin_frame.png")
+if os.path.exists(OT): os.remove(OT); print("removed the old origin_frame texture")
+print("origin icon: plain emblem")

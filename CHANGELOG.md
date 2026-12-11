@@ -7,6 +7,13 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.0.0-beta.5] - 2026-12-11 · *Clean grid*
+
+### Origin screen
+- **RP** The ZyoN icon is now a plain 16 px icon (the animated emblem). It used to be an old leftover model that drew the whole neon page frame, four times larger and shifted, wherever the icon appeared: in the Origins 1.55 grid it covered the bottom-left of the screen with an empty ZyoN frame, in the mod as well as with the datapack and resource pack. The ZyoN page keeps its own frame (Origins `custom_gui`).
+
+---
+
 ## [1.0.0-beta.4] - 2026-12-10 · *Multiplayer*
 
 ### Limited places
