@@ -8,4 +8,4 @@
 #   zy.pr5     Empreinte n° 5 (Perception) : 1 si obtenue. Elle débloque ce sceau.
 
 advancement revoke @s only zy:disc/kill_unseen
-execute if entity @s[tag=zy.z] if score @s zy.pr5 matches 0 run function zy:prog/print/g5
+execute if entity @s[tag=zy.z] if score @s zy.pr5 matches 0 run function zy:prog/print/tr5

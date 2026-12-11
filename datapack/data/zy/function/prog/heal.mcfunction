@@ -6,7 +6,7 @@
 #
 # Appelée par : zy:type/life/spread
 # Scores :
-#   zy.hlt     Empreinte de la Vie : PV soignés aux alliés (400 pour l'obtenir).
+#   zy.hlt     Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite).
 #   zy.res     Résonance accumulée : l'expérience du ZyoN, qui fait monter le palier.
 #   zy.a15     augmentation « clef Écho vital » : rang acheté (0 = non prise).
 

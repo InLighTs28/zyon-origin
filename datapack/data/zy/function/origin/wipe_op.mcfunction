@@ -4,7 +4,7 @@
 #
 # Appelée par : zy:origin/wipe
 # Scores : zy.id, zy.sel, zy.res, zy.tier, zy.tierold, zy.cap, zy.range, zy.rate, zy.mul, zy.blast, zy.acc,
-# zy.gain et 130 autres (définitions dans docs/GLOSSAIRE.md)
+# zy.gain et 176 autres (définitions dans docs/GLOSSAIRE.md)
 
 scoreboard players reset @s zy.id
 scoreboard players reset @s zy.sel
@@ -140,6 +140,52 @@ scoreboard players reset @s zy.mvt
 scoreboard players reset @s zy.ept
 scoreboard players reset @s zy.epx
 scoreboard players reset @s zy.epz
+scoreboard players reset @s zy.rlt
+scoreboard players reset @s zy.pwt
+scoreboard players reset @s zy.avv
+scoreboard players reset @s zy.avn
+scoreboard players reset @s zy.av2
+scoreboard players reset @s zy.av3
+scoreboard players reset @s zy.av4
+scoreboard players reset @s zy.av5
+scoreboard players reset @s zy.av6
+scoreboard players reset @s zy.av7
+scoreboard players reset @s zy.qx2
+scoreboard players reset @s zy.qx3
+scoreboard players reset @s zy.qx4
+scoreboard players reset @s zy.qx5
+scoreboard players reset @s zy.qx6
+scoreboard players reset @s zy.qx7
+scoreboard players reset @s zy.qz2
+scoreboard players reset @s zy.qz3
+scoreboard players reset @s zy.qz4
+scoreboard players reset @s zy.qz5
+scoreboard players reset @s zy.qz6
+scoreboard players reset @s zy.qz7
+scoreboard players reset @s zy.qd2
+scoreboard players reset @s zy.qd3
+scoreboard players reset @s zy.qd4
+scoreboard players reset @s zy.qd5
+scoreboard players reset @s zy.qd6
+scoreboard players reset @s zy.qd7
+scoreboard players reset @s zy.qw2
+scoreboard players reset @s zy.qw3
+scoreboard players reset @s zy.qw4
+scoreboard players reset @s zy.qw5
+scoreboard players reset @s zy.qw6
+scoreboard players reset @s zy.qw7
+scoreboard players reset @s zy.pt2
+scoreboard players reset @s zy.pt3
+scoreboard players reset @s zy.pt4
+scoreboard players reset @s zy.pt5
+scoreboard players reset @s zy.pt6
+scoreboard players reset @s zy.pt7
+scoreboard players reset @s zy.pc2
+scoreboard players reset @s zy.pc3
+scoreboard players reset @s zy.pc4
+scoreboard players reset @s zy.pc5
+scoreboard players reset @s zy.pc6
+scoreboard players reset @s zy.pc7
 scoreboard players reset @s zy.disc
 scoreboard players reset @s zy.sdim
 scoreboard players reset @s zy.sst

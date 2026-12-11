@@ -5,7 +5,7 @@
 #
 # Appelée par : zy:prog/second
 # Scores : zy.pr2, zy.pr3, zy.pr4, zy.pr5, zy.pr6, zy.pr7, zy.prn, zy.hlt, zy.dkt, zy.dvn, zy.dve, zy.mvt et
-# 15 autres (définitions dans docs/GLOSSAIRE.md)
+# 61 autres (définitions dans docs/GLOSSAIRE.md)
 
 # en tant que ZyoN, une seule fois : les Empreintes du palier qu'il avait déjà (sans avalanche de notifications pour les autres)
 scoreboard players add @s zy.pr2 0
@@ -23,6 +23,52 @@ scoreboard players add @s zy.mvt 0
 scoreboard players add @s zy.ept 0
 scoreboard players add @s zy.epx 0
 scoreboard players add @s zy.epz 0
+scoreboard players add @s zy.rlt 0
+scoreboard players add @s zy.pwt 0
+scoreboard players add @s zy.avv 0
+scoreboard players add @s zy.avn 0
+scoreboard players add @s zy.av2 0
+scoreboard players add @s zy.av3 0
+scoreboard players add @s zy.av4 0
+scoreboard players add @s zy.av5 0
+scoreboard players add @s zy.av6 0
+scoreboard players add @s zy.av7 0
+scoreboard players add @s zy.qx2 0
+scoreboard players add @s zy.qx3 0
+scoreboard players add @s zy.qx4 0
+scoreboard players add @s zy.qx5 0
+scoreboard players add @s zy.qx6 0
+scoreboard players add @s zy.qx7 0
+scoreboard players add @s zy.qz2 0
+scoreboard players add @s zy.qz3 0
+scoreboard players add @s zy.qz4 0
+scoreboard players add @s zy.qz5 0
+scoreboard players add @s zy.qz6 0
+scoreboard players add @s zy.qz7 0
+scoreboard players add @s zy.qd2 0
+scoreboard players add @s zy.qd3 0
+scoreboard players add @s zy.qd4 0
+scoreboard players add @s zy.qd5 0
+scoreboard players add @s zy.qd6 0
+scoreboard players add @s zy.qd7 0
+scoreboard players add @s zy.qw2 0
+scoreboard players add @s zy.qw3 0
+scoreboard players add @s zy.qw4 0
+scoreboard players add @s zy.qw5 0
+scoreboard players add @s zy.qw6 0
+scoreboard players add @s zy.qw7 0
+scoreboard players add @s zy.pt2 0
+scoreboard players add @s zy.pt3 0
+scoreboard players add @s zy.pt4 0
+scoreboard players add @s zy.pt5 0
+scoreboard players add @s zy.pt6 0
+scoreboard players add @s zy.pt7 0
+scoreboard players add @s zy.pc2 0
+scoreboard players add @s zy.pc3 0
+scoreboard players add @s zy.pc4 0
+scoreboard players add @s zy.pc5 0
+scoreboard players add @s zy.pc6 0
+scoreboard players add @s zy.pc7 0
 scoreboard players add @s zy.disc 0
 scoreboard players add @s zy.sdim 0
 scoreboard players add @s zy.sst 0

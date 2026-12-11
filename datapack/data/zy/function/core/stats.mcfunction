@@ -15,6 +15,7 @@ execute if score @s zy.res matches 30000.. run scoreboard players set @s zy.tier
 execute if score @s zy.res matches 50000.. run scoreboard players set @s zy.tier 5
 execute if score @s zy.res matches 80000.. run scoreboard players set @s zy.tier 6
 execute if score @s zy.res matches 120000.. run scoreboard players set @s zy.tier 7
+function zy:prog/gate
 execute if score @s zy.tier matches 0 run scoreboard players set @s zy.cap 1
 execute if score @s zy.tier matches 0 run scoreboard players set @s zy.range 8
 execute if score @s zy.tier matches 0 run scoreboard players set @s zy.rate 30
