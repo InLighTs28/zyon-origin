@@ -273,3 +273,17 @@ json.dump({"parent": "minecraft:item/generated", "textures": {"layer0": "zy:item
 OT = os.path.join(RPA, "textures", "item", "origin_frame.png")
 if os.path.exists(OT): os.remove(OT); print("removed the old origin_frame texture")
 print("origin icon: plain emblem")
+
+# beta.6 : description de l'origine plus mystérieuse (pas de fiche ROLE / TYPE / THREAT)
+DESC = ("§7Circles of light open beneath the living.\n§7Threads run between them. Something listens on the other end.\n\n"
+        "§8» §7What one feels, the circle remembers.\n§8» §7Nothing mends alone.\n§8» §7To stop is to fade.",
+        "§7Des cercles de lumière s'ouvrent sous les vivants.\n§7Des fils courent entre eux. Quelque chose écoute, à l'autre bout.\n\n"
+        "§8» §7Ce que l'un ressent, le cercle s'en souvient.\n§8» §7Rien ne guérit seul.\n§8» §7S'arrêter, c'est s'éteindre.")
+for fn, i in (("en_us.json", 0), ("fr_fr.json", 1)):
+    p = os.path.join(LG, fn); d_ = json.load(open(p, encoding="utf-8")); d_["zy.origin.zyon.desc"] = DESC[i]
+    json.dump(d_, open(p, "w", encoding="utf-8", newline="\n"), indent=2, ensure_ascii=False)
+ZJ = os.path.join(D, "origins", "zyon.json"); o = json.load(open(ZJ, encoding="utf-8"))
+for e in o["description"]["extra"]:
+    if e.get("translate") == "zy.origin.zyon.desc": e["fallback"] = DESC[0]
+json.dump(o, open(ZJ, "w", encoding="utf-8", newline="\n"), indent=2, ensure_ascii=False)
+print("origin description: mysterious")

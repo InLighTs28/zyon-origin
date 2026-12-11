@@ -7,6 +7,13 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.0.0-beta.6] - 2026-12-11 · *Whisper*
+
+### Origin screen
+- **DP / RP** The origin description no longer reads like a spec sheet: the ROLE / TYPE / THREAT lines are gone and the text now hints instead of explaining (English and French). The badges stay the place for clear, short information.
+
+---
+
 ## [1.0.0-beta.5] - 2026-12-11 · *Clean grid*
 
 ### Origin screen

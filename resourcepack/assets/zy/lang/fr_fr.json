@@ -364,7 +364,7 @@
   "zy.hudguide.A": "§6Losange · Impulsion prête",
   "zy.hudguide.B": "§fPetit cercle · progression du maintien",
   "zy.origin.zyon.banner": "\n\n\n",
-  "zy.origin.zyon.desc": "§c▌ §7RÔLE §fopérateur réseau\n§c▌ §7TYPE §fConduit inverse\n§c▌ §7MENACE §c■■■■■\n\n§7Pose des cercles de lumière sous les vivants et les route en un seul réseau : ce qui touche l'un touche tous.\n\n§8» §7Ne guérit jamais seul.\n§8» §7Ne s'arrête jamais.\n§8» §7S'arrêter, c'est s'éteindre.",
+  "zy.origin.zyon.desc": "§7Des cercles de lumière s'ouvrent sous les vivants.\n§7Des fils courent entre eux. Quelque chose écoute, à l'autre bout.\n\n§8» §7Ce que l'un ressent, le cercle s'en souvient.\n§8» §7Rien ne guérit seul.\n§8» §7S'arrêter, c'est s'éteindre.",
   "zy.pack.data": "§b§lZYON §8» §fLe Pactisant\n§7Origin · réseau & sceaux",
   "zy.pack.resources": "§b§lZYON §8» §fRessources\n§7FR/EN · HUD · sceaux",
   "zy.power.console.desc": "§7Maintiens V : lis ton lien avec le porteur visé. Pour le §bmodifier§7, prends l'§bÉmetteur de liaison§7 en main principale.",
