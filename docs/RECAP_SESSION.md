@@ -115,6 +115,7 @@ Lancé après `zy_list`, avant `zy_doc`. Ré-exécutable (vérifié : deux passa
 - **Icône de l'origine** (11/12, beta.5) : le modèle `zy:item/origin_frame` (CMD 7150) dessinait l'ancien cadre néon 352×368 ×4 décalé partout où l'icône est rendue, donc aussi dans la grille d'Origins 1.55. `zy_fixes` le réécrit en icône `item/generated` (emblème animé) et supprime `textures/item/origin_frame.png`. La page ZyoN est habillée par `custom_gui`.
 - **beta.5 publiée** (11/12, commit 96bc525, run 48803294880) : CurseForge 10217275 / 10217276 / 10217277, Modrinth 4R2UuDFl / w207r5u9 / FpK9xTYI (datapack / RP / mod).
 - **Description de l'origine** (11/12, beta.6) : plus de fiche ROLE / TYPE / THREAT, texte évocateur (EN/FR + fallback de `zyon.json`), posé par `zy_fixes`. Consigne de Chris : la description reste mystérieuse, seuls les badges sont carrés et synthétiques.
+- **beta.6 publiée** (11/12, run 48804128458) : CurseForge 10217361 / 10217362 / 10217363, Modrinth OX7ZmJVv / E863FqIX / ACEykpRo (datapack / RP / mod).
 - **Piège** : `zy_tuner` reconstruit `emitter/tier` en jetant toute ligne qui contient `zy.mtier` ; la sortie anticipée de `zy_fixes` est donc ré-insérée à chaque passage (ne pas la transformer en patch à marqueur).
 - **Textes à ajouter dans les lang (en/fr)** : `zy.cfg.k15`, `zy.cfg.dot_on`, `zy.cfg.dot_off` (fallbacks anglais pour l'instant) ; à corriger : `zy.badge.sync.drift`, `zy.badge.sync.gauge` (« 0 % pendant 10 s »), `zy.hudguide.E` (« compte à rebours de dérive »).
 
