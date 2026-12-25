@@ -493,24 +493,19 @@ D("rcon/defaults", "Remet dans leurs bornes les options du réseau (zy.p*) : une
 # ======================================================================= prog (Empreintes et progression, zy_prints.py)
 D("prog/second", "Progression, chaque seconde : migration unique des anciens ZyoN, remboursement unique de l'arbre, "
   "détection des Empreintes, exploration, usure du Siphon.", "en tant que le ZyoN, depuis core/second.")
-D("prog/detect", "Surveille les Empreintes qui manquent encore, chaque seconde : chacune est liée à un exploit "
-  "du joueur (2 porteurs à 48 blocs de toi et l'un de l'autre pendant 60 s, élytres ou cheval 30 s, 4 effets, noir 3 min, 100 PV soignés, perle à "
-  "30 blocs après le Nether). Chaque exploit réussi appelle prog/print/trN (une trace). Décompte aussi les recharges zy.pcN et zy.pcg (1 h de jeu entre deux traces).",
+D("prog/detect", "Surveille chaque seconde l'étape en cours (zy.ptN) de chaque Empreinte manquante. Relais : 2 porteurs "
+  "lointains, puis un porteur dans un village, puis dans un avant-poste / chambres / manoir. Élan : monture rapide, nage sous la "
+  "Grâce du dauphin, élytres. Altération : 2 effets, 4 effets, effet de balise ou de conduit. Perception : 10 monstres tués dans "
+  "le noir sous la couche 0, un être invisible tué, 60 s dans une cité antique. Transfusion : 100 PV soignés, un animal "
+  "apprivoisé soigné, un raid gagné. Ancre : perle de 30 blocs dans le Nether, l'End, une passerelle de l'End. Chaque étape "
+  "réussie appelle prog/print/trN.",
   "en tant que et à la position du ZyoN.")
 D("prog/count", "Compte les Empreintes obtenues (zy.prn).")
 M(r"prog/print/g(\d)", "Accorde l'Empreinte n° {0} (" + ", ".join(f"{k} {v}" for k, v in SCEAUX.items() if k in "234567")
   + ") : score zy.pr{0}, progrès, notification. Ne fait rien si elle est déjà acquise (« return 0 » en tête).")
-M(r"prog/print/tr(\d)", "Une trace de plus pour l'Empreinte n° {0} : l'exploit vient d'être réussi. Rien si l'essai précédent "
-  "a moins de 60 s (zy.pc{0}) ; palier trop bas pour ta prochaine Empreinte (palier = nombre d'Empreintes + 1) : weak{0} ; "
-  "trop près de la dernière trace : same{0} ; moins d'1 h de jeu depuis la dernière trace, toutes Empreintes confondues "
-  "(zy.pcg) : soon{0}. 3 traces donnent l'Empreinte (prog/print/g{0}).")
-M(r"prog/print/soon(\d)", "L'exploit de l'Empreinte n° {0} pendant que le réseau « digère » la dernière trace (zy.pcg) : rien "
-  "n'est enregistré, notification « le réseau écoute encore » une fois par trace (zy.pgw), puis 60 s sans nouvel essai.")
-M(r"prog/print/near(\d)", "Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace "
-  "de l'Empreinte n° {0} (zy.qx{0}, zy.qz{0}). Appelée seulement dans la même dimension.")
-M(r"prog/print/same(\d)", "L'exploit de l'Empreinte n° {0} a été refait trop près de sa dernière trace : rien n'est enregistré, "
-  "notification « écho déjà entendu ici » une fois par trace (zy.qw{0}), puis 60 s sans nouvel essai.")
-D("prog/where", "Où se tient le ZyoN : #wx et #wz (blocs entiers), #wd = dimension (0 Surface, 1 Nether, 2 End, 3 autre). Remet #near à 0.")
+M(r"prog/print/tr(\d)", "L'étape en cours de l'Empreinte n° {0} vient d'être réussie : on passe à la suivante (zy.pt{0}). "
+  "Rien si l'essai précédent a moins de quelques secondes (zy.pc{0}) ; si ton palier est trop bas pour ta prochaine Empreinte "
+  "(palier = nombre d'Empreintes + 1), l'étape ne compte pas (weak{0}). 3 étapes donnent l'Empreinte (prog/print/g{0}).")
 D("prog/gate", "Verrous d'aventure, juste après le calcul du palier (core/stats) : le palier k (2 à 7) demande l'étape zy.avk. "
   "Sans elle, le palier est ramené au dernier permis et la Résonance s'arrête juste sous le seuil suivant. Rien tant que la migration (zy.avv) n'a pas eu lieu.")
 D("prog/av/capped", "Première fois que la Résonance bute à ce palier : notification « signal plafonné » et énigme de l'étape qui ouvre la suite (zy.avn).")
@@ -1015,11 +1010,11 @@ SCORES = {
     "zy.hlt": "Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite).",
     "zy.avv": "1 quand la migration des étapes d'aventure a été faite.",
     "zy.avn": "palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier).",
-    "zy.pcg": "secondes de jeu avant qu'une nouvelle trace, de n'importe quelle Empreinte, puisse compter (3600 après chaque trace).",
-    "zy.pgw": "1 si le joueur a déjà été prévenu que le réseau écoute encore (remis à 0 à chaque trace).",
     "zy.pwt": "palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais).",
-    "zy.rlt": "Empreinte du Relais : secondes d'affilée avec 2 porteurs à 48+ blocs de toi et l'un de l'autre.",
-    "zy.dkt": "Empreinte de la Perception : secondes passées dans le noir.",
+    "zy.rlt": "Empreinte du Relais : secondes d'affilée où l'étape en cours tient (porteurs lointains, village, avant-poste).",
+    "zy.mvw": "distance à la nage depuis la dernière seconde (en cm).",
+    "zy.kil": "monstres tués depuis la dernière seconde (statistique mob_kills).",
+    "zy.dkt": "Empreinte de la Perception : monstres tués dans le noir (étape 1), puis secondes dans une cité antique (étape 3).",
     "zy.dvn": "Empreinte de l'Ancre : 1 après une visite du Nether.",
     "zy.dve": "Empreinte de l'Ancre : 1 après une visite de l'End.",
     "zy.mvt": "Empreinte de l'Élan : secondes d'affilée à grande vitesse.",
@@ -1056,11 +1051,6 @@ for _i, _n in {2: "Relais", 3: "Élan", 4: "Altération", 5: "Perception", 6: "T
     SCORES[f"zy.pc{_i}"] = f"Empreinte n° {_i} ({_n}) : secondes avant qu'une nouvelle trace puisse compter."
 for _i, _n in {2: "sous la couche 0", 3: "Nether", 4: "forteresse ou bastion", 5: "fort", 6: "dragon ou cité de l'End", 7: "Wither ou cité antique"}.items():
     SCORES[f"zy.av{_i}"] = f"étape d'aventure n° {_i} ({_n}) : 1 si atteinte. Elle ouvre le palier {_i}."
-for _i, _n in {2: "Relais", 3: "Élan", 4: "Altération", 5: "Perception", 6: "Transfusion", 7: "Ancre"}.items():
-    SCORES[f"zy.qx{_i}"] = f"Empreinte n° {_i} ({_n}) : X de la dernière trace."
-    SCORES[f"zy.qz{_i}"] = f"Empreinte n° {_i} ({_n}) : Z de la dernière trace."
-    SCORES[f"zy.qd{_i}"] = f"Empreinte n° {_i} ({_n}) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End)."
-    SCORES[f"zy.qw{_i}"] = f"Empreinte n° {_i} ({_n}) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche."
 AUGS = ["Tampon de Flux", "Régulateur thermique", "Brouilleur", "Disjoncteur", "Antenne", "Bande passante",
         "Amplificateur", "Redondance", "Siphon haut débit", "Lien vital", "Contact à distance", "Charge persistante",
         "Impulsion rapide", "Serment stable", "Pare-feu", "clef Écho vital", "clef Champ de contention",
@@ -1455,6 +1445,18 @@ TRAD.update({
         "l'exploit de la Transfusion pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
     'the Anchor feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)':
         "l'exploit de l'Ancre pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
+    'as a ZyoN that just did the current stage of the Relay Print: next stage (3 make the Print)':
+        "en tant que ZyoN qui vient de réussir l'étape en cours de l'Empreinte du Relais : étape suivante (3 donnent l'Empreinte)",
+    'as a ZyoN that just did the current stage of the Momentum Print: next stage (3 make the Print)':
+        "en tant que ZyoN qui vient de réussir l'étape en cours de l'Empreinte de l'Élan : étape suivante (3 donnent l'Empreinte)",
+    'as a ZyoN that just did the current stage of the Alteration Print: next stage (3 make the Print)':
+        "en tant que ZyoN qui vient de réussir l'étape en cours de l'Empreinte de l'Altération : étape suivante (3 donnent l'Empreinte)",
+    'as a ZyoN that just did the current stage of the Perception Print: next stage (3 make the Print)':
+        "en tant que ZyoN qui vient de réussir l'étape en cours de l'Empreinte de la Perception : étape suivante (3 donnent l'Empreinte)",
+    'as a ZyoN that just did the current stage of the Transfusion Print: next stage (3 make the Print)':
+        "en tant que ZyoN qui vient de réussir l'étape en cours de l'Empreinte de la Transfusion : étape suivante (3 donnent l'Empreinte)",
+    'as a ZyoN that just did the current stage of the Anchor Print: next stage (3 make the Print)':
+        "en tant que ZyoN qui vient de réussir l'étape en cours de l'Empreinte de l'Ancre : étape suivante (3 donnent l'Empreinte)",
     'as a player: take the Alteration Print back (admin); seals already placed stay until they end':
         "en tant que joueur : reprendre l'Empreinte de l'Altération (admin) ; les sceaux déjà posés restent jusqu'à leur fin",
     'as a player: take the Anchor Print back (admin); seals already placed stay until they end':

@@ -172,7 +172,7 @@ Les pouvoirs Apoli de l'origine. Ce sont eux qui donnent la main aux fonctions.
 | `hollow_heal.json` | `apoli:modify_healing` | 0.1 Ko | Soins reçus réduits de moitié. |
 | `lifecycle.json` | `apoli:action_on_callback` | 1.8 Ko | Gain et perte de l'origine : appelle origin/wipe pour repartir propre. |
 | `lifeheal.json` | `apoli:action_over_time` | 2.5 Ko | Soin de Vie : lit les tags de bits zy.hb* et soigne le joueur. |
-| `menu.json` | `apoli:gui` | 61.2 Ko | La console graphique (apoli:gui) : pages, boutons, valeurs lues dans les scores. |
+| `menu.json` | `apoli:gui` | 66.2 Ko | La console graphique (apoli:gui) : pages, boutons, valeurs lues dans les scores. |
 | `momentum_drift.json` | `apoli:action_over_time` | 2.4 Ko | Élan sur les joueurs : pousse ou tire selon les tags zy.mp*/zy.mq*. |
 | `pact.json` | `apoli:multiple` | 3.5 Ko | La fenêtre du pacte (apoli:gui). |
 | `place.json` | `apoli:action_on_key_press` | 73.5 Ko | Touche principale : poser ou retirer un sceau (écrit zy.act). |
@@ -324,7 +324,10 @@ Conditions réutilisables, lues par `execute if predicate`.
 | `chance_50.json` |  | 0.1 Ko | Tirage au hasard : 50 % de chance. |
 | `chance_8.json` |  | 0.1 Ko | Tirage au hasard : 8 % de chance. |
 | `on_fire.json` |  | 0.1 Ko | L'entité est en feu. |
-| `prog_dark.json` |  | 0.4 Ko | Le joueur est dans le noir (Empreinte de la Perception). |
+| `prog_city.json` |  | 0.1 Ko | *à décrire* |
+| `prog_dark.json` |  | 0.1 Ko | Le joueur est dans le noir (Empreinte de la Perception). |
+| `prog_keep.json` |  | 0.5 Ko | *à décrire* |
+| `prog_village.json` |  | 0.1 Ko | *à décrire* |
 | `sneaking.json` |  | 0.1 Ko | Le joueur est accroupi. |
 
 ## `zy/predicate/mr/`

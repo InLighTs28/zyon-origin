@@ -3026,6 +3026,84 @@
                   "font": "zy:notif"
                 },
                 {
+                  "translate": "zy.hud.note.print_same",
+                  "fallback": "ECHO ALREADY HEARD HERE ▸ GO ELSEWHERE",
+                  "color": "#ffc040",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 186
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_soon",
+                  "fallback": "THE NETWORK IS STILL LISTENING ▸ COME BACK LATER",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 189
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#ffc040"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
                   "translate": "zy.hud.note.ev_drift",
                   "fallback": "NODE DRIFTING ▸ STAY WITHIN 6 BLOCKS",
                   "color": "#ffc040",
@@ -4938,7 +5016,7 @@
                 },
                 {
                   "translate": "zy.hud.note.print_trace",
-                  "fallback": "TRACE RECORDED ▸ THE PRINT TAKES SHAPE",
+                  "fallback": "STAGE RECORDED ▸ THE PRINT TAKES SHAPE",
                   "color": "#a569f0",
                   "font": "zy:term"
                 }
@@ -4991,45 +5069,6 @@
                   "objective": "zy.note",
                   "comparison": "==",
                   "compare_to": 185
-                },
-                {
-                  "type": "apoli:scoreboard",
-                  "objective": "zy.msg",
-                  "comparison": ">=",
-                  "compare_to": 1
-                }
-              ]
-            }
-          },
-          {
-            "text": {
-              "text": "",
-              "extra": [
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#ffc040"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "translate": "zy.hud.note.print_same",
-                  "fallback": "ECHO ALREADY HEARD HERE ▸ GO ELSEWHERE",
-                  "color": "#ffc040",
-                  "font": "zy:term"
-                }
-              ]
-            },
-            "condition": {
-              "type": "apoli:and",
-              "conditions": [
-                {
-                  "type": "apoli:scoreboard",
-                  "objective": "zy.note",
-                  "comparison": "==",
-                  "compare_to": 186
                 },
                 {
                   "type": "apoli:scoreboard",
@@ -5108,45 +5147,6 @@
                   "objective": "zy.note",
                   "comparison": "==",
                   "compare_to": 188
-                },
-                {
-                  "type": "apoli:scoreboard",
-                  "objective": "zy.msg",
-                  "comparison": ">=",
-                  "compare_to": 1
-                }
-              ]
-            }
-          },
-          {
-            "text": {
-              "text": "",
-              "extra": [
-                {
-                  "text": "",
-                  "font": "zy:notif",
-                  "color": "#5ae6ff"
-                },
-                {
-                  "text": " ",
-                  "font": "zy:notif"
-                },
-                {
-                  "translate": "zy.hud.note.print_soon",
-                  "fallback": "THE NETWORK IS STILL LISTENING ▸ COME BACK LATER",
-                  "color": "#5ae6ff",
-                  "font": "zy:term"
-                }
-              ]
-            },
-            "condition": {
-              "type": "apoli:and",
-              "conditions": [
-                {
-                  "type": "apoli:scoreboard",
-                  "objective": "zy.note",
-                  "comparison": "==",
-                  "compare_to": 189
                 },
                 {
                   "type": "apoli:scoreboard",

@@ -1067,7 +1067,7 @@
       "type": "apoli:text",
       "text": {
         "translate": "zy.pr.menu.base",
-        "fallback": "Siphon and Life answer from the start. Six others sleep: leave traces, each one somewhere new.",
+        "fallback": "Siphon and Life answer from the start. Six others sleep: each wakes in three stages, along your journey.",
         "color": "gray"
       },
       "x": 10,
@@ -1232,8 +1232,8 @@
     {
       "type": "apoli:text",
       "text": {
-        "translate": "zy.pr.relay.hint",
-        "fallback": "Keep 2 bearers sealed 48+ blocks from you and from each other for 60 s.",
+        "translate": "zy.pr.relay.h2",
+        "fallback": "Keep a bearer sealed inside a village while you stand 100+ blocks away, 60 s.",
         "color": "#a8a8c0"
       },
       "x": 92,
@@ -1259,8 +1259,44 @@
           {
             "type": "apoli:scoreboard",
             "objective": "zy.pt2",
-            "comparison": ">=",
+            "comparison": "==",
             "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.relay.h3",
+        "fallback": "Keep a bearer sealed in a pillager outpost, trial chambers or woodland mansion while you stand 100+ blocks away, 60 s.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 58,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr2",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pt2",
+            "comparison": "==",
+            "compare_to": 2
           }
         ]
       }
@@ -1481,8 +1517,8 @@
     {
       "type": "apoli:text",
       "text": {
-        "translate": "zy.pr.momentum.hint",
-        "fallback": "Travel fast for 30 s in a row (8+ blocks/s: elytra, horse, boat, minecart, sprint under Speed).",
+        "translate": "zy.pr.momentum.h2",
+        "fallback": "Swim fast for 20 s under Dolphin's Grace.",
         "color": "#a8a8c0"
       },
       "x": 92,
@@ -1508,8 +1544,44 @@
           {
             "type": "apoli:scoreboard",
             "objective": "zy.pt3",
-            "comparison": ">=",
+            "comparison": "==",
             "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.momentum.h3",
+        "fallback": "Glide 30 s in a row with elytra.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 79,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr3",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pt3",
+            "comparison": "==",
+            "compare_to": 2
           }
         ]
       }
@@ -1730,8 +1802,8 @@
     {
       "type": "apoli:text",
       "text": {
-        "translate": "zy.pr.alteration.hint",
-        "fallback": "Carry 4 different visible effects at once (potions, beacon, food...).",
+        "translate": "zy.pr.alteration.h2",
+        "fallback": "Carry 4 different visible effects at once.",
         "color": "#a8a8c0"
       },
       "x": 92,
@@ -1757,8 +1829,44 @@
           {
             "type": "apoli:scoreboard",
             "objective": "zy.pt4",
-            "comparison": ">=",
+            "comparison": "==",
             "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.alteration.h3",
+        "fallback": "Bathe in the effect of a beacon or a conduit.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 100,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr4",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pt4",
+            "comparison": "==",
+            "compare_to": 2
           }
         ]
       }
@@ -1942,7 +2050,7 @@
       "type": "apoli:text",
       "text": {
         "translate": "zy.pr.perception.riddle",
-        "fallback": "Where no light falls, something listens back.",
+        "fallback": "Hunt where no light falls, deep under the stone.",
         "color": "#8a7aa8",
         "italic": true
       },
@@ -1979,8 +2087,8 @@
     {
       "type": "apoli:text",
       "text": {
-        "translate": "zy.pr.perception.hint",
-        "fallback": "Kill an invisible or erased being, or spend 3 min in total darkness or in an Ancient City.",
+        "translate": "zy.pr.perception.h2",
+        "fallback": "Kill an invisible or erased being.",
         "color": "#a8a8c0"
       },
       "x": 92,
@@ -2006,8 +2114,44 @@
           {
             "type": "apoli:scoreboard",
             "objective": "zy.pt5",
-            "comparison": ">=",
+            "comparison": "==",
             "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.perception.h3",
+        "fallback": "Stay 60 s inside an Ancient City.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 121,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr5",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pt5",
+            "comparison": "==",
+            "compare_to": 2
           }
         ]
       }
@@ -2228,8 +2372,8 @@
     {
       "type": "apoli:text",
       "text": {
-        "translate": "zy.pr.transfusion.hint",
-        "fallback": "Let your Life seals heal allied bearers for 100 HP (not monsters, not yourself).",
+        "translate": "zy.pr.transfusion.h2",
+        "fallback": "Let a Life seal heal a tamed animal (wolf, cat, horse...).",
         "color": "#a8a8c0"
       },
       "x": 92,
@@ -2255,8 +2399,44 @@
           {
             "type": "apoli:scoreboard",
             "objective": "zy.pt6",
-            "comparison": ">=",
+            "comparison": "==",
             "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.transfusion.h3",
+        "fallback": "Defend a village to the end of a raid (Hero of the Village).",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 142,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr6",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pt6",
+            "comparison": "==",
+            "compare_to": 2
           }
         ]
       }
@@ -2477,8 +2657,8 @@
     {
       "type": "apoli:text",
       "text": {
-        "translate": "zy.pr.anchor.hint",
-        "fallback": "Once you have set foot in the Nether: travel 30+ blocks with one ender pearl.",
+        "translate": "zy.pr.anchor.h2",
+        "fallback": "Set foot in the End.",
         "color": "#a8a8c0"
       },
       "x": 92,
@@ -2504,8 +2684,44 @@
           {
             "type": "apoli:scoreboard",
             "objective": "zy.pt7",
-            "comparison": ">=",
+            "comparison": "==",
             "compare_to": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "apoli:text",
+      "text": {
+        "translate": "zy.pr.anchor.h3",
+        "fallback": "Pass through an End gateway.",
+        "color": "#a8a8c0"
+      },
+      "x": 92,
+      "y": 163,
+      "width": 218,
+      "scale": 0.75,
+      "condition": {
+        "type": "apoli:and",
+        "conditions": [
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.mpage",
+            "comparison": "==",
+            "compare_to": 5
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pr7",
+            "comparison": ">=",
+            "compare_to": 1,
+            "inverted": true
+          },
+          {
+            "type": "apoli:scoreboard",
+            "objective": "zy.pt7",
+            "comparison": "==",
+            "compare_to": 2
           }
         ]
       }

@@ -597,7 +597,7 @@ scoreboard objectives add zy.pr7 dummy
 scoreboard objectives add zy.prn dummy
 # zy.hlt : Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite).
 scoreboard objectives add zy.hlt dummy
-# zy.dkt : Empreinte de la Perception : secondes passées dans le noir.
+# zy.dkt : Empreinte de la Perception : monstres tués dans le noir (étape 1), puis secondes dans une cité antique (étape 3).
 scoreboard objectives add zy.dkt dummy
 # zy.dvn : Empreinte de l'Ancre : 1 après une visite du Nether.
 scoreboard objectives add zy.dvn dummy
@@ -611,14 +611,10 @@ scoreboard objectives add zy.ept dummy
 scoreboard objectives add zy.epx dummy
 # zy.epz : perle lancée : Z de départ.
 scoreboard objectives add zy.epz dummy
-# zy.rlt : Empreinte du Relais : secondes d'affilée avec 2 porteurs à 48+ blocs de toi et l'un de l'autre.
+# zy.rlt : Empreinte du Relais : secondes d'affilée où l'étape en cours tient (porteurs lointains, village, avant-poste).
 scoreboard objectives add zy.rlt dummy
 # zy.pwt : palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais).
 scoreboard objectives add zy.pwt dummy
-# zy.pcg : secondes de jeu avant qu'une nouvelle trace, de n'importe quelle Empreinte, puisse compter (3600 après chaque trace).
-scoreboard objectives add zy.pcg dummy
-# zy.pgw : 1 si le joueur a déjà été prévenu que le réseau écoute encore (remis à 0 à chaque trace).
-scoreboard objectives add zy.pgw dummy
 # zy.avv : 1 quand la migration des étapes d'aventure a été faite.
 scoreboard objectives add zy.avv dummy
 # zy.avn : palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier).
@@ -635,54 +631,6 @@ scoreboard objectives add zy.av5 dummy
 scoreboard objectives add zy.av6 dummy
 # zy.av7 : étape d'aventure n° 7 (Wither ou cité antique) : 1 si atteinte. Elle ouvre le palier 7.
 scoreboard objectives add zy.av7 dummy
-# zy.qx2 : Empreinte n° 2 (Relais) : X de la dernière trace.
-scoreboard objectives add zy.qx2 dummy
-# zy.qx3 : Empreinte n° 3 (Élan) : X de la dernière trace.
-scoreboard objectives add zy.qx3 dummy
-# zy.qx4 : Empreinte n° 4 (Altération) : X de la dernière trace.
-scoreboard objectives add zy.qx4 dummy
-# zy.qx5 : Empreinte n° 5 (Perception) : X de la dernière trace.
-scoreboard objectives add zy.qx5 dummy
-# zy.qx6 : Empreinte n° 6 (Transfusion) : X de la dernière trace.
-scoreboard objectives add zy.qx6 dummy
-# zy.qx7 : Empreinte n° 7 (Ancre) : X de la dernière trace.
-scoreboard objectives add zy.qx7 dummy
-# zy.qz2 : Empreinte n° 2 (Relais) : Z de la dernière trace.
-scoreboard objectives add zy.qz2 dummy
-# zy.qz3 : Empreinte n° 3 (Élan) : Z de la dernière trace.
-scoreboard objectives add zy.qz3 dummy
-# zy.qz4 : Empreinte n° 4 (Altération) : Z de la dernière trace.
-scoreboard objectives add zy.qz4 dummy
-# zy.qz5 : Empreinte n° 5 (Perception) : Z de la dernière trace.
-scoreboard objectives add zy.qz5 dummy
-# zy.qz6 : Empreinte n° 6 (Transfusion) : Z de la dernière trace.
-scoreboard objectives add zy.qz6 dummy
-# zy.qz7 : Empreinte n° 7 (Ancre) : Z de la dernière trace.
-scoreboard objectives add zy.qz7 dummy
-# zy.qd2 : Empreinte n° 2 (Relais) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End).
-scoreboard objectives add zy.qd2 dummy
-# zy.qd3 : Empreinte n° 3 (Élan) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End).
-scoreboard objectives add zy.qd3 dummy
-# zy.qd4 : Empreinte n° 4 (Altération) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End).
-scoreboard objectives add zy.qd4 dummy
-# zy.qd5 : Empreinte n° 5 (Perception) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End).
-scoreboard objectives add zy.qd5 dummy
-# zy.qd6 : Empreinte n° 6 (Transfusion) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End).
-scoreboard objectives add zy.qd6 dummy
-# zy.qd7 : Empreinte n° 7 (Ancre) : dimension de la dernière trace (0 Surface, 1 Nether, 2 End).
-scoreboard objectives add zy.qd7 dummy
-# zy.qw2 : Empreinte n° 2 (Relais) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche.
-scoreboard objectives add zy.qw2 dummy
-# zy.qw3 : Empreinte n° 3 (Élan) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche.
-scoreboard objectives add zy.qw3 dummy
-# zy.qw4 : Empreinte n° 4 (Altération) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche.
-scoreboard objectives add zy.qw4 dummy
-# zy.qw5 : Empreinte n° 5 (Perception) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche.
-scoreboard objectives add zy.qw5 dummy
-# zy.qw6 : Empreinte n° 6 (Transfusion) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche.
-scoreboard objectives add zy.qw6 dummy
-# zy.qw7 : Empreinte n° 7 (Ancre) : 1 si le joueur a déjà été prévenu que l'endroit est trop proche.
-scoreboard objectives add zy.qw7 dummy
 # zy.pt2 : Empreinte n° 2 (Relais) : traces déjà enregistrées (3 donnent l'Empreinte).
 scoreboard objectives add zy.pt2 dummy
 # zy.pt3 : Empreinte n° 3 (Élan) : traces déjà enregistrées (3 donnent l'Empreinte).
@@ -747,3 +695,7 @@ scoreboard objectives add zy.mvm minecraft.custom:minecraft.minecart_one_cm
 scoreboard objectives add zy.mvs minecraft.custom:minecraft.sprint_one_cm
 # zy.pearl : perles de l'Ender lancées (critère minecraft.used).
 scoreboard objectives add zy.pearl minecraft.used:minecraft.ender_pearl
+# zy.mvw : distance à la nage depuis la dernière seconde (en cm).
+scoreboard objectives add zy.mvw minecraft.custom:minecraft.swim_one_cm
+# zy.kil : monstres tués depuis la dernière seconde (statistique mob_kills).
+scoreboard objectives add zy.kil minecraft.custom:minecraft.mob_kills

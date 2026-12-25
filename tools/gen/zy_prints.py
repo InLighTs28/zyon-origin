@@ -2,8 +2,8 @@
 #  1. Seal Prints: Siphon and Life from the start; Relay, Momentum, Alteration, Perception, Transfusion and Anchor are
 #     unlocked by their Print, in any order. Tiers still give the power (seals, range, Flux, upgrades). An upgrade that
 #     belongs to one seal needs its tier AND its Print. Existing ZyoN keep the Prints their tier already gave.
-#     Slow progression (beta.7): a Print is made of TRACES traces (the same feat, done again), and any two traces (all Prints together) are GCD seconds of play apart
-#     (1 h), and the network only records traces once you reach the tier of your next Print
+#     Slow progression (beta.7): a Print is made of TRACES stages done in order (three different feats tied to the
+#     Minecraft journey, no timer), and the network only records a stage once you reach the tier of your next Print
 #     (1st Print: tier 1, 2nd: tier 2 ... 6th: tier 6). The dial padlocks follow the Prints (resources zy:hud/p2..p7).
 #  2. More Resonance sources: first visits of structures / rare biomes, Life healing an ally, Transfusion support.
 #     The Siphon wears out when it is farmed alone (-10 % of its Resonance per minute of continuous siphon, 60 % max),
@@ -64,38 +64,52 @@ def FN(path, ls): F_[path] = ls
 
 # ================================================================== the six Prints
 # n = seal index (zy.sel / tag zy.sN), id, colour, icon, names, how to get it (hint), advancement text
-TRV = 300                 # a new trace must be TRV+ blocks (x or z) from the previous trace of that Print, or in another dimension
-TRACES, GCD = 3, 3600     # traces per Print; seconds of play between ANY two traces (3600 s = 1 h): 6 Prints x 3 traces = 18 h minimum
-RLY_D, RLY_T = 48, 60     # Relay: 2 bearers RLY_D+ blocks from you AND from each other, RLY_T s in a row
-MOV_T, ALT_N, DRK_T, HEAL_T = 30, 4, 180, 1000   # Momentum s, Alteration effects, Perception s of darkness, Transfusion HP x10
+# A Print = TRACES stages done in order (zy.ptN = stages done): three different feats tied to the Minecraft journey.
+# No timer: the length comes from what each stage asks (structures, Nether, alchemy, raids, the End...).
+TRACES = 3
+RLY_D, RLY_T, RLY_F = 48, 60, 100   # Relay I: 2 bearers RLY_D+ from you and each other; II-III: one bearer RLY_F+ away; seconds in a row
+MOV_T, ALT_N, DRK_K, HEAL_T = 30, 4, 10, 1000   # Momentum s, Alteration effects, Perception kills in the dark, Transfusion HP x10
+STAGE = {  # stages II and III (stage I is the hint of PR)
+    "relay": [("Keep a bearer sealed inside a village while you stand 100+ blocks away, 60 s.",
+               "Garder un porteur scellé dans un village pendant que tu es à 100+ blocs, 60 s."),
+              ("Keep a bearer sealed in a pillager outpost, trial chambers or woodland mansion while you stand 100+ blocks away, 60 s.",
+               "Garder un porteur scellé dans un avant-poste, des chambres des épreuves ou un manoir pendant que tu es à 100+ blocs, 60 s.")],
+    "momentum": [("Swim fast for 20 s under Dolphin's Grace.", "Nager vite 20 s sous la Grâce du dauphin."),
+                 ("Glide 30 s in a row with elytra.", "Planer 30 s d'affilée en élytres.")],
+    "alteration": [(f"Carry {ALT_N} different visible effects at once.", f"Porter {ALT_N} effets visibles différents en même temps."),
+                   ("Bathe in the effect of a beacon or a conduit.", "Recevoir l'effet d'une balise ou d'un conduit.")],
+    "perception": [("Kill an invisible or erased being.", "Tuer un être invisible ou effacé."),
+                   ("Stay 60 s inside an Ancient City.", "Rester 60 s dans une cité antique.")],
+    "transfusion": [("Let a Life seal heal a tamed animal (wolf, cat, horse...).", "Laisser un sceau de Vie soigner un animal apprivoisé (loup, chat, cheval...)."),
+                    ("Defend a village to the end of a raid (Hero of the Village).", "Défendre un village jusqu'à la fin d'un raid (Héros du village).")],
+    "anchor": [("Set foot in the End.", "Poser le pied dans l'End."),
+               ("Pass through an End gateway.", "Franchir une passerelle de l'End.")]}
 PR = [(2, "relay", "#ff9628", "minecraft:repeater", "Relay", "Relais",
        f"Keep 2 bearers sealed {RLY_D}+ blocks from you and from each other for {RLY_T} s.",
        f"Garder 2 porteurs scellés à {RLY_D}+ blocs de toi et l'un de l'autre pendant {RLY_T} s.",
        "Two points of light, far apart, and the signal still holds.", "Deux points de lumière, loin l'un de l'autre, et le signal tient."),
       (3, "momentum", "#409cff", "minecraft:feather", "Momentum", "Élan",
-       f"Travel fast for {MOV_T} s in a row (8+ blocks/s: elytra, horse, boat, minecart, sprint under Speed).",
-       f"Voyager vite {MOV_T} s d'affilée (8+ blocs/s : élytres, cheval, bateau, wagonnet, sprint sous Vitesse).",
+       f"Ride fast for {MOV_T} s in a row (8+ blocks/s: horse, boat, minecart, sprint under Speed).",
+       f"Aller vite {MOV_T} s d'affilée (8+ blocs/s : cheval, bateau, wagonnet, sprint sous Vitesse).",
        "The world blurs past. Your circuit learns what speed weighs.", "Le monde défile. Ton circuit apprend ce que pèse la vitesse."),
       (4, "alteration", "#60dc60", "minecraft:potion", "Alteration", "Altération",
-       f"Carry {ALT_N} different visible effects at once (potions, beacon, food...).",
-       f"Porter {ALT_N} effets visibles différents en même temps (potions, balise, nourriture...).",
+       "Carry 2 different visible effects at once.", "Porter 2 effets visibles différents en même temps.",
        "Three chemistries in one body. You can tell them apart now.", "Trois chimies dans un même corps. Tu sais les distinguer, maintenant."),
       (5, "perception", "#dce4ff", "minecraft:spyglass", "Perception", "Perception",
-       f"Kill an invisible or erased being, or spend {DRK_T // 60} min in total darkness or in an Ancient City.",
-       f"Tuer un être invisible ou effacé, ou passer {DRK_T // 60} min dans le noir complet ou dans une Cité antique.",
+       f"Kill {DRK_K} monsters in total darkness, below layer 0.", f"Tuer {DRK_K} monstres dans le noir complet, sous la couche 0.",
        "What cannot be seen still leaves a trace in the network.", "Ce qu'on ne voit pas laisse quand même une trace dans le réseau."),
       (6, "transfusion", "#ffc838", "minecraft:glistering_melon_slice", "Transfusion", "Transfusion",
        f"Let your Life seals heal allied bearers for {HEAL_T // 10} HP (not monsters, not yourself).",
        f"Laisser tes sceaux de Vie soigner des porteurs alliés pour {HEAL_T // 10} PV (ni monstres, ni toi).",
        "You gave back what the world took from them. Now you can move what they are.", "Tu leur as rendu ce que le monde leur prenait. Tu peux maintenant déplacer ce qu'ils sont."),
       (7, "anchor", "#e850e8", "minecraft:ender_pearl", "Anchor", "Ancre",
-       "Once you have set foot in the Nether: travel 30+ blocks with one ender pearl.",
-       "Une fois le pied posé dans le Nether : parcourir 30+ blocs avec une seule perle de l'Ender.",
+       "In the Nether, travel 30+ blocks with one ender pearl.", "Dans le Nether, parcourir 30+ blocs avec une seule perle de l'Ender.",
        "Space folds. You remember where it creased.", "L'espace se plie. Tu te souviens de l'endroit du pli.")]
 L("zy.pr.got", "Print acquired:", "Empreinte acquise :")
 SEALK = {"relay": "relay", "momentum": "momentum", "alteration": "alteration", "perception": "erase", "transfusion": "essence", "anchor": "anchor"}
 for n, pid, col, ic, en, fr, he, hf, ae, af in PR:
     L(f"zy.pr.{pid}", en, fr); L(f"zy.pr.{pid}.hint", he, hf)
+    for k_, (e_, f_) in enumerate(STAGE[pid], 2): L(f"zy.pr.{pid}.h{k_}", e_, f_)
     L(f"zy.adv.print_{pid}.t", f"Print · {en}", f"Empreinte · {fr}"); L(f"zy.adv.print_{pid}.d", ae, af)
     NOTE(170 + n, f"print_{pid}", "ok", f"PRINT ACQUIRED ▸ {en.upper()} SEAL UNLOCKED", f"EMPREINTE ACQUISE ▸ SCEAU {fr.upper()}")
     jd(os.path.join(A, "zyon", f"print_{pid}.json"),
@@ -116,52 +130,24 @@ for n, pid, col, ic, en, fr, he, hf, ae, af in PR:
                             f"scoreboard players set @s zy.pr{n} 0", f"scoreboard players set @s zy.pt{n} 0", f"scoreboard players set @s zy.pc{n} 0",
                             f"advancement revoke @s only zy:zyon/print_{pid}",
                             "function zy:prog/count"])
-# traces: a feat only counts once the tier is high enough for your next Print, then GCD s of play pass before any next trace
-L("zy.pr.trace", "Trace of the Print", "Trace de l'Empreinte")
-NOTE(184, "print_trace", "net", "TRACE RECORDED ▸ THE PRINT TAKES SHAPE", "TRACE ENREGISTRÉE ▸ L'EMPREINTE SE DESSINE")
-NOTE(186, "print_same", "warn", "ECHO ALREADY HEARD HERE ▸ GO ELSEWHERE", "ÉCHO DÉJÀ ENTENDU ICI ▸ VA AILLEURS")
-FN("prog/where", ["# where the ZyoN stands: #wx #wz (blocks), #wd (0 overworld, 1 Nether, 2 End, 3 other); #near reset",
-                  "execute store result score #wx zy.tmp run data get entity @s Pos[0]",
-                  "execute store result score #wz zy.tmp run data get entity @s Pos[2]",
-                  "scoreboard players set #wd zy.tmp 3", "scoreboard players set #near zy.tmp 0",
-                  "execute if dimension minecraft:overworld run scoreboard players set #wd zy.tmp 0",
-                  "execute if dimension minecraft:the_nether run scoreboard players set #wd zy.tmp 1",
-                  "execute if dimension minecraft:the_end run scoreboard players set #wd zy.tmp 2"])
-NOTE(189, "print_soon", "info", "THE NETWORK IS STILL LISTENING ▸ COME BACK LATER", "LE RÉSEAU ÉCOUTE ENCORE ▸ REVIENS PLUS TARD")
+# stages: a feat only counts once the tier is high enough for your next Print
+L("zy.pr.trace", "Stage of the Print", "Étape de l'Empreinte")
+NOTE(184, "print_trace", "net", "STAGE RECORDED ▸ THE PRINT TAKES SHAPE", "ÉTAPE FRANCHIE ▸ L'EMPREINTE SE DESSINE")
 NOTE(185, "print_weak", "warn", "SIGNAL TOO WEAK ▸ THE TRACE FADES", "SIGNAL TROP FAIBLE ▸ LA TRACE S'EFFACE")
 RESET = {2: "zy.rlt", 3: "zy.mvt", 5: "zy.dkt", 6: "zy.hlt"}   # the counter of the feat starts over after each trace
 for n, pid, col, ic, en, fr, *_ in PR:
-    FN(f"prog/print/tr{n}", [f"# as a ZyoN that just did the feat of the {en} Print: one more trace ({TRACES} make the Print)",
+    FN(f"prog/print/tr{n}", [f"# as a ZyoN that just did the current stage of the {en} Print: next stage ({TRACES} make the Print)",
                              f"execute if score @s zy.pr{n} matches 1 run return 0"] +
        ([f"scoreboard players set @s {RESET[n]} 0"] if n in RESET else []) +
        [f"execute if score @s zy.pc{n} matches 1.. run return 0",
         "scoreboard players operation #pg zy.tmp = @s zy.prn", "scoreboard players add #pg zy.tmp 1",
         f"execute if score @s zy.tier < #pg zy.tmp run return run function zy:prog/print/weak{n}",
-        "function zy:prog/where",
-        f"execute if score @s zy.pt{n} matches 1.. if score #wd zy.tmp = @s zy.qd{n} run function zy:prog/print/near{n}",
-        f"execute if score #near zy.tmp matches 1 run return run function zy:prog/print/same{n}",
-        f"execute if score @s zy.pcg matches 1.. run return run function zy:prog/print/soon{n}",
-        f"scoreboard players operation @s zy.qx{n} = #wx zy.tmp", f"scoreboard players operation @s zy.qz{n} = #wz zy.tmp",
-        f"scoreboard players operation @s zy.qd{n} = #wd zy.tmp", f"scoreboard players set @s zy.qw{n} 0",
-        "scoreboard players set @s zy.pgw 0",
-        f"scoreboard players add @s zy.pt{n} 1", f"scoreboard players set @s zy.pcg {GCD}",
+        f"scoreboard players add @s zy.pt{n} 1", f"scoreboard players set @s zy.pc{n} 5",
         f"execute if score @s zy.pt{n} matches {TRACES}.. run return run function zy:prog/print/g{n}"] + msg(184) +
        ["playsound zy:net.confirm player @s ~ ~ ~ 0.8 0.9",
         "tellraw @s " + json.dumps(["", {"text": "◇ ", "color": col}, T("zy.pr.trace", "gray"), {"text": " "},
                                      T(f"zy.pr.{pid}", col), {"text": "  "}, {"score": {"name": "@s", "objective": f"zy.pt{n}"}, "color": "white"},
                                      {"text": f" / {TRACES}", "color": "white"}], ensure_ascii=False)])
-    FN(f"prog/print/near{n}", [f"# #near = 1 when this spot is less than {TRV} blocks (x and z) from the last trace of the {en} Print",
-                               f"scoreboard players operation #dx zy.tmp = #wx zy.tmp", f"scoreboard players operation #dx zy.tmp -= @s zy.qx{n}",
-                               f"scoreboard players operation #dz zy.tmp = #wz zy.tmp", f"scoreboard players operation #dz zy.tmp -= @s zy.qz{n}",
-                               f"execute if score #dx zy.tmp matches {-TRV + 1}..{TRV - 1} if score #dz zy.tmp matches {-TRV + 1}..{TRV - 1} run scoreboard players set #near zy.tmp 1"])
-    FN(f"prog/print/same{n}", [f"# the {en} feat again, too close to its last trace: nothing recorded (told once per trace)",
-                               f"scoreboard players set @s zy.pc{n} 60",
-                               f"execute if score @s zy.qw{n} matches 1 run return 0", f"scoreboard players set @s zy.qw{n} 1"] + msg(186) +
-       ["playsound zy:ui.blip player @s ~ ~ ~ 0.5 0.7"])
-    FN(f"prog/print/soon{n}", [f"# the {en} feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)",
-                               f"scoreboard players set @s zy.pc{n} 60",
-                               "execute if score @s zy.pgw matches 1 run return 0", "scoreboard players set @s zy.pgw 1"] + msg(189) +
-       ["playsound zy:ui.blip player @s ~ ~ ~ 0.5 0.8"])
     FN(f"prog/print/weak{n}", [f"# the {en} feat was done below the tier of the next Print: nothing recorded (told once per tier)",
                                f"scoreboard players set @s zy.pc{n} 60",
                                "scoreboard players operation #pw zy.tmp = @s zy.tier", "scoreboard players add #pw zy.tmp 1",
@@ -173,6 +159,10 @@ FN("prog/print/give", [f"execute if score #pn zy.tmp matches {n} run function zy
 FN("prog/print/take", [f"execute if score #pn zy.tmp matches {n} run function zy:prog/print/t{n}" for n in range(2, 8)])
 FN("prog/count", ["scoreboard players set @s zy.prn 0"] +
    [f"execute if score @s zy.pr{n} matches 1 run scoreboard players add @s zy.prn 1" for n in range(2, 8)])
+
+# functions of an older draft (travel rule, timer between traces): removed
+for f_ in ["prog/where"] + [f"prog/print/{k}{n}" for k in ("near", "same", "soon") for n in range(2, 8)]:
+    if os.path.exists(os.path.join(F, f_ + ".mcfunction")): os.remove(os.path.join(F, f_ + ".mcfunction"))
 
 # seal choice: by Print instead of tier (#req 0 = allowed, 99 = locked; the callers keep comparing zy.tier < #req)
 W("seal/required.mcfunction", ["# #req: 0 = this seal can be chosen, 99 = locked (Siphon and Life from the start, the others need their Print)",
@@ -263,42 +253,68 @@ jd(ap_, al)
 STATS = [("zy.mva", "minecraft.custom:minecraft.aviate_one_cm"), ("zy.mvh", "minecraft.custom:minecraft.horse_one_cm"),
          ("zy.mvb", "minecraft.custom:minecraft.boat_one_cm"), ("zy.mvm", "minecraft.custom:minecraft.minecart_one_cm"),
          ("zy.mvs", "minecraft.custom:minecraft.sprint_one_cm"), ("zy.pearl", "minecraft.used:minecraft.ender_pearl")]
-jd(os.path.join(D, "predicate", "prog_dark.json"),
-   {"condition": "minecraft:any_of", "terms": [
-       {"condition": "minecraft:location_check", "predicate": {"structures": "minecraft:ancient_city"}},
-       {"condition": "minecraft:location_check", "predicate": {"light": {"light": {"max": 0}}}}]})
-FN("prog/detect", ["# as a ZyoN at itself, every second: watch for the Prints still missing (zy_prints.py)",
-    # cooldowns: 60 s retry per Print, GCD s of play between two traces (online seconds only)
-    ] + [f"execute if score @s zy.pc{n} matches 1.. run scoreboard players remove @s zy.pc{n} 1" for n in range(2, 8)] + [
-    "execute if score @s zy.pcg matches 1.. run scoreboard players remove @s zy.pcg 1",
-    # Relay: two of your bearers RLY_D+ blocks from you and from each other, RLY_T s in a row
-    f"execute if score @s zy.pr2 matches 0 run tag @e[tag=zy.mine,tag=!zy.cur,distance={RLY_D}..] add zy.rfar",
-    f"execute if score @s zy.pr2 matches 0 as @e[tag=zy.rfar] at @s if entity @e[tag=zy.rfar,distance={RLY_D}..] run tag @a[tag=zy.cur,limit=1] add zy.prg2",
+def pred(name, cond): jd(os.path.join(D, "predicate", name + ".json"), cond)
+def loc(**k): return {"condition": "minecraft:location_check", "predicate": k}
+pred("prog_dark", loc(light={"light": {"max": 0}}))
+pred("prog_city", loc(structures="minecraft:ancient_city"))
+pred("prog_village", loc(structures="#minecraft:village"))
+pred("prog_keep", {"condition": "minecraft:any_of", "terms": [loc(structures="minecraft:pillager_outpost"),
+                   loc(structures="minecraft:trial_chambers"), loc(structures="minecraft:mansion")]})
+STATS += [("zy.mvw", "minecraft.custom:minecraft.swim_one_cm"), ("zy.kil", "minecraft.custom:minecraft.mob_kills")]
+CUR1 = "@a[tag=zy.cur,limit=1]"
+def st(n, k): return f"execute if score @s zy.pr{n} matches 0 if score @s zy.pt{n} matches {k} "
+FN("prog/detect", ["# as a ZyoN at itself, every second: the current stage (zy.ptN) of each Print still missing (zy_prints.py)"] +
+   [f"execute if score @s zy.pc{n} matches 1.. run scoreboard players remove @s zy.pc{n} 1" for n in range(2, 8)] + [
+    # Relay I: two bearers RLY_D+ from you and from each other; II: one in a village, III: one in an outpost / trial chambers /
+    # mansion, while you stand RLY_F+ away; RLY_T s in a row
+    st(2, 0) + f"run tag @e[tag=zy.mine,tag=!zy.cur,distance={RLY_D}..] add zy.rfar",
+    st(2, 0) + f"as @e[tag=zy.rfar] at @s if entity @e[tag=zy.rfar,distance={RLY_D}..] run tag {CUR1} add zy.prg2",
     "tag @e[tag=zy.rfar] remove zy.rfar",
+    st(2, 1) + f"as @e[tag=zy.mine,tag=!zy.cur,distance={RLY_F}..] at @s if predicate zy:prog_village run tag {CUR1} add zy.prg2",
+    st(2, 2) + f"as @e[tag=zy.mine,tag=!zy.cur,distance={RLY_F}..] at @s if predicate zy:prog_keep run tag {CUR1} add zy.prg2",
     "execute if entity @s[tag=zy.prg2] run scoreboard players add @s zy.rlt 1",
     "execute unless entity @s[tag=zy.prg2] run scoreboard players set @s zy.rlt 0", "tag @s remove zy.prg2",
     f"execute if score @s zy.rlt matches {RLY_T}.. run function zy:prog/print/tr2",
-    # Momentum: 8+ blocks per second for MOV_T s in a row (vanilla travel statistics, in cm)
-    "scoreboard players set #mv zy.tmp 0"] +
-   [f"scoreboard players operation #mv zy.tmp += @s {o_}" for o_, _ in STATS[:5]] +
-   [f"scoreboard players set @s {o_} 0" for o_, _ in STATS[:5]] +
+    # Momentum (travel statistics, cm per second): I ride 8+ b/s, II swim 5+ b/s under Dolphin's Grace, III glide (elytra)
+    "scoreboard players set #mv zy.tmp 0",
+    st(3, 0) + "run scoreboard players operation #mv zy.tmp += @s zy.mvh",
+    st(3, 0) + "run scoreboard players operation #mv zy.tmp += @s zy.mvb",
+    st(3, 0) + "run scoreboard players operation #mv zy.tmp += @s zy.mvm",
+    st(3, 0) + "run scoreboard players operation #mv zy.tmp += @s zy.mvs",
+    st(3, 1) + "if data entity @s active_effects[{id:\"minecraft:dolphins_grace\"}] if score @s zy.mvw matches 500.. run scoreboard players set #mv zy.tmp 800",
+    st(3, 2) + "run scoreboard players operation #mv zy.tmp += @s zy.mva"] +
+   [f"scoreboard players set @s {o_} 0" for o_ in ("zy.mva", "zy.mvh", "zy.mvb", "zy.mvm", "zy.mvs", "zy.mvw")] +
    ["execute if score #mv zy.tmp matches 800.. run scoreboard players add @s zy.mvt 1",
     "execute unless score #mv zy.tmp matches 800.. run scoreboard players set @s zy.mvt 0",
-    f"execute if score @s zy.pr3 matches 0 if score @s zy.mvt matches {MOV_T}.. run function zy:prog/print/tr3",
-    # Alteration: ALT_N effects with particles (the hidden ones the network gives you do not count)
+    st(3, 0) + f"if score @s zy.mvt matches {MOV_T}.. run function zy:prog/print/tr3",
+    st(3, 1) + "if score @s zy.mvt matches 20.. run function zy:prog/print/tr3",
+    st(3, 2) + f"if score @s zy.mvt matches {MOV_T}.. run function zy:prog/print/tr3",
+    # Alteration: I 2, II ALT_N visible effects (the hidden ones the network gives do not count), III a beacon / conduit effect
     "execute store result score #ef zy.tmp run data get entity @s active_effects",
     "scoreboard players set #eh zy.tmp 0",
     "execute store result score #eh zy.tmp if data entity @s active_effects[{show_particles:0b}]",
     "scoreboard players operation #ef zy.tmp -= #eh zy.tmp",
-    f"execute if score @s zy.pr4 matches 0 if score #ef zy.tmp matches {ALT_N}.. run function zy:prog/print/tr4",
-    # Perception: DRK_T s (in total) in darkness or in an Ancient City; the kill is an advancement (zy:disc/kill_unseen)
-    "execute if score @s zy.pr5 matches 0 if predicate zy:prog_dark run scoreboard players add @s zy.dkt 1",
-    f"execute if score @s zy.pr5 matches 0 if score @s zy.dkt matches {DRK_T}.. run function zy:prog/print/tr5",
-    # Transfusion: zy.hlt, tenths of HP healed by Life on allied bearers (prog/heal)
-    f"execute if score @s zy.pr6 matches 0 if score @s zy.hlt matches {HEAL_T}.. run function zy:prog/print/tr6",
-    # Anchor: once in the Nether, one ender pearl that carries you 30+ blocks
+    st(4, 0) + "if score #ef zy.tmp matches 2.. run function zy:prog/print/tr4",
+    st(4, 1) + f"if score #ef zy.tmp matches {ALT_N}.. run function zy:prog/print/tr4",
+    st(4, 2) + "if data entity @s active_effects[{ambient:1b}] run function zy:prog/print/tr4",
+    # Perception: I DRK_K kills in total darkness below layer 0 (mob_kills statistic), II the kill of an unseen being
+    # (advancement zy:disc/kill_unseen), III 60 s in an Ancient City
+    st(5, 0) + "if predicate zy:prog_dark if entity @s[y=-64,dy=63] run scoreboard players operation @s zy.dkt += @s zy.kil",
+    "scoreboard players set @s zy.kil 0",
+    st(5, 0) + f"if score @s zy.dkt matches {DRK_K}.. run function zy:prog/print/tr5",
+    st(5, 2) + "if predicate zy:prog_city run scoreboard players add @s zy.dkt 1",
+    st(5, 2) + "unless predicate zy:prog_city run scoreboard players set @s zy.dkt 0",
+    st(5, 2) + "if score @s zy.dkt matches 60.. run function zy:prog/print/tr5",
+    # Transfusion: I zy.hlt (tenths of HP Life gave allied bearers, prog/heal), II tag zy.prt6 (a tamed animal healed),
+    # III the Hero of the Village effect (a raid won)
+    st(6, 0) + f"if score @s zy.hlt matches {HEAL_T}.. run function zy:prog/print/tr6",
+    st(6, 1) + "if entity @s[tag=zy.prt6] run function zy:prog/print/tr6", "tag @s remove zy.prt6",
+    st(6, 2) + "if data entity @s active_effects[{id:\"minecraft:hero_of_the_village\"}] run function zy:prog/print/tr6",
+    # Anchor: I a 30+ block pearl in the Nether (prog/pearl_check), II the End, III an End gateway (vanilla advancement)
     "execute if dimension minecraft:the_nether run scoreboard players set @s zy.dvn 1",
     "execute if dimension minecraft:the_end run scoreboard players set @s zy.dve 1",
+    st(7, 1) + "if dimension minecraft:the_end run function zy:prog/print/tr7",
+    st(7, 2) + "if entity @s[advancements={minecraft:end/enter_end_gateway=true}] run function zy:prog/print/tr7",
     "execute if score @s zy.pearl matches 1.. run function zy:prog/pearl_start",
     "execute if score @s zy.ept matches 1.. run function zy:prog/pearl_check"])
 FN("prog/pearl_start", ["scoreboard players set @s zy.pearl 0", "scoreboard players set @s zy.ept 5",
@@ -310,7 +326,7 @@ FN("prog/pearl_check", ["scoreboard players remove @s zy.ept 1",
                         "scoreboard players operation #dx zy.tmp -= @s zy.epx", "scoreboard players operation #dz zy.tmp -= @s zy.epz",
                         "scoreboard players operation #dx zy.tmp *= #dx zy.tmp", "scoreboard players operation #dz zy.tmp *= #dz zy.tmp",
                         "scoreboard players operation #dx zy.tmp += #dz zy.tmp",
-                        "execute if score #dx zy.tmp matches 900..40000 if score @s zy.pr7 matches 0 if score @s zy.dvn matches 1 run function zy:prog/print/tr7"])
+                        "execute if score #dx zy.tmp matches 900..40000 if score @s zy.pr7 matches 0 if score @s zy.pt7 matches 0 if dimension minecraft:the_nether run function zy:prog/print/tr7"])
 
 # ================================================================== discoveries (first visits) and explorer ranks
 STRUCT = [("ancient_city", "minecraft:ancient_city", "Ancient City", "Cité antique"),
@@ -374,7 +390,7 @@ det("kill_unseen", {"trigger": "minecraft:player_killed_entity", "conditions": {
         {"condition": "minecraft:entity_properties", "entity": "this", "predicate": {"nbt": "{Tags:[\"zy.ghosted\"]}"}}]}]}},
     "zy:prog/kill_unseen")
 FN("prog/kill_unseen", ["advancement revoke @s only zy:disc/kill_unseen",
-                        "execute if entity @s[tag=zy.z] if score @s zy.pr5 matches 0 run function zy:prog/print/tr5"])
+                        "execute if entity @s[tag=zy.z] if score @s zy.pr5 matches 0 if score @s zy.pt5 matches 1 run function zy:prog/print/tr5"])
 EXP = [(1, 3, "minecraft:compass", "Cartographer of Nothing", "Cartographe du néant",
         "3 discoveries. The Protocol pins your trail on its map.", "3 découvertes. Le Protocole épingle ta piste sur sa carte."),
        (2, 10, "minecraft:filled_map", "Wide Network", "Réseau étendu",
@@ -396,6 +412,7 @@ FN("prog/explore_note", msg(180))
 
 # ================================================================== support Resonance, Siphon wear, keystones
 FN("prog/heal", ["# as the wounded bearer a Life seal just healed (#tot tenths of HP): an ally, not a monster, not the ZyoN",
+                 f"execute if data entity @s Owner run tag {CUR} add zy.prt6",
                  f"scoreboard players operation {CUR} zy.hlt += #tot zy.tmp",
                  "scoreboard players operation #rw zy.tmp = #tot zy.tmp", "scoreboard players operation #rw zy.tmp += #tot zy.tmp",
                  f"scoreboard players operation {CUR} zy.res += #rw zy.tmp",
@@ -522,8 +539,7 @@ after("core/stats.mcfunction", "execute if score @s zy.res matches 120000.. run 
 # ================================================================== per second, migration, tree refund
 NOTE(183, "tree_rebuilt", "info", "AUGMENT TREE REBUILT ▸ POINTS REFUNDED", "ARBRE REFAIT ▸ POINTS REMBOURSÉS")
 OBJ0 = ["zy.pr2", "zy.pr3", "zy.pr4", "zy.pr5", "zy.pr6", "zy.pr7", "zy.prn", "zy.hlt", "zy.dkt", "zy.dvn", "zy.dve", "zy.mvt",
-        "zy.ept", "zy.epx", "zy.epz", "zy.rlt", "zy.pwt", "zy.pcg", "zy.pgw", "zy.avv", "zy.avn"] + [f"zy.av{k}" for k in range(2, 8)] + \
-       [f"zy.q{k}{n}" for k in "xzdw" for n in range(2, 8)] + [f"zy.p{k}{n}" for k in "tc" for n in range(2, 8)] + [ "zy.disc", "zy.sdim", "zy.sst", "zy.sid", "zy.sgs", "zy.sact", "zy.rlast", "zy.khl", "zy.pch"]
+        "zy.ept", "zy.epx", "zy.epz", "zy.rlt", "zy.pwt", "zy.avv", "zy.avn"] + [f"zy.av{k}" for k in range(2, 8)] + [f"zy.p{k}{n}" for k in "tc" for n in range(2, 8)] + [ "zy.disc", "zy.sdim", "zy.sst", "zy.sid", "zy.sgs", "zy.sact", "zy.rlast", "zy.khl", "zy.pch"]
 OLD = {2: 1, 3: 2, 4: 3, 5: 4, 6: 5, 7: 6}   # tier that used to unlock each seal
 mig = ["# as a ZyoN, once: Prints from the tier you already had (no toast spam for the others)"] + \
       [f"scoreboard players add @s {o_} 0" for o_ in OBJ0] + \
@@ -582,7 +598,11 @@ wr("load.mcfunction", "\n".join(l for l in _ld.split("\n") if not re.match(r"# z
 # objectives
 LO = ["# Prints and progression (zy_prints.py)"] + [f"scoreboard objectives add {o_} dummy" for o_ in OBJ0 + ["zy.prv", "zy.trv", "zy.a15", "zy.a16", "zy.a17"]] + \
      [f"scoreboard objectives add {o_} {c}" for o_, c in STATS]
-s = rd("load.mcfunction"); s = "\n".join(l for l in s.rstrip("\n").split("\n") if l not in LO) + "\n" + "\n".join(LO) + "\n"
+DEAD = ["zy.pcg", "zy.pgw"] + [f"zy.q{k}{n}" for k in "xzdw" for n in range(2, 8)]   # objectives of an older draft
+DEADL = {f"scoreboard objectives add {o_} dummy" for o_ in DEAD} | {f"scoreboard players reset @s {o_}" for o_ in DEAD}
+for f_ in ("origin/wipe_all.mcfunction", "origin/wipe_op.mcfunction"):
+    wr(f_, "\n".join(l for l in rd(f_).rstrip("\n").split("\n") if l not in DEADL) + "\n")
+s = rd("load.mcfunction"); s = "\n".join(l for l in s.rstrip("\n").split("\n") if l not in LO and l not in DEADL) + "\n" + "\n".join(LO) + "\n"
 wr("load.mcfunction", s)
 
 # ================================================================== augment tree in three branches
@@ -633,14 +653,14 @@ L("zy.tree.desc", "Three branches: Support (left), Control (centre), Siphon (rig
 # ================================================================== console: Prints tab (page 5), trigger 8, help, admin
 L("zy.menu.tab.prints", "Prints", "Empreintes")
 L("zy.pr.menu.title", "━━ SEAL PRINTS ━━", "━━ EMPREINTES DE SCEAUX ━━")
-L("zy.pr.menu.base", "Siphon and Life answer from the start. Six others sleep: leave traces, each one somewhere new.",
-  "Siphon et Vie répondent dès le départ. Six autres dorment : laisse des traces, chacune dans un lieu nouveau.")
+L("zy.pr.menu.base", "Siphon and Life answer from the start. Six others sleep: each wakes in three stages, along your journey.",
+  "Siphon et Vie répondent dès le départ. Six autres dorment : chacun s'éveille en trois étapes, au fil de ton voyage.")
 L("zy.pr.menu.ok", "✔ acquired", "✔ acquise")
 L("zy.pr.menu.unknown", "? ? ?", "? ? ?")
 RIDDLE = {"relay": ("Two lights, far from each other. Does the thread hold?", "Deux lumières, loin l'une de l'autre. Le fil tient-il ?"),
           "momentum": ("Something in you wants to go faster than your legs.", "Quelque chose en toi veut aller plus vite que tes jambes."),
           "alteration": ("Your blood could carry many tastes at once.", "Ton sang pourrait porter plusieurs saveurs à la fois."),
-          "perception": ("Where no light falls, something listens back.", "Là où aucune lumière ne tombe, quelque chose écoute en retour."),
+          "perception": ("Hunt where no light falls, deep under the stone.", "Chasse là où aucune lumière ne tombe, sous la pierre."),
           "transfusion": ("What you mend in others, the circle remembers.", "Ce que tu répares chez les autres, le cercle s'en souvient."),
           "anchor": ("Past the burning gate, space bends to a thrown eye.", "Passé la porte brûlante, l'espace plie devant un œil lancé.")}
 for k_, (e_, f_) in RIDDLE.items(): L(f"zy.pr.{k_}.riddle", e_, f_)
@@ -672,8 +692,9 @@ for i, (n, pid, col, *_r) in enumerate(PR):
     new.append({"type": "apoli:text", "text": T("zy.pr.menu.ok", "#60dc60"), "x": 92, "y": y, "width": 218, "condition": pg5(got)})
     new.append({"type": "apoli:text", "text": T(f"zy.pr.{pid}.riddle", "#8a7aa8", italic=True), "x": 92, "y": y, "width": 218, "scale": 0.75,
                 "condition": pg5(notgot, unseen)})
-    new.append({"type": "apoli:text", "text": T(f"zy.pr.{pid}.hint", "#a8a8c0"), "x": 92, "y": y, "width": 218, "scale": 0.75,
-                "condition": pg5(notgot, seen)})
+    for k in range(1, TRACES):   # stage k done: the hint of stage k+1 (stage 1's hint is the riddle above)
+        new.append({"type": "apoli:text", "text": T(f"zy.pr.{pid}.h{k + 1}", "#a8a8c0"), "x": 92, "y": y, "width": 218, "scale": 0.75,
+                    "condition": pg5(notgot, score(f"zy.pt{n}", "==", k))})
     for k in range(1, TRACES):
         new.append({"type": "apoli:text", "text": {"text": "◆" * k + "◇" * (TRACES - k), "color": col}, "x": 10, "y": y + 10,
                     "width": 80, "scale": 0.75, "condition": pg5(notgot, score(f"zy.pt{n}", "==", k))})
