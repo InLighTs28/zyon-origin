@@ -4,7 +4,7 @@
 #
 # Appelée par : zy:origin/wipe
 # Scores : zy.id, zy.sel, zy.res, zy.tier, zy.tierold, zy.cap, zy.range, zy.rate, zy.mul, zy.blast, zy.acc,
-# zy.gain et 176 autres (définitions dans docs/GLOSSAIRE.md)
+# zy.gain et 178 autres (définitions dans docs/GLOSSAIRE.md)
 
 scoreboard players reset @s zy.id
 scoreboard players reset @s zy.sel
@@ -142,6 +142,8 @@ scoreboard players reset @s zy.epx
 scoreboard players reset @s zy.epz
 scoreboard players reset @s zy.rlt
 scoreboard players reset @s zy.pwt
+scoreboard players reset @s zy.pcg
+scoreboard players reset @s zy.pgw
 scoreboard players reset @s zy.avv
 scoreboard players reset @s zy.avn
 scoreboard players reset @s zy.av2

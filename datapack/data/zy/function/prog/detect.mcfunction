@@ -1,15 +1,15 @@
 #> zy:prog/detect
 #
 # Surveille les Empreintes qui manquent encore, chaque seconde : chacune est liée à un exploit du joueur (2
-# porteurs à 24 blocs pendant 30 s, élytres ou cheval 30 s, 4 effets, noir 3 min, 100 PV soignés, perle à 30
-# blocs après le Nether). Chaque exploit réussi appelle prog/print/trN (une trace). Décompte aussi les
-# recharges zy.pcN.
+# porteurs à 48 blocs de toi et l'un de l'autre pendant 60 s, élytres ou cheval 30 s, 4 effets, noir 3 min,
+# 100 PV soignés, perle à 30 blocs après le Nether). Chaque exploit réussi appelle prog/print/trN (une trace).
+# Décompte aussi les recharges zy.pcN et zy.pcg (1 h de jeu entre deux traces).
 #
 # Exécutée en tant que et à la position du ZyoN.
 #
 # Appelée par : zy:prog/second
-# Scores : zy.pc2, zy.pc3, zy.pc4, zy.pc5, zy.pc6, zy.pc7, zy.pr2, zy.rlt, zy.mva, zy.mvh, zy.mvb, zy.mvm et
-# 12 autres (définitions dans docs/GLOSSAIRE.md)
+# Scores : zy.pc2, zy.pc3, zy.pc4, zy.pc5, zy.pc6, zy.pc7, zy.pcg, zy.pr2, zy.rlt, zy.mva, zy.mvh, zy.mvb et
+# 13 autres (définitions dans docs/GLOSSAIRE.md)
 
 # en tant que ZyoN, sur lui-même, chaque seconde : surveille les Empreintes qui manquent encore (zy_prints.py)
 execute if score @s zy.pc2 matches 1.. run scoreboard players remove @s zy.pc2 1
@@ -18,11 +18,14 @@ execute if score @s zy.pc4 matches 1.. run scoreboard players remove @s zy.pc4 1
 execute if score @s zy.pc5 matches 1.. run scoreboard players remove @s zy.pc5 1
 execute if score @s zy.pc6 matches 1.. run scoreboard players remove @s zy.pc6 1
 execute if score @s zy.pc7 matches 1.. run scoreboard players remove @s zy.pc7 1
-execute if score @s zy.pr2 matches 0 as @e[tag=zy.mine,tag=!zy.cur] at @s if entity @e[tag=zy.mine,tag=!zy.cur,distance=24..] run tag @a[tag=zy.cur,limit=1] add zy.prg2
+execute if score @s zy.pcg matches 1.. run scoreboard players remove @s zy.pcg 1
+execute if score @s zy.pr2 matches 0 run tag @e[tag=zy.mine,tag=!zy.cur,distance=48..] add zy.rfar
+execute if score @s zy.pr2 matches 0 as @e[tag=zy.rfar] at @s if entity @e[tag=zy.rfar,distance=48..] run tag @a[tag=zy.cur,limit=1] add zy.prg2
+tag @e[tag=zy.rfar] remove zy.rfar
 execute if entity @s[tag=zy.prg2] run scoreboard players add @s zy.rlt 1
 execute unless entity @s[tag=zy.prg2] run scoreboard players set @s zy.rlt 0
 tag @s remove zy.prg2
-execute if score @s zy.rlt matches 30.. run function zy:prog/print/tr2
+execute if score @s zy.rlt matches 60.. run function zy:prog/print/tr2
 scoreboard players set #mv zy.tmp 0
 scoreboard players operation #mv zy.tmp += @s zy.mva
 scoreboard players operation #mv zy.tmp += @s zy.mvh

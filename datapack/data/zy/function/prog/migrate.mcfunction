@@ -5,7 +5,7 @@
 #
 # Appelée par : zy:prog/second
 # Scores : zy.pr2, zy.pr3, zy.pr4, zy.pr5, zy.pr6, zy.pr7, zy.prn, zy.hlt, zy.dkt, zy.dvn, zy.dve, zy.mvt et
-# 61 autres (définitions dans docs/GLOSSAIRE.md)
+# 63 autres (définitions dans docs/GLOSSAIRE.md)
 
 # en tant que ZyoN, une seule fois : les Empreintes du palier qu'il avait déjà (sans avalanche de notifications pour les autres)
 scoreboard players add @s zy.pr2 0
@@ -25,6 +25,8 @@ scoreboard players add @s zy.epx 0
 scoreboard players add @s zy.epz 0
 scoreboard players add @s zy.rlt 0
 scoreboard players add @s zy.pwt 0
+scoreboard players add @s zy.pcg 0
+scoreboard players add @s zy.pgw 0
 scoreboard players add @s zy.avv 0
 scoreboard players add @s zy.avn 0
 scoreboard players add @s zy.av2 0

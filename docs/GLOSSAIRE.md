@@ -290,8 +290,10 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.ept` | dummy | perle lancée : secondes avant de vérifier la distance parcourue. |
 | `zy.epx` | dummy | perle lancée : X de départ. |
 | `zy.epz` | dummy | perle lancée : Z de départ. |
-| `zy.rlt` | dummy | Empreinte du Relais : secondes d'affilée avec 2 porteurs à 24+ blocs l'un de l'autre. |
+| `zy.rlt` | dummy | Empreinte du Relais : secondes d'affilée avec 2 porteurs à 48+ blocs de toi et l'un de l'autre. |
 | `zy.pwt` | dummy | palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais). |
+| `zy.pcg` | dummy | secondes de jeu avant qu'une nouvelle trace, de n'importe quelle Empreinte, puisse compter (3600 après chaque trace). |
+| `zy.pgw` | dummy | 1 si le joueur a déjà été prévenu que le réseau écoute encore (remis à 0 à chaque trace). |
 | `zy.avv` | dummy | 1 quand la migration des étapes d'aventure a été faite. |
 | `zy.avn` | dummy | palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier). |
 | `zy.av2` | dummy | étape d'aventure n° 2 (sous la couche 0) : 1 si atteinte. Elle ouvre le palier 2. |

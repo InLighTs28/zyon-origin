@@ -260,7 +260,7 @@ Le HUD : chaque fichier est une ressource Apoli (un nombre) ou un affichage. Les
 | `sel.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : sel (nombre écrit par les fonctions, lu par l'affichage). |
 | `siph.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : siph (nombre écrit par les fonctions, lu par l'affichage). |
 | `sync.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : sync (nombre écrit par les fonctions, lu par l'affichage). |
-| `text.json` | `apoli:action_over_time` | 612.5 Ko | Tous les textes du HUD, choisis selon les scores (fichier énorme car chaque cas est écrit en entier). |
+| `text.json` | `apoli:action_over_time` | 613.6 Ko | Tous les textes du HUD, choisis selon les scores (fichier énorme car chaque cas est écrit en entier). |
 | `tier.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : tier (nombre écrit par les fonctions, lu par l'affichage). |
 | `tune.json` | `apoli:multiple` | 17.9 Ko | Ressource du HUD : tune (nombre écrit par les fonctions, lu par l'affichage). |
 | `used.json` | `apoli:resource` | 0.1 Ko | Ressource du HUD : used (nombre écrit par les fonctions, lu par l'affichage). |

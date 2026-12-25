@@ -494,15 +494,18 @@ D("rcon/defaults", "Remet dans leurs bornes les options du réseau (zy.p*) : une
 D("prog/second", "Progression, chaque seconde : migration unique des anciens ZyoN, remboursement unique de l'arbre, "
   "détection des Empreintes, exploration, usure du Siphon.", "en tant que le ZyoN, depuis core/second.")
 D("prog/detect", "Surveille les Empreintes qui manquent encore, chaque seconde : chacune est liée à un exploit "
-  "du joueur (2 porteurs à 24 blocs pendant 30 s, élytres ou cheval 30 s, 4 effets, noir 3 min, 100 PV soignés, perle à "
-  "30 blocs après le Nether). Chaque exploit réussi appelle prog/print/trN (une trace). Décompte aussi les recharges zy.pcN.",
+  "du joueur (2 porteurs à 48 blocs de toi et l'un de l'autre pendant 60 s, élytres ou cheval 30 s, 4 effets, noir 3 min, 100 PV soignés, perle à "
+  "30 blocs après le Nether). Chaque exploit réussi appelle prog/print/trN (une trace). Décompte aussi les recharges zy.pcN et zy.pcg (1 h de jeu entre deux traces).",
   "en tant que et à la position du ZyoN.")
 D("prog/count", "Compte les Empreintes obtenues (zy.prn).")
 M(r"prog/print/g(\d)", "Accorde l'Empreinte n° {0} (" + ", ".join(f"{k} {v}" for k, v in SCEAUX.items() if k in "234567")
   + ") : score zy.pr{0}, progrès, notification. Ne fait rien si elle est déjà acquise (« return 0 » en tête).")
-M(r"prog/print/tr(\d)", "Une trace de plus pour l'Empreinte n° {0} : l'exploit vient d'être réussi. Rien si la recharge "
-  "zy.pc{0} court encore ; si ton palier est trop bas pour ta prochaine Empreinte (palier = nombre d'Empreintes + 1), la trace "
-  "s'efface (prog/print/weak{0}). 3 traces, à un jour Minecraft d'écart, donnent l'Empreinte (prog/print/g{0}).")
+M(r"prog/print/tr(\d)", "Une trace de plus pour l'Empreinte n° {0} : l'exploit vient d'être réussi. Rien si l'essai précédent "
+  "a moins de 60 s (zy.pc{0}) ; palier trop bas pour ta prochaine Empreinte (palier = nombre d'Empreintes + 1) : weak{0} ; "
+  "trop près de la dernière trace : same{0} ; moins d'1 h de jeu depuis la dernière trace, toutes Empreintes confondues "
+  "(zy.pcg) : soon{0}. 3 traces donnent l'Empreinte (prog/print/g{0}).")
+M(r"prog/print/soon(\d)", "L'exploit de l'Empreinte n° {0} pendant que le réseau « digère » la dernière trace (zy.pcg) : rien "
+  "n'est enregistré, notification « le réseau écoute encore » une fois par trace (zy.pgw), puis 60 s sans nouvel essai.")
 M(r"prog/print/near(\d)", "Met #near à 1 si l'endroit actuel (#wx, #wz) est à moins de 300 blocs, en x et en z, de la dernière trace "
   "de l'Empreinte n° {0} (zy.qx{0}, zy.qz{0}). Appelée seulement dans la même dimension.")
 M(r"prog/print/same(\d)", "L'exploit de l'Empreinte n° {0} a été refait trop près de sa dernière trace : rien n'est enregistré, "
@@ -1012,8 +1015,10 @@ SCORES = {
     "zy.hlt": "Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite).",
     "zy.avv": "1 quand la migration des étapes d'aventure a été faite.",
     "zy.avn": "palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier).",
+    "zy.pcg": "secondes de jeu avant qu'une nouvelle trace, de n'importe quelle Empreinte, puisse compter (3600 après chaque trace).",
+    "zy.pgw": "1 si le joueur a déjà été prévenu que le réseau écoute encore (remis à 0 à chaque trace).",
     "zy.pwt": "palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais).",
-    "zy.rlt": "Empreinte du Relais : secondes d'affilée avec 2 porteurs à 24+ blocs l'un de l'autre.",
+    "zy.rlt": "Empreinte du Relais : secondes d'affilée avec 2 porteurs à 48+ blocs de toi et l'un de l'autre.",
     "zy.dkt": "Empreinte de la Perception : secondes passées dans le noir.",
     "zy.dvn": "Empreinte de l'Ancre : 1 après une visite du Nether.",
     "zy.dve": "Empreinte de l'Ancre : 1 après une visite de l'End.",
@@ -1438,6 +1443,18 @@ TRAD.update({
         "depuis core/stats, juste après le palier : le palier k (2..7) demande l'étape zy.avk ; la Résonance s'arrête juste en dessous",
     'where the ZyoN stands: #wx #wz (blocks), #wd (0 overworld, 1 Nether, 2 End, 3 other); #near reset':
         "où se tient le ZyoN : #wx #wz (blocs), #wd (0 Surface, 1 Nether, 2 End, 3 autre) ; #near remis à 0",
+    'the Relay feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)':
+        "l'exploit du Relais pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
+    'the Momentum feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)':
+        "l'exploit de l'Élan pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
+    'the Alteration feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)':
+        "l'exploit de l'Altération pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
+    'the Perception feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)':
+        "l'exploit de la Perception pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
+    'the Transfusion feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)':
+        "l'exploit de la Transfusion pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
+    'the Anchor feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)':
+        "l'exploit de l'Ancre pendant que le réseau digère la dernière trace (zy.pcg) : rien d'enregistré (prévenu une fois)",
     'as a player: take the Alteration Print back (admin); seals already placed stay until they end':
         "en tant que joueur : reprendre l'Empreinte de l'Altération (admin) ; les sceaux déjà posés restent jusqu'à leur fin",
     'as a player: take the Anchor Print back (admin); seals already placed stay until they end':

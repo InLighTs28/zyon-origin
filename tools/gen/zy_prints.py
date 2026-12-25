@@ -2,8 +2,8 @@
 #  1. Seal Prints: Siphon and Life from the start; Relay, Momentum, Alteration, Perception, Transfusion and Anchor are
 #     unlocked by their Print, in any order. Tiers still give the power (seals, range, Flux, upgrades). An upgrade that
 #     belongs to one seal needs its tier AND its Print. Existing ZyoN keep the Prints their tier already gave.
-#     Slow progression (beta.7): a Print is made of TRACES traces (the same feat, done again), at least TCD seconds apart
-#     (one Minecraft day), and the network only records traces once you reach the tier of your next Print
+#     Slow progression (beta.7): a Print is made of TRACES traces (the same feat, done again), and any two traces (all Prints together) are GCD seconds of play apart
+#     (1 h), and the network only records traces once you reach the tier of your next Print
 #     (1st Print: tier 1, 2nd: tier 2 ... 6th: tier 6). The dial padlocks follow the Prints (resources zy:hud/p2..p7).
 #  2. More Resonance sources: first visits of structures / rare biomes, Life healing an ally, Transfusion support.
 #     The Siphon wears out when it is farmed alone (-10 % of its Resonance per minute of continuous siphon, 60 % max),
@@ -65,11 +65,12 @@ def FN(path, ls): F_[path] = ls
 # ================================================================== the six Prints
 # n = seal index (zy.sel / tag zy.sN), id, colour, icon, names, how to get it (hint), advancement text
 TRV = 300                 # a new trace must be TRV+ blocks (x or z) from the previous trace of that Print, or in another dimension
-TRACES, TCD = 3, 1200     # traces per Print, seconds between two traces (1200 s = one Minecraft day)
-RLY_D, RLY_T = 24, 30     # Relay: 2 bearers RLY_D+ blocks apart for RLY_T s in a row
+TRACES, GCD = 3, 3600     # traces per Print; seconds of play between ANY two traces (3600 s = 1 h): 6 Prints x 3 traces = 18 h minimum
+RLY_D, RLY_T = 48, 60     # Relay: 2 bearers RLY_D+ blocks from you AND from each other, RLY_T s in a row
 MOV_T, ALT_N, DRK_T, HEAL_T = 30, 4, 180, 1000   # Momentum s, Alteration effects, Perception s of darkness, Transfusion HP x10
 PR = [(2, "relay", "#ff9628", "minecraft:repeater", "Relay", "Relais",
-       f"Keep 2 bearers sealed {RLY_D}+ blocks apart for {RLY_T} s.", f"Garder 2 porteurs scellés à {RLY_D}+ blocs l'un de l'autre pendant {RLY_T} s.",
+       f"Keep 2 bearers sealed {RLY_D}+ blocks from you and from each other for {RLY_T} s.",
+       f"Garder 2 porteurs scellés à {RLY_D}+ blocs de toi et l'un de l'autre pendant {RLY_T} s.",
        "Two points of light, far apart, and the signal still holds.", "Deux points de lumière, loin l'un de l'autre, et le signal tient."),
       (3, "momentum", "#409cff", "minecraft:feather", "Momentum", "Élan",
        f"Travel fast for {MOV_T} s in a row (8+ blocks/s: elytra, horse, boat, minecart, sprint under Speed).",
@@ -115,7 +116,7 @@ for n, pid, col, ic, en, fr, he, hf, ae, af in PR:
                             f"scoreboard players set @s zy.pr{n} 0", f"scoreboard players set @s zy.pt{n} 0", f"scoreboard players set @s zy.pc{n} 0",
                             f"advancement revoke @s only zy:zyon/print_{pid}",
                             "function zy:prog/count"])
-# traces: a feat only counts once the tier is high enough for your next Print, then TCD s pass before the next trace
+# traces: a feat only counts once the tier is high enough for your next Print, then GCD s of play pass before any next trace
 L("zy.pr.trace", "Trace of the Print", "Trace de l'Empreinte")
 NOTE(184, "print_trace", "net", "TRACE RECORDED ▸ THE PRINT TAKES SHAPE", "TRACE ENREGISTRÉE ▸ L'EMPREINTE SE DESSINE")
 NOTE(186, "print_same", "warn", "ECHO ALREADY HEARD HERE ▸ GO ELSEWHERE", "ÉCHO DÉJÀ ENTENDU ICI ▸ VA AILLEURS")
@@ -126,6 +127,7 @@ FN("prog/where", ["# where the ZyoN stands: #wx #wz (blocks), #wd (0 overworld, 
                   "execute if dimension minecraft:overworld run scoreboard players set #wd zy.tmp 0",
                   "execute if dimension minecraft:the_nether run scoreboard players set #wd zy.tmp 1",
                   "execute if dimension minecraft:the_end run scoreboard players set #wd zy.tmp 2"])
+NOTE(189, "print_soon", "info", "THE NETWORK IS STILL LISTENING ▸ COME BACK LATER", "LE RÉSEAU ÉCOUTE ENCORE ▸ REVIENS PLUS TARD")
 NOTE(185, "print_weak", "warn", "SIGNAL TOO WEAK ▸ THE TRACE FADES", "SIGNAL TROP FAIBLE ▸ LA TRACE S'EFFACE")
 RESET = {2: "zy.rlt", 3: "zy.mvt", 5: "zy.dkt", 6: "zy.hlt"}   # the counter of the feat starts over after each trace
 for n, pid, col, ic, en, fr, *_ in PR:
@@ -138,9 +140,11 @@ for n, pid, col, ic, en, fr, *_ in PR:
         "function zy:prog/where",
         f"execute if score @s zy.pt{n} matches 1.. if score #wd zy.tmp = @s zy.qd{n} run function zy:prog/print/near{n}",
         f"execute if score #near zy.tmp matches 1 run return run function zy:prog/print/same{n}",
+        f"execute if score @s zy.pcg matches 1.. run return run function zy:prog/print/soon{n}",
         f"scoreboard players operation @s zy.qx{n} = #wx zy.tmp", f"scoreboard players operation @s zy.qz{n} = #wz zy.tmp",
         f"scoreboard players operation @s zy.qd{n} = #wd zy.tmp", f"scoreboard players set @s zy.qw{n} 0",
-        f"scoreboard players add @s zy.pt{n} 1", f"scoreboard players set @s zy.pc{n} {TCD}",
+        "scoreboard players set @s zy.pgw 0",
+        f"scoreboard players add @s zy.pt{n} 1", f"scoreboard players set @s zy.pcg {GCD}",
         f"execute if score @s zy.pt{n} matches {TRACES}.. run return run function zy:prog/print/g{n}"] + msg(184) +
        ["playsound zy:net.confirm player @s ~ ~ ~ 0.8 0.9",
         "tellraw @s " + json.dumps(["", {"text": "◇ ", "color": col}, T("zy.pr.trace", "gray"), {"text": " "},
@@ -154,6 +158,10 @@ for n, pid, col, ic, en, fr, *_ in PR:
                                f"scoreboard players set @s zy.pc{n} 60",
                                f"execute if score @s zy.qw{n} matches 1 run return 0", f"scoreboard players set @s zy.qw{n} 1"] + msg(186) +
        ["playsound zy:ui.blip player @s ~ ~ ~ 0.5 0.7"])
+    FN(f"prog/print/soon{n}", [f"# the {en} feat while the network still digests the last trace (zy.pcg): nothing recorded (told once)",
+                               f"scoreboard players set @s zy.pc{n} 60",
+                               "execute if score @s zy.pgw matches 1 run return 0", "scoreboard players set @s zy.pgw 1"] + msg(189) +
+       ["playsound zy:ui.blip player @s ~ ~ ~ 0.5 0.8"])
     FN(f"prog/print/weak{n}", [f"# the {en} feat was done below the tier of the next Print: nothing recorded (told once per tier)",
                                f"scoreboard players set @s zy.pc{n} 60",
                                "scoreboard players operation #pw zy.tmp = @s zy.tier", "scoreboard players add #pw zy.tmp 1",
@@ -260,10 +268,13 @@ jd(os.path.join(D, "predicate", "prog_dark.json"),
        {"condition": "minecraft:location_check", "predicate": {"structures": "minecraft:ancient_city"}},
        {"condition": "minecraft:location_check", "predicate": {"light": {"light": {"max": 0}}}}]})
 FN("prog/detect", ["# as a ZyoN at itself, every second: watch for the Prints still missing (zy_prints.py)",
-    # cooldown between two traces of the same Print
+    # cooldowns: 60 s retry per Print, GCD s of play between two traces (online seconds only)
     ] + [f"execute if score @s zy.pc{n} matches 1.. run scoreboard players remove @s zy.pc{n} 1" for n in range(2, 8)] + [
-    # Relay: two of your bearers RLY_D+ blocks apart, RLY_T s in a row
-    f"execute if score @s zy.pr2 matches 0 as @e[tag=zy.mine,tag=!zy.cur] at @s if entity @e[tag=zy.mine,tag=!zy.cur,distance={RLY_D}..] run tag @a[tag=zy.cur,limit=1] add zy.prg2",
+    "execute if score @s zy.pcg matches 1.. run scoreboard players remove @s zy.pcg 1",
+    # Relay: two of your bearers RLY_D+ blocks from you and from each other, RLY_T s in a row
+    f"execute if score @s zy.pr2 matches 0 run tag @e[tag=zy.mine,tag=!zy.cur,distance={RLY_D}..] add zy.rfar",
+    f"execute if score @s zy.pr2 matches 0 as @e[tag=zy.rfar] at @s if entity @e[tag=zy.rfar,distance={RLY_D}..] run tag @a[tag=zy.cur,limit=1] add zy.prg2",
+    "tag @e[tag=zy.rfar] remove zy.rfar",
     "execute if entity @s[tag=zy.prg2] run scoreboard players add @s zy.rlt 1",
     "execute unless entity @s[tag=zy.prg2] run scoreboard players set @s zy.rlt 0", "tag @s remove zy.prg2",
     f"execute if score @s zy.rlt matches {RLY_T}.. run function zy:prog/print/tr2",
@@ -511,7 +522,7 @@ after("core/stats.mcfunction", "execute if score @s zy.res matches 120000.. run 
 # ================================================================== per second, migration, tree refund
 NOTE(183, "tree_rebuilt", "info", "AUGMENT TREE REBUILT ▸ POINTS REFUNDED", "ARBRE REFAIT ▸ POINTS REMBOURSÉS")
 OBJ0 = ["zy.pr2", "zy.pr3", "zy.pr4", "zy.pr5", "zy.pr6", "zy.pr7", "zy.prn", "zy.hlt", "zy.dkt", "zy.dvn", "zy.dve", "zy.mvt",
-        "zy.ept", "zy.epx", "zy.epz", "zy.rlt", "zy.pwt", "zy.avv", "zy.avn"] + [f"zy.av{k}" for k in range(2, 8)] + \
+        "zy.ept", "zy.epx", "zy.epz", "zy.rlt", "zy.pwt", "zy.pcg", "zy.pgw", "zy.avv", "zy.avn"] + [f"zy.av{k}" for k in range(2, 8)] + \
        [f"zy.q{k}{n}" for k in "xzdw" for n in range(2, 8)] + [f"zy.p{k}{n}" for k in "tc" for n in range(2, 8)] + [ "zy.disc", "zy.sdim", "zy.sst", "zy.sid", "zy.sgs", "zy.sact", "zy.rlast", "zy.khl", "zy.pch"]
 OLD = {2: 1, 3: 2, 4: 3, 5: 4, 6: 5, 7: 6}   # tier that used to unlock each seal
 mig = ["# as a ZyoN, once: Prints from the tier you already had (no toast spam for the others)"] + \
@@ -564,10 +575,10 @@ for f_ in ("origin/wipe_all.mcfunction", "origin/wipe_op.mcfunction"):
     _s = [l for l in rd(f_).rstrip("\n").split("\n") if l not in _w]
     wr(f_, "\n".join(_s + ["# Prints, discoveries, Siphon wear (zy_prints.py)"] + WIPE) + "\n")
 
-# a stale doc line left in load.mcfunction by an older doc pass (zy_doc --retirer does not see it)
+# score definitions written by zy_doc in load.mcfunction ("# zy.xxx : ..."): zy_doc --retirer misses those whose text
+# changed since, so drop them all here; zy_doc writes them again from zy_doc_fr.py
 _ld = rd("load.mcfunction")
-if "# zy.hlt : Empreinte de la Vie" in _ld:
-    wr("load.mcfunction", "\n".join(l for l in _ld.split("\n") if not l.startswith("# zy.hlt : Empreinte de la Vie")))
+wr("load.mcfunction", "\n".join(l for l in _ld.split("\n") if not re.match(r"# zy\.[a-z0-9]+ : ", l)))
 # objectives
 LO = ["# Prints and progression (zy_prints.py)"] + [f"scoreboard objectives add {o_} dummy" for o_ in OBJ0 + ["zy.prv", "zy.trv", "zy.a15", "zy.a16", "zy.a17"]] + \
      [f"scoreboard objectives add {o_} {c}" for o_, c in STATS]

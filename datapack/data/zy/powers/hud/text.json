@@ -5117,6 +5117,45 @@
                 }
               ]
             }
+          },
+          {
+            "text": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "font": "zy:notif",
+                  "color": "#5ae6ff"
+                },
+                {
+                  "text": " ",
+                  "font": "zy:notif"
+                },
+                {
+                  "translate": "zy.hud.note.print_soon",
+                  "fallback": "THE NETWORK IS STILL LISTENING ▸ COME BACK LATER",
+                  "color": "#5ae6ff",
+                  "font": "zy:term"
+                }
+              ]
+            },
+            "condition": {
+              "type": "apoli:and",
+              "conditions": [
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.note",
+                  "comparison": "==",
+                  "compare_to": 189
+                },
+                {
+                  "type": "apoli:scoreboard",
+                  "objective": "zy.msg",
+                  "comparison": ">=",
+                  "compare_to": 1
+                }
+              ]
+            }
           }
         ],
         "fadein": 0,

@@ -1233,7 +1233,7 @@
       "type": "apoli:text",
       "text": {
         "translate": "zy.pr.relay.hint",
-        "fallback": "Keep 2 bearers sealed 24+ blocks apart for 30 s.",
+        "fallback": "Keep 2 bearers sealed 48+ blocks from you and from each other for 60 s.",
         "color": "#a8a8c0"
       },
       "x": 92,

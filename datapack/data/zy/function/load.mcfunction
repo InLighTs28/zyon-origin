@@ -611,10 +611,14 @@ scoreboard objectives add zy.ept dummy
 scoreboard objectives add zy.epx dummy
 # zy.epz : perle lancée : Z de départ.
 scoreboard objectives add zy.epz dummy
-# zy.rlt : Empreinte du Relais : secondes d'affilée avec 2 porteurs à 24+ blocs l'un de l'autre.
+# zy.rlt : Empreinte du Relais : secondes d'affilée avec 2 porteurs à 48+ blocs de toi et l'un de l'autre.
 scoreboard objectives add zy.rlt dummy
 # zy.pwt : palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais).
 scoreboard objectives add zy.pwt dummy
+# zy.pcg : secondes de jeu avant qu'une nouvelle trace, de n'importe quelle Empreinte, puisse compter (3600 après chaque trace).
+scoreboard objectives add zy.pcg dummy
+# zy.pgw : 1 si le joueur a déjà été prévenu que le réseau écoute encore (remis à 0 à chaque trace).
+scoreboard objectives add zy.pgw dummy
 # zy.avv : 1 quand la migration des étapes d'aventure a été faite.
 scoreboard objectives add zy.avv dummy
 # zy.avn : palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier).

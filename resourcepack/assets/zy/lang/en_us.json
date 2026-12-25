@@ -621,7 +621,7 @@
   "zy.mp.admin.h6": "summon / dismiss the Drift boss",
   "zy.pr.got": "Print acquired:",
   "zy.pr.relay": "Relay",
-  "zy.pr.relay.hint": "Keep 2 bearers sealed 24+ blocks apart for 30 s.",
+  "zy.pr.relay.hint": "Keep 2 bearers sealed 48+ blocks from you and from each other for 60 s.",
   "zy.adv.print_relay.t": "Print · Relay",
   "zy.adv.print_relay.d": "Two points of light, far apart, and the signal still holds.",
   "zy.hud.note.print_relay": "PRINT ACQUIRED ▸ RELAY SEAL UNLOCKED",
@@ -734,5 +734,6 @@
   "zy.av.capped": "Your signal hits a ceiling.",
   "zy.av.opened": "The network opens wider.",
   "zy.hud.note.av_cap": "SIGNAL CAPPED ▸ THE WORLD IS WAITING",
-  "zy.hud.note.av_open": "THE NETWORK OPENS ▸ RESONANCE FLOWS AGAIN"
+  "zy.hud.note.av_open": "THE NETWORK OPENS ▸ RESONANCE FLOWS AGAIN",
+  "zy.hud.note.print_soon": "THE NETWORK IS STILL LISTENING ▸ COME BACK LATER"
 }
