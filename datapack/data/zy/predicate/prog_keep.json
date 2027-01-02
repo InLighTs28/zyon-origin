@@ -1,0 +1,23 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {
+        "structures": "minecraft:pillager_outpost"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {
+        "structures": "minecraft:trial_chambers"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {
+        "structures": "minecraft:mansion"
+      }
+    }
+  ]
+}

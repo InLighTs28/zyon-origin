@@ -6,7 +6,7 @@
 #
 # Appelée par : zy:dial/close, zy:dial/open, zy:emitter/fire, zy:hud/update, zy:input/act_clear, zy:input/charge_lost, et 4 autres
 # Scores : zy.view, zy.ntot, zy.count, zy.siphons, zy.food, zy.flux10, zy.res10, zy.rpct, zy.hold3, zy.hold,
-# zy.charge, zy.cmode et 16 autres (définitions dans docs/GLOSSAIRE.md)
+# zy.charge, zy.cmode et 22 autres (définitions dans docs/GLOSSAIRE.md)
 
 scoreboard players set @s zy.view 1
 execute if entity @s[tag=zy.hudoff] run scoreboard players set @s zy.view 0
@@ -44,6 +44,12 @@ apoli:resource operation @s zy:hud/view = @s zy.view
 apoli:resource operation @s zy:hud/flux = @s zy.flux10
 apoli:resource operation @s zy:hud/res = @s zy.res10
 apoli:resource operation @s zy:hud/tier = @s zy.tier
+apoli:resource operation @s zy:hud/p2 = @s zy.pr2
+apoli:resource operation @s zy:hud/p3 = @s zy.pr3
+apoli:resource operation @s zy:hud/p4 = @s zy.pr4
+apoli:resource operation @s zy:hud/p5 = @s zy.pr5
+apoli:resource operation @s zy:hud/p6 = @s zy.pr6
+apoli:resource operation @s zy:hud/p7 = @s zy.pr7
 apoli:resource operation @s zy:hud/cap = @s zy.cap
 apoli:resource operation @s zy:hud/used = #used zy.tmp
 apoli:resource operation @s zy:hud/siph = @s zy.siphons

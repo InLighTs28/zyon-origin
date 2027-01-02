@@ -95,6 +95,8 @@ execute if score @s zy.note matches 90 run return run scoreboard players set #pw
 execute if score @s zy.note matches 91 run return run scoreboard players set #pw zy.tmp 161
 execute if score @s zy.note matches 92 run return run scoreboard players set #pw zy.tmp 173
 execute if score @s zy.note matches 93 run return run scoreboard players set #pw zy.tmp 1265
+execute if score @s zy.note matches 186 run return run scoreboard players set #pw zy.tmp 1228
+execute if score @s zy.note matches 189 run return run scoreboard players set #pw zy.tmp 2276
 execute if score @s zy.note matches 120 run return run scoreboard players set #pw zy.tmp 264
 execute if score @s zy.note matches 121 run return run scoreboard players set #pw zy.tmp 2262
 execute if score @s zy.note matches 122 run return run scoreboard players set #pw zy.tmp 1274
@@ -134,3 +136,7 @@ execute if score @s zy.note matches 180 run return run scoreboard players set #p
 execute if score @s zy.note matches 181 run return run scoreboard players set #pw zy.tmp 1191
 execute if score @s zy.note matches 182 run return run scoreboard players set #pw zy.tmp 4214
 execute if score @s zy.note matches 183 run return run scoreboard players set #pw zy.tmp 2226
+execute if score @s zy.note matches 184 run return run scoreboard players set #pw zy.tmp 3226
+execute if score @s zy.note matches 185 run return run scoreboard players set #pw zy.tmp 1220
+execute if score @s zy.note matches 187 run return run scoreboard players set #pw zy.tmp 1208
+execute if score @s zy.note matches 188 run return run scoreboard players set #pw zy.tmp 3244
