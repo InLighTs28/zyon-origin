@@ -15,6 +15,7 @@ execute if score @s zy.pr4 matches 1 run return 0
 scoreboard players set @s zy.pr4 1
 advancement grant @s only zy:zyon/print_alteration
 function zy:prog/count
+function zy:hud/state
 scoreboard players set @s zy.note 174
 scoreboard players set @s zy.msg 60
 playsound zy:net.up player @s ~ ~ ~ 1 1.2

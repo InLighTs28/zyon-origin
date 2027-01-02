@@ -574,6 +574,12 @@ scoreboard objectives add zy.dcd dummy
 scoreboard objectives add zy.dtm dummy
 # zy.adot : point de visée : 1 = masqué, sinon affiché pendant la visée (/trigger zy.cfg set 9).
 scoreboard objectives add zy.adot dummy
+# zy.ten : sur un sceau : tension du lien, de 0 (proche) à 2 (tendu). Une rupture tendue frappe plus fort.
+scoreboard objectives add zy.ten dummy
+# zy.gv0 : sur une source : Flux déjà donné au moment de la pose du sceau (la rupture du Siphon ne compte que la suite).
+scoreboard objectives add zy.gv0 dummy
+# zy.rtu : 1 quand la Résonance a été présentée au joueur (une seule fois).
+scoreboard objectives add zy.rtu dummy
 data modify storage zy:alt cat set value {"minecraft:poison":1,"minecraft:wither":1,"minecraft:slowness":1,"minecraft:weakness":1,"minecraft:blindness":1,"minecraft:hunger":1,"minecraft:mining_fatigue":1,"minecraft:nausea":1,"minecraft:darkness":1,"minecraft:levitation":1,"minecraft:unluck":1,"minecraft:glowing":1,"minecraft:infested":1,"minecraft:oozing":1,"minecraft:weaving":1,"minecraft:wind_charged":1,"minecraft:speed":2,"minecraft:strength":2,"minecraft:regeneration":2,"minecraft:resistance":2,"minecraft:fire_resistance":2,"minecraft:jump_boost":2,"minecraft:water_breathing":2,"minecraft:night_vision":2,"minecraft:haste":2,"minecraft:slow_falling":2,"minecraft:absorption":2,"minecraft:invisibility":2,"minecraft:health_boost":2,"minecraft:luck":2,"minecraft:dolphins_grace":2,"minecraft:conduit_power":2,"minecraft:hero_of_the_village":2,"minecraft:saturation":2,"minecraft:bad_omen":3,"minecraft:raid_omen":3,"minecraft:trial_omen":3,"minecraft:instant_health":3,"minecraft:instant_damage":3}
 # constante 80 : diviser par 80 (conversion de durée du régleur).
 scoreboard players set #80 zy.tmp 80
@@ -699,3 +705,13 @@ scoreboard objectives add zy.pearl minecraft.used:minecraft.ender_pearl
 scoreboard objectives add zy.mvw minecraft.custom:minecraft.swim_one_cm
 # zy.kil : monstres tués depuis la dernière seconde (statistique mob_kills).
 scoreboard objectives add zy.kil minecraft.custom:minecraft.mob_kills
+# zy.fdc : points de faim du joueur, tenus à jour par le jeu (évite de lire son NBT).
+scoreboard objectives add zy.fdc food
+# zy.vit : cœurs du joueur en PV entiers, tenus à jour par le jeu (évite de lire son NBT).
+scoreboard objectives add zy.vit health
+# zy.vik : dernière valeur de zy.vit déjà traitée par le sceau de Vie.
+scoreboard objectives add zy.vik dummy
+# zy.pkm : sur un joueur scellé : ZyoN dont il a déjà vu le message de pacte.
+scoreboard objectives add zy.pkm dummy
+# zy.rtk : 1 quand la touche de la Vue du réseau a été présentée au joueur.
+scoreboard objectives add zy.rtk dummy

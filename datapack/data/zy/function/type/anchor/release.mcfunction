@@ -16,6 +16,10 @@
 execute if entity @s[tag=zy.cur] run return run function zy:type/anchor/self
 advancement grant @a[tag=zy.cur,limit=1] only zy:zyon/anchor
 scoreboard players add @a[tag=zy.cur,limit=1] zy.cost 30
+function zy:fx/scan/anchor
+execute as @e[distance=..4,type=!#zy:inert,type=!player,tag=!zy.m] run function zy:util/foe
+execute as @e[distance=..4,type=!#zy:inert,type=!player,tag=!zy.m,tag=zy.foe] at @s run effect give @s minecraft:slowness 3 3 true
+particle minecraft:dust{color:[0.91,0.31,0.91],scale:1.8} ~ ~1 ~ 1 0.6 1 0 50 normal
 tag @s add zy.ancA
 execute if score @a[tag=zy.cur,limit=1] zy.tier matches 7.. if score @a[tag=zy.cur,limit=1] zy.pr7 matches 1 if score @a[tag=zy.cur,limit=1] zy.p15 matches 1 as @e[tag=zy.mine,tag=zy.s7,tag=!zy.ancA,tag=!zy.cur,limit=1,sort=nearest] run tag @s add zy.ancB
 execute if entity @e[tag=zy.ancB,limit=1] run function zy:type/anchor/swap

@@ -4,10 +4,10 @@
 # sinon 5 s d'Impulsion et 30 s de recharge. Chaque refus sort avec « return run ».
 #
 # Appelée par : zy:core/pulse
-# Scores : zy.food, zy.tier, zy.count, zy.oath, zy.pulsecd, zy.pch, zy.pulse, zy.a12, zy.cost (définitions
+# Scores : zy.tier, zy.count, zy.oath, zy.pulsecd, zy.pch, zy.food, zy.pulse, zy.a12, zy.cost (définitions
 # dans docs/GLOSSAIRE.md)
 
-execute store result score @s zy.food run data get entity @s foodLevel
+function zy:util/food
 execute if score @s zy.tier matches 7.. if score @s zy.count matches 6.. unless score @s zy.oath matches 1.. run return run function zy:core/oath
 execute if score @s zy.tier matches ..4 run return run function zy:msg/pulse_tier
 execute if score @s zy.pulsecd matches 1.. if score @s zy.pch matches 1.. run function zy:prog/key/burst

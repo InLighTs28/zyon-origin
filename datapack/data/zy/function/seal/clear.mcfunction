@@ -6,8 +6,8 @@
 # Exécutée en tant que l'être.
 #
 # Appelée par : zy:core/blackout, zy:core/death, zy:core/oath_end, zy:core/remove, zy:core/sever, zy:debug/reset, et 12 autres
-# Scores : zy.owner, zy.mom, zy.over, zy.acc, zy.given, zy.stack, zy.evt, zy.integ, zy.lin, zy.lout, zy.tpk,
-# zy.i0 et 10 autres (définitions dans docs/GLOSSAIRE.md)
+# Scores : zy.ten, zy.gv0, zy.owner, zy.mom, zy.over, zy.acc, zy.given, zy.stack, zy.evt, zy.integ, zy.lin,
+# zy.lout et 12 autres (définitions dans docs/GLOSSAIRE.md)
 
 tag @s remove zy.s0
 tag @s remove zy.s1
@@ -19,6 +19,11 @@ tag @s remove zy.s6
 tag @s remove zy.s7
 tag @s remove zy.s8
 tag @s remove zy.m
+tag @s remove zy.chn
+tag @s remove zy.foe
+scoreboard players reset @s zy.ten
+scoreboard players reset @s zy.gv0
+execute if entity @s[tag=zy.keep] run function zy:seal/unkeep
 tag @s remove zy.mine
 function zy:ring/burst_all
 tag @s remove zy.dormant
@@ -27,7 +32,7 @@ scoreboard players reset @s zy.owner
 scoreboard players set @s zy.mom 0
 scoreboard players set @s zy.over 0
 scoreboard players set @s zy.acc 0
-scoreboard players set @s zy.given 0
+scoreboard players add @s zy.given 0
 scoreboard players set @s zy.stack 0
 execute if entity @s[tag=zy.ghosted] run function zy:type/perception/clean
 tag @s remove zy.evspike

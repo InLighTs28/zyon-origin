@@ -16,7 +16,7 @@
       "minecraft:custom_model_data": 7314,
       "minecraft:item_name": "{\"translate\": \"zy.item.emitter.4\", \"fallback\": \"Link Emitter Mk IV\"}",
       "minecraft:lore": [
-        "{\"translate\": \"zy.item.emitter.4.l1\", \"fallback\": \"Netherite frame · 4 packets · 12 blocks · recharge 5 s\", \"color\": \"aqua\", \"italic\": false}",
+        "{\"translate\": \"zy.item.emitter.4.l1\", \"fallback\": \"Netherite frame · 4 packets · 24 blocks · recharge 5 s\", \"color\": \"aqua\", \"italic\": false}",
         "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand: launcher · Main hand: tuner · ZyoN only\", \"color\": \"gray\", \"italic\": false}",
         "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Main hand: aim at a bearer, sneak + wheel = dose, right-click = next gauge.\", \"color\": \"dark_gray\", \"italic\": false}"
       ],

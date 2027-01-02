@@ -27,7 +27,7 @@
       "minecraft:custom_model_data": 7311,
       "minecraft:item_name": "{\"translate\": \"zy.item.emitter.1\", \"fallback\": \"Link Emitter Mk I\"}",
       "minecraft:lore": [
-        "{\"translate\": \"zy.item.emitter.1.l1\", \"fallback\": \"Iron frame · 2 packets · 6 blocks · recharge 10 s\", \"color\": \"aqua\", \"italic\": false}",
+        "{\"translate\": \"zy.item.emitter.1.l1\", \"fallback\": \"Iron frame · 2 packets · 10 blocks · recharge 10 s\", \"color\": \"aqua\", \"italic\": false}",
         "{\"translate\": \"zy.item.emitter.l2\", \"fallback\": \"Off-hand: launcher · Main hand: tuner · ZyoN only\", \"color\": \"gray\", \"italic\": false}",
         "{\"translate\": \"zy.item.emitter.l3\", \"fallback\": \"Main hand: aim at a bearer, sneak + wheel = dose, right-click = next gauge.\", \"color\": \"dark_gray\", \"italic\": false}"
       ],

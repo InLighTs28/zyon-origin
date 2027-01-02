@@ -18,7 +18,8 @@ execute if score #dy zy.tmp matches ..-1 run scoreboard players operation #dy zy
 scoreboard players operation #dz zy.tmp = #z zy.tmp
 scoreboard players operation #dz zy.tmp -= @s zy.tpz
 execute if score #dz zy.tmp matches ..-1 run scoreboard players operation #dz zy.tmp *= #m1 zy.tmp
-scoreboard players operation #dx zy.tmp += #dy zy.tmp
 scoreboard players operation #dx zy.tmp += #dz zy.tmp
-execute if score #dx zy.tmp matches 12.. run tag @s add zy.xtp
-execute if score #dx zy.tmp matches 12.. run scoreboard players set @s zy.tpt 600
+execute if score #dx zy.tmp matches 16.. on vehicle run scoreboard players set #dx zy.tmp 0
+execute if score #dx zy.tmp matches 16.. if predicate zy:flying run scoreboard players set #dx zy.tmp 0
+execute if score #dx zy.tmp matches 16.. run tag @s add zy.xtp
+execute if score #dx zy.tmp matches 16.. run scoreboard players set @s zy.tpt 600

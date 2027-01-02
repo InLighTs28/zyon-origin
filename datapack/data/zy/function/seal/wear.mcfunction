@@ -11,6 +11,7 @@
 # dans docs/GLOSSAIRE.md)
 
 execute unless score @s zy.integ matches -100000.. run scoreboard players set @s zy.integ 120
+execute unless entity @s[tag=zy.chn] run function zy:seal/chan
 execute unless score @s zy.i0 matches 0.. run scoreboard players set @s zy.i0 4
 execute unless score @s zy.i1 matches 0.. run scoreboard players set @s zy.i1 4
 execute unless score @s zy.o1 matches 0.. run scoreboard players set @s zy.o1 4

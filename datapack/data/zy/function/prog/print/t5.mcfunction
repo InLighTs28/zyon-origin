@@ -14,3 +14,4 @@ scoreboard players set @s zy.pt5 0
 scoreboard players set @s zy.pc5 0
 advancement revoke @s only zy:zyon/print_perception
 function zy:prog/count
+function zy:hud/state

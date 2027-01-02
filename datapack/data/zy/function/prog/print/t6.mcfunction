@@ -14,3 +14,4 @@ scoreboard players set @s zy.pt6 0
 scoreboard players set @s zy.pc6 0
 advancement revoke @s only zy:zyon/print_transfusion
 function zy:prog/count
+function zy:hud/state

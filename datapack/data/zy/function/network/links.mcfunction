@@ -45,6 +45,9 @@ execute as @e[tag=zy.owned,tag=!zy.live,tag=!zy.dormant] at @s run function zy:n
 execute as @e[tag=zy.owned,tag=zy.live,tag=zy.dormant] at @s run function zy:network/wake
 execute as @e[tag=zy.owned,tag=zy.dormant] at @s run function zy:network/dormant_tick
 function zy:network/relay_check with storage zy:m r
+execute store result storage zy:m r.t1 int 0.34 run scoreboard players get @s zy.range
+execute store result storage zy:m r.t2 int 0.67 run scoreboard players get @s zy.range
+function zy:network/tension with storage zy:m r
 scoreboard players set @s zy.sigmin 100
 execute as @e[tag=zy.live,tag=!zy.cur] run function zy:network/signal
 tag @e[tag=zy.live] remove zy.live

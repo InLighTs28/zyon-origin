@@ -18,6 +18,7 @@ execute if score @s zy.mm matches 1 if entity @a[tag=zy.cur,limit=1,distance=..7
 execute if score @s zy.mm matches 2 unless entity @a[tag=zy.cur,limit=1,distance=..6] run scoreboard players set #dir zy.tmp 1
 execute if score @s zy.mm matches 2 if entity @a[tag=zy.cur,limit=1,distance=..3] run scoreboard players set #dir zy.tmp -1
 execute unless score #dir zy.tmp matches 0 run function zy:type/momentum/pull
-execute if score @s zy.mm matches 2 if score @a[tag=zy.cur,limit=1] zy.a16 matches 1 run effect give @e[type=#zy:hostile,tag=!zy.m,distance=..4] minecraft:slowness 1 1 true
-execute if score @s zy.mm matches 2 if score @a[tag=zy.cur,limit=1] zy.a16 matches 1 run effect give @e[type=#zy:hostile,tag=!zy.m,distance=..4] minecraft:weakness 1 0 true
-execute if score @s zy.mm matches 2 if score @a[tag=zy.cur,limit=1] zy.a16 matches 1 if entity @e[type=#zy:hostile,tag=!zy.m,distance=..4] run particle minecraft:dust{color:[0.25,0.61,1.0],scale:1.2} ~ ~0.2 ~ 2 0.1 2 0 12 force
+execute if score @s zy.mm matches 2 if score @a[tag=zy.cur,limit=1] zy.a16 matches 1 as @e[type=!#zy:inert,type=!player,tag=!zy.m,distance=..4] run function zy:util/foe_once
+execute if score @s zy.mm matches 2 if score @a[tag=zy.cur,limit=1] zy.a16 matches 1 run effect give @e[type=!#zy:inert,type=!player,tag=zy.foe,tag=!zy.m,distance=..4] minecraft:slowness 1 1 true
+execute if score @s zy.mm matches 2 if score @a[tag=zy.cur,limit=1] zy.a16 matches 1 run effect give @e[type=!#zy:inert,type=!player,tag=zy.foe,tag=!zy.m,distance=..4] minecraft:weakness 1 0 true
+execute if score @s zy.mm matches 2 if score @a[tag=zy.cur,limit=1] zy.a16 matches 1 if entity @e[type=!#zy:inert,type=!player,tag=zy.foe,tag=!zy.m,distance=..4] run particle minecraft:dust{color:[0.25,0.61,1.0],scale:1.2} ~ ~0.2 ~ 2 0.1 2 0 12 force

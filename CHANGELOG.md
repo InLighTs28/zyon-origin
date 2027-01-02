@@ -7,6 +7,36 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.0.0-beta.8] - 2027-01-02 · *Open Circuit*
+
+### Links that work from the first second
+- **DP** **Siphon and Life links were born closed.** A new link started with its gauges at 0 %, so nothing flowed until it was tuned with a Link Emitter. Every new link now opens at 100 %.
+- **DP** Life and Siphon were checked on every vanilla mob. Modded monsters are now recognised by their ability to attack: Perception reveals them instead of hiding them, and they count as hostile everywhere.
+- **DP** A sealed mob no longer despawns while it is linked.
+
+### Distance
+- **DP** **Links reach much further**: 16 to 64 blocks depending on your tier (was 8 to 24). The antenna augment adds 8 blocks.
+- **DP** A link now has a **tension**: the further the bearer, the weaker the signal, and the harder it breaks.
+- **DP** Longer reach for the Link Emitter, for remote contact (10 blocks) and for aimed shatter (96 blocks).
+- **DP** The first stage of the Relay Print can now be done at low tiers.
+
+### Shatter
+- **DP** **Every seal has its own shatter effect**: last gulp, stored wounds, electric discharge, lift and slingshot, toxic cloud, exposure, kept bonuses, recall. A stretched link hits harder.
+
+### Clearer
+- **DP** Padlocks leave the dial the moment a seal is unlocked.
+- **DP** Resonance is introduced once in chat, and a new badge says what it is and what feeds it.
+- **DP** The key of the Link View is announced with your real binding (Origins leaves it unbound by default).
+- **DP** The pact message shows once per network instead of at every seal.
+
+### Servers and large modpacks
+- **DP** A starving network still hurts, but it no longer kills you: it stops at 2 hearts.
+- **DP** Far fewer heavy reads of player data, which cost a lot when a modpack has thousands of recipes.
+- **DP** On servers with PvP off, wounds shared by Life now really reach players.
+- **DP** A lag spike is no longer taken for a teleport.
+
+---
+
 ## [1.0.0-beta.7] - 2027-01-02 · *Journey*
 
 ### Progression follows your adventure

@@ -12,10 +12,10 @@
 #   zy.tpz     réaction Ancre : Z mémorisé.
 
 # en tant que joueur scellé, chaque tick : un saut de 12 blocs ou plus en un tick = téléportation (toute origine, perles comprises)
-data modify storage zy:m tp set from entity @s Pos
-execute store result score #x zy.tmp run data get storage zy:m tp[0]
-execute store result score #y zy.tmp run data get storage zy:m tp[1]
-execute store result score #z zy.tmp run data get storage zy:m tp[2]
+execute at @s summon minecraft:marker run function zy:util/pos
+execute store result score #x zy.tmp run data get storage zy:m pos[0]
+execute store result score #y zy.tmp run data get storage zy:m pos[1]
+execute store result score #z zy.tmp run data get storage zy:m pos[2]
 execute if score @s zy.tpk matches 1 run function zy:multi/react/tp_cmp
 scoreboard players operation @s zy.tpx = #x zy.tmp
 scoreboard players operation @s zy.tpy = #y zy.tmp

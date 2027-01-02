@@ -146,7 +146,7 @@
         "\n",
         {
           "translate": "zy.cfg.k2",
-          "fallback": "▸ Primary key (hold 0.5 s): shatter the bearer you aim at (up to 48 m; otherwise right-click it)",
+          "fallback": "▸ Primary key (hold 0.5 s): shatter the bearer you aim at (up to 96 m; otherwise right-click it)",
           "color": "gray"
         },
         "\n",
@@ -1233,7 +1233,7 @@
       "type": "apoli:text",
       "text": {
         "translate": "zy.pr.relay.h2",
-        "fallback": "Keep a bearer sealed inside a village while you stand 100+ blocks away, 60 s.",
+        "fallback": "Keep a bearer sealed inside a village while you stand 64+ blocks away, 60 s.",
         "color": "#a8a8c0"
       },
       "x": 92,
@@ -1269,7 +1269,7 @@
       "type": "apoli:text",
       "text": {
         "translate": "zy.pr.relay.h3",
-        "fallback": "Keep a bearer sealed in a pillager outpost, trial chambers or woodland mansion while you stand 100+ blocks away, 60 s.",
+        "fallback": "Keep a bearer sealed in a pillager outpost, trial chambers or woodland mansion while you stand 64+ blocks away, 60 s.",
         "color": "#a8a8c0"
       },
       "x": 92,

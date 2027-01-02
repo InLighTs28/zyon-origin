@@ -10,4 +10,4 @@
 #   zy.alive   battement de cœur : remis à 40 par le pouvoir zy:engine, décompté chaque tick. À 0, l'origine est perdue.
 
 tag @s add zy.z
-scoreboard players set @s zy.alive 40
+scoreboard players set @s zy.alive 100

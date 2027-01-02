@@ -7,18 +7,19 @@
 #
 # Appelée par : zy:core/oath_end, zy:seal/shatter_logic
 # Scores :
-#   zy.tier    palier actuel, de 0 à 7. Il fixe le plafond de sceaux, la portée et la puissance.
-#   zy.pr3     Empreinte n° 3 (Élan) : 1 si obtenue. Elle débloque ce sceau.
-#   zy.pr4     Empreinte n° 4 (Altération) : 1 si obtenue. Elle débloque ce sceau.
-#   zy.esskeep Transfusion : ticks restants des bonus gardés après le retrait du sceau.
+#   zy.ten     sur un sceau : tension du lien, de 0 (proche) à 2 (tendu). Une rupture tendue frappe plus fort.
 
+scoreboard players set #tn zy.tmp 10
+execute if score @s zy.ten matches 1 run scoreboard players set #tn zy.tmp 15
+execute if score @s zy.ten matches 2 run scoreboard players set #tn zy.tmp 20
+execute if entity @s[tag=zy.s0] run function zy:type/siphon/release
 execute if entity @s[tag=zy.s1] run function zy:type/life/release
-execute if entity @s[tag=zy.s3] run particle dust{color:[0.25,0.61,1.00],scale:1.6} ~ ~1 ~ 0.5 0.5 0.5 0 40 normal
-execute if entity @s[tag=zy.s3] if score @a[tag=zy.cur,limit=1] zy.tier matches 4.. if score @a[tag=zy.cur,limit=1] zy.pr3 matches 1 run function zy:type/momentum/sling
-execute if entity @s[tag=zy.s4] if score @a[tag=zy.cur,limit=1] zy.tier matches 7.. if score @a[tag=zy.cur,limit=1] zy.pr4 matches 1 run function zy:type/alteration/release
+execute if entity @s[tag=zy.s2] run function zy:type/relay/release
+execute if entity @s[tag=zy.s3] run function zy:type/momentum/release
+execute if entity @s[tag=zy.s4] run function zy:type/alteration/burst
 execute if entity @s[tag=zy.s5] run function zy:type/perception/release
 execute if entity @s[tag=zy.s8] run function zy:type/perception/release
-execute if entity @s[tag=zy.s6] run scoreboard players set @a[tag=zy.cur,limit=1] zy.esskeep 200
+execute if entity @s[tag=zy.s6] run function zy:type/essence/release
 execute if entity @s[tag=zy.s7] run function zy:type/anchor/release
 playsound zy:seal.dissolve player @a ~ ~ ~ 0.9 1.5
 playsound zy:seal.shatter player @a ~ ~ ~ 0.8 1.6

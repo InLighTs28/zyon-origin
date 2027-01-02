@@ -3,7 +3,7 @@
 # Rupture au palier 7 : les effets néfastes du porteur éclatent sur tous les êtres à moins de 4 blocs (pas
 # toi).
 #
-# Appelée par : zy:seal/release
+# Appelée par : zy:type/alteration/burst
 
 # éclatement au palier 7 : les effets néfastes du porteur se répandent sur chaque être vivant à moins de 4 blocs (pas toi)
 scoreboard players set #rel zy.tmp 1

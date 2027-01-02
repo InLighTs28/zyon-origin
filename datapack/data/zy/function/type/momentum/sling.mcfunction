@@ -2,7 +2,7 @@
 #
 # Fronde (rupture, palier 4) : marque le porteur pour le pouvoir zy:sling, qui le projette.
 #
-# Appelée par : zy:seal/release
+# Appelée par : zy:type/momentum/release
 # Scores :
 #   zy.sling   1 quand le pouvoir zy:sling doit propulser le ZyoN (sceau d'Élan).
 

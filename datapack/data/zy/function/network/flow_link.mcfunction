@@ -16,8 +16,9 @@ execute store result storage zy:m c.h int 1 run scoreboard players get #h zy.tmp
 execute unless entity @e[tag=zy.up,limit=1] run function zy:network/cable_up with storage zy:m c
 execute unless entity @e[tag=zy.up,limit=1] run tag @a[tag=zy.cur] add zy.up
 function zy:network/flow_col
-scoreboard players set #b zy.tmp 64
+function zy:network/step_len
+scoreboard players set #b zy.tmp 42
 scoreboard players set #s zy.tmp 800
-execute positioned ~ ~0.15 ~ facing entity @e[tag=zy.up,limit=1,sort=nearest] feet positioned ^ ^ ^0.5 run function zy:network/flow_step
+execute positioned ~ ~0.15 ~ facing entity @e[tag=zy.up,limit=1,sort=nearest] feet positioned ^ ^ ^0.5 run function zy:network/flow_step with storage zy:m ls
 tag @e[tag=zy.up] remove zy.up
 tag @s remove zy.self

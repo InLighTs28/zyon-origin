@@ -4,15 +4,15 @@
 # resource) : ce fichier recopie chaque score utile dans sa ressource avec « apoli:resource operation ». Le
 # dessin lui-même est dans powers/hud/*.json.
 #
-# Appelée par : zy:dial/close, zy:dial/open, zy:emitter/fire, zy:hud/update, zy:input/act_clear, zy:input/charge_lost, et 4 autres
-# Scores : zy.view, zy.ntot, zy.count, zy.siphons, zy.food, zy.flux10, zy.res10, zy.rpct, zy.hold3, zy.hold,
+# Appelée par : zy:dial/close, zy:dial/open, zy:emitter/fire, zy:hud/update, zy:input/act_clear, zy:input/charge_lost, et 16 autres
+# Scores : zy.view, zy.ntot, zy.count, zy.siphons, zy.flux10, zy.food, zy.res10, zy.rpct, zy.hold3, zy.hold,
 # zy.charge, zy.cmode et 22 autres (définitions dans docs/GLOSSAIRE.md)
 
 scoreboard players set @s zy.view 1
 execute if entity @s[tag=zy.hudoff] run scoreboard players set @s zy.view 0
 scoreboard players operation @s zy.ntot = @s zy.count
 scoreboard players operation @s zy.ntot += @s zy.siphons
-execute store result score @s zy.food run data get entity @s foodLevel
+function zy:util/food
 scoreboard players operation @s zy.flux10 = @s zy.food
 scoreboard players set #k zy.tmp 2
 scoreboard players operation @s zy.flux10 /= #k zy.tmp

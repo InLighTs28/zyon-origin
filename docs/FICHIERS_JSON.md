@@ -177,7 +177,7 @@ Les pouvoirs Apoli de l'origine. Ce sont eux qui donnent la main aux fonctions.
 | `pact.json` | `apoli:multiple` | 3.5 Ko | La fenêtre du pacte (apoli:gui). |
 | `place.json` | `apoli:action_on_key_press` | 73.5 Ko | Touche principale : poser ou retirer un sceau (écrit zy.act). |
 | `pulse.json` | `apoli:active_self` | 5.8 Ko | L'Impulsion et le Serment : durées et recharge. |
-| `shatter.json` | `apoli:simple` | 0.8 Ko | Éclatement : décharge immédiate d'un sceau (description affichée). |
+| `shatter.json` | `apoli:simple` | 1.0 Ko | Éclatement : décharge immédiate d'un sceau (description affichée). |
 | `sight.json` | `apoli:entity_glow` | 0.2 Ko | Fait briller les êtres effacés pour le ZyoN. |
 | `sigilite.json` | `apoli:multiple` | 2.8 Ko | Sens de la Sigilite : seul un ZyoN tire des éclats des minerais de deepslate. |
 | `sling.json` | `apoli:action_over_time` | 0.6 Ko | Propulsion d'Élan : vélocité Apoli quand zy.sling vaut 1. |
@@ -288,7 +288,7 @@ Pages d'explication affichées dans l'écran de choix d'origine.
 | `forge.json` | `apoli:simple` | 7.8 Ko | Page d'explication dans l'écran d'origine : forge. |
 | `hud.json` | `apoli:simple` | 6.6 Ko | Page d'explication dans l'écran d'origine : hud. |
 | `network.json` | `apoli:simple` | 2.5 Ko | Page d'explication dans l'écran d'origine : network. |
-| `resonance.json` | `apoli:simple` | 1.5 Ko | Page d'explication dans l'écran d'origine : resonance. |
+| `resonance.json` | `apoli:simple` | 2.0 Ko | Page d'explication dans l'écran d'origine : resonance. |
 | `seals.json` | `apoli:simple` | 1.5 Ko | Page d'explication dans l'écran d'origine : seals. |
 | `sync.json` | `apoli:simple` | 1.5 Ko | Page d'explication dans l'écran d'origine : sync. |
 
@@ -320,9 +320,14 @@ Conditions réutilisables, lues par `execute if predicate`.
 
 | Fichier | Type | Taille | Rôle |
 |---|---|---|---|
+| `airborne.json` |  | 0.1 Ko | *à décrire* |
 | `chance_3.json` |  | 0.1 Ko | Tirage au hasard : 3 % de chance. |
 | `chance_50.json` |  | 0.1 Ko | Tirage au hasard : 50 % de chance. |
 | `chance_8.json` |  | 0.1 Ko | Tirage au hasard : 8 % de chance. |
+| `flying.json` |  | 0.1 Ko | *à décrire* |
+| `fx_dolphins_grace.json` |  | 0.1 Ko | *à décrire* |
+| `fx_fire_resistance.json` |  | 0.1 Ko | *à décrire* |
+| `fx_hero_of_the_village.json` |  | 0.2 Ko | *à décrire* |
 | `on_fire.json` |  | 0.1 Ko | L'entité est en feu. |
 | `prog_city.json` |  | 0.1 Ko | *à décrire* |
 | `prog_dark.json` |  | 0.1 Ko | Le joueur est dans le noir (Empreinte de la Perception). |
@@ -417,9 +422,10 @@ Familles d'entités utilisées par les fonctions (`type=#zy:…`).
 | Fichier | Type | Taille | Rôle |
 |---|---|---|---|
 | `aquatic.json` |  | 0.3 Ko | Créatures aquatiques. |
+| `calm.json` |  | 0.7 Ko | *à décrire* |
 | `colossus.json` |  | 0.3 Ko | Grandes créatures (capacité de Siphon plus haute). |
 | `fireproof.json` |  | 0.2 Ko | Créatures insensibles au feu. |
 | `flying.json` |  | 0.3 Ko | Créatures volantes. |
-| `hostile.json` |  | 0.8 Ko | Monstres hostiles. |
+| `hostile.json` |  | 1.3 Ko | Monstres hostiles. |
 | `inert.json` |  | 0.8 Ko | Entités qu'on ne peut pas sceller (objets, projectiles, affichages…). |
 | `teleporters.json` |  | 0.1 Ko | Créatures qui se téléportent (portée de l'Ancre doublée). |

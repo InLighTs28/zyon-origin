@@ -14,9 +14,9 @@ tag @e[tag=zy.owned,tag=zy.xtp] add zy.far
 tag @e[tag=zy.owned] remove zy.xfire
 tag @e[tag=zy.owned,tag=zy.xfp] add zy.xfire
 tag @e[tag=zy.owned,type=#zy:fireproof] add zy.xfire
-execute as @e[tag=zy.owned,tag=!zy.xfire] if data entity @s active_effects[{id:"minecraft:fire_resistance"}] run tag @s add zy.xfire
+execute as @e[tag=zy.owned,tag=!zy.xfire] if predicate zy:fx_fire_resistance run tag @s add zy.xfire
 # planeurs (élytres ou pouvoir de vol) : l'Élan laisse leur vol tranquille
-tag @a[tag=zy.owned,nbt={FallFlying:1b}] add zy.glide
+execute as @a[tag=zy.owned] if predicate zy:flying if entity @s[nbt={FallFlying:1b}] run tag @s add zy.glide
 # êtres invisibles sous Perception : révélés (contour lumineux, tout ZyoN voit à travers)
 execute as @e[tag=zy.mine,tag=zy.s5,tag=zy.xinv,tag=!zy.ghosted,tag=!zy.resist] at @s run function zy:multi/react/reveal
 execute as @e[tag=zy.mine,tag=zy.s8,tag=zy.xinv,tag=!zy.ghosted,tag=!zy.resist] at @s run function zy:multi/react/reveal

@@ -12,7 +12,7 @@
 
 execute as @a[tag=zy.owned] run function zy:type/momentum/untag
 execute as @e[tag=zy.mine,tag=zy.s3,tag=!zy.cur,tag=!zy.resist,scores={zy.o3=1..}] at @s run function zy:type/momentum/drift
-execute if score @s zy.tier matches 6.. if score @s zy.pr3 matches 1 if predicate zy:sneaking if entity @s[nbt={OnGround:0b}] run effect give @e[tag=zy.mine,tag=zy.s3,tag=!zy.cur,tag=!zy.resist,scores={zy.o3=1..}] minecraft:levitation 1 1 true
+execute if score @s zy.tier matches 6.. if score @s zy.pr3 matches 1 if predicate zy:sneaking if predicate zy:airborne run effect give @e[tag=zy.mine,tag=zy.s3,tag=!zy.cur,tag=!zy.resist,scores={zy.o3=1..}] minecraft:levitation 1 1 true
 scoreboard players set @s zy.gld 0
-execute if items entity @s armor.chest minecraft:elytra store result score @s zy.gld if entity @s[nbt={FallFlying:1b}]
+execute if items entity @s armor.chest minecraft:elytra if predicate zy:flying store result score @s zy.gld if entity @s[nbt={FallFlying:1b}]
 function zy:hud/update

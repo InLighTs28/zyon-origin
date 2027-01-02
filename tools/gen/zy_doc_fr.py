@@ -1930,3 +1930,33 @@ D("type/life/tick", "Sceau de Vie, à chaque tick : lit les PV des porteurs et r
   "jamais (type/life/spread l'exclut des receveurs). Un porteur qui reçoit sa part relit ses PV dans type/life/receive.")
 SCORES["zy.p3"] = "option du réseau, Vie : 0 liée (tu envoies et tu reçois), 1 isolée = sens unique (tu envoies tes blessures, tu ne reçois rien)."
 D("link/opt/p3", "Option de la Vie : toi lié au partage des blessures (envoi et réception), ou isolé (envoi seul).")
+
+# ------------------------------------------------------------------ zy_links.py
+D("seal/chan", "Ouvre toutes les jauges d'un nouveau porteur à 100 % dès la pose. Lire un score absent avec « operation » le "
+  "crée à 0 : sans cette ligne, l'affichage du lien fermait les jauges avant seal/wear.", "en tant que le porteur")
+D("seal/keep", "Empêche un porteur de disparaître naturellement tant qu'il est scellé (tag zy.keep).", "en tant que le porteur")
+D("seal/unkeep", "Rend au porteur sa disparition naturelle quand le sceau est retiré.", "en tant que le porteur")
+D("util/foe", "Marque un être dangereux (tag zy.foe) : hostiles connus, puis tout être moddé qui sait attaquer et n'est pas "
+  "apprivoisé. Les animaux vanilla qui se défendent sont dans #zy:calm.", "en tant que l'être à juger")
+D("network/tension", "Tension de chaque lien selon la distance au ZyoN, par tiers de portée. Macro : $(t1), $(t2).")
+D("network/step_len", "Longueur d'un pas de câble selon la distance : 40 pas au plus, quelle que soit la portée.")
+D("type/siphon/release", "Rupture du Siphon : le ZyoN reprend une gorgée de ce que la source a déjà donné, la source s'effondre (Lenteur, Faiblesse).", "en tant que le porteur")
+D("type/relay/release", "Rupture du Relais : décharge sur les hostiles à 6 blocs, et les autres liens regagnent 30 s.", "en tant que le porteur")
+D("type/relay/mend", "Rend 30 s d'intégrité à un lien (120 au plus).", "en tant que le porteur")
+D("type/relay/arc", "Arc électrique sur un hostile. Macro : $(d) dégâts.", "en tant que l'hostile")
+D("type/momentum/release", "Rupture de l'Élan : le porteur est soulevé, puis projeté à partir du palier 4.", "en tant que le porteur")
+D("type/alteration/burst", "Rupture de l'Altération : nuage toxique sur les hostiles proches, et partage des effets au palier 7.", "en tant que le porteur")
+D("type/essence/release", "Rupture de la Transfusion : les bonus restent 10 s, 15 ou 20 s si le lien était tendu.", "en tant que le porteur")
+D("prog/res_intro", "Présente la Résonance au joueur, une seule fois, quand elle bouge pour la première fois.")
+SCORES["zy.ten"] = "sur un sceau : tension du lien, de 0 (proche) à 2 (tendu). Une rupture tendue frappe plus fort."
+SCORES["zy.rtu"] = "1 quand la Résonance a été présentée au joueur (une seule fois)."
+SCORES["zy.gv0"] = "sur une source : Flux déjà donné au moment de la pose du sceau (la rupture du Siphon ne compte que la suite)."
+D("util/pos", "Copie la position d'un repère invisible posé sur un joueur, puis le retire : bien moins cher que lire le NBT du joueur, très lourd dans un gros modpack.", "en tant que le repère (marker)")
+D("util/food", "Met à jour zy.food depuis le critère du jeu ; ne lit le NBT que si le critère n'a pas encore de valeur.")
+D("util/foe_once", "Comme util/foe, mais une seule fois par être (tag zy.fok), pour les vérifications répétées.", "en tant que l'être à juger")
+D("prog/key_intro", "Présente une seule fois la touche de la Vue du réseau, avec l'attribution réelle du joueur.")
+SCORES["zy.fdc"] = "points de faim du joueur, tenus à jour par le jeu (évite de lire son NBT)."
+SCORES["zy.vit"] = "cœurs du joueur en PV entiers, tenus à jour par le jeu (évite de lire son NBT)."
+SCORES["zy.vik"] = "dernière valeur de zy.vit déjà traitée par le sceau de Vie."
+SCORES["zy.pkm"] = "sur un joueur scellé : ZyoN dont il a déjà vu le message de pacte."
+SCORES["zy.rtk"] = "1 quand la touche de la Vue du réseau a été présentée au joueur."

@@ -229,15 +229,15 @@ Effets visuels et sonores.
 
 | Fonction | Rôle | Appelée par |
 |---|---|---|
-| `zy:fx/scan/alteration` | Dessine au sol le cercle de balayage coloré du sceau alteration (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/alteration |
-| `zy:fx/scan/anchor` | Dessine au sol le cercle de balayage coloré du sceau anchor (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/anchor |
+| `zy:fx/scan/alteration` | Dessine au sol le cercle de balayage coloré du sceau alteration (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/alteration, zy:type/alteration/burst |
+| `zy:fx/scan/anchor` | Dessine au sol le cercle de balayage coloré du sceau anchor (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/anchor, zy:type/anchor/release |
 | `zy:fx/scan/erase` | Dessine au sol le cercle de balayage coloré du sceau erase (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/erase |
-| `zy:fx/scan/essence` | Dessine au sol le cercle de balayage coloré du sceau essence (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/essence |
-| `zy:fx/scan/life` | Dessine au sol le cercle de balayage coloré du sceau life (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/life |
-| `zy:fx/scan/momentum` | Dessine au sol le cercle de balayage coloré du sceau momentum (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/momentum |
-| `zy:fx/scan/relay` | Dessine au sol le cercle de balayage coloré du sceau relay (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/relay |
-| `zy:fx/scan/reveal` | Dessine au sol le cercle de balayage coloré du sceau reveal (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/reveal |
-| `zy:fx/scan/siphon` | Dessine au sol le cercle de balayage coloré du sceau siphon (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/siphon |
+| `zy:fx/scan/essence` | Dessine au sol le cercle de balayage coloré du sceau essence (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/essence, zy:type/essence/release |
+| `zy:fx/scan/life` | Dessine au sol le cercle de balayage coloré du sceau life (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/life, zy:type/life/release |
+| `zy:fx/scan/momentum` | Dessine au sol le cercle de balayage coloré du sceau momentum (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/momentum, zy:type/momentum/release |
+| `zy:fx/scan/relay` | Dessine au sol le cercle de balayage coloré du sceau relay (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/relay, zy:type/relay/release |
+| `zy:fx/scan/reveal` | Dessine au sol le cercle de balayage coloré du sceau reveal (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/reveal, zy:type/perception/release |
+| `zy:fx/scan/siphon` | Dessine au sol le cercle de balayage coloré du sceau siphon (une particule par point du cercle, coordonnées précalculées par le générateur : un cercle en mcfunction, c'est simplement une liste de points). | zy:seal/apply/siphon, zy:type/siphon/release |
 | `zy:fx/tag_mine` | Marque (zy.fxt) les sceaux actifs du joueur pour un effet visuel. | pouvoir fx/ambient |
 
 ## `hud/`
@@ -270,7 +270,7 @@ Affichage tête haute : calcul des valeurs, envoi aux ressources Apoli, chronos 
 | `zy:hud/plate_lookup` | Table « numéro de notification → largeur de la plaque en pixels » (#pw), calculée par zy_plate.py en mesurant le texte anglais et français. Une table de « return run » est la façon la plus rapide de faire un switch en mcfunction. | zy:hud/plate_new |
 | `zy:hud/plate_new` | Nouvelle notification : remet l'animation à zéro et cherche la largeur de la plaque. | zy:hud/plate |
 | `zy:hud/plate_off` | Aucune notification : cache la plaque. | zy:hud/plate |
-| `zy:hud/state` | Envoie l'état du ZyoN au HUD. Le HUD est dessiné par Apoli à partir de « ressources » (pouvoirs de type resource) : ce fichier recopie chaque score utile dans sa ressource avec « apoli:resource operation ». Le dessin lui-même est dans powers/hud/*.json. | zy:dial/close, zy:dial/open, zy:emitter/fire, zy:hud/update, zy:input/act_clear, zy:input/charge_lost, et 4 autres |
+| `zy:hud/state` | Envoie l'état du ZyoN au HUD. Le HUD est dessiné par Apoli à partir de « ressources » (pouvoirs de type resource) : ce fichier recopie chaque score utile dans sa ressource avec « apoli:resource operation ». Le dessin lui-même est dans powers/hud/*.json. | zy:dial/close, zy:dial/open, zy:emitter/fire, zy:hud/update, zy:input/act_clear, zy:input/charge_lost, et 16 autres |
 | `zy:hud/update` | Recalcule les pourcentages du HUD (Résonance dans le palier, jauge du sceau, Impulsion / Serment) puis appelle hud/state. | zy:core/death, zy:core/half, zy:core/pulse, zy:core/sever, zy:debug/reset, zy:debug/seal_dummies, et 21 autres |
 
 ## `input/`
@@ -518,6 +518,8 @@ Le réseau : propagation par sauts, Relais, câbles, signal, surcharge.
 | `zy:network/signal` | Force du signal d'un porteur : baisse de 20 % par saut (10 % avec l'augmentation Antenne). | zy:network/links |
 | `zy:network/sleep` | Le porteur sort de portée : son sceau s'endort (tag zy.dormant), il ne coûte ni ne rapporte plus. | zy:core/critical, zy:debug/collapse, zy:network/links |
 | `zy:network/spread` | Un saut de propagation : tout porteur à portée (zy.range) d'un porteur relié, ou à portée relayée (r2) d'un Relais relié, rejoint le réseau. Fonction à macro : $(r) et $(r2) viennent du stockage zy:m r. | zy:network/links |
+| `zy:network/step_len` | Longueur d'un pas de câble selon la distance : 40 pas au plus, quelle que soit la portée. | zy:network/cable, zy:network/flow_link |
+| `zy:network/tension` | Tension de chaque lien selon la distance au ZyoN, par tiers de portée. Macro : $(t1), $(t2). | zy:network/links |
 | `zy:network/wake` | Le porteur revient à portée : son sceau se réveille et reprend ses PV de référence. | zy:network/links |
 
 ## `origin/`
@@ -607,6 +609,7 @@ Progression : Empreintes, découvertes, usure du Siphon, clefs de l'arbre.
 | `zy:prog/key/burst` | Clef Surcharge : la charge en réserve déclenche l'Impulsion pendant sa recharge. | zy:core/pulse_logic |
 | `zy:prog/key/overcharge` | Clef Surcharge : 3 Flux de surplus rechargent l'Impulsion 10 s plus vite, ou mettent une deuxième charge en réserve. | zy:type/siphon/overflow |
 | `zy:prog/key/vital` | Clef Écho vital : tu récupères un tiers de ce que la Vie a donné à l'allié (pouvoir zy:prog/keyheal). | zy:prog/heal |
+| `zy:prog/key_intro` | Présente une seule fois la touche de la Vue du réseau, avec l'attribution réelle du joueur. | zy:prog/second |
 | `zy:prog/kill_unseen` | Un être invisible ou effacé a été tué (progrès caché zy:disc/kill_unseen) : Empreinte de Perception. Le progrès est révoqué pour pouvoir resservir. | — |
 | `zy:prog/migrate` | Une seule fois par ZyoN (zy.prv) : donne les Empreintes que son ancien palier donnait avant leur arrivée, sans notifications en rafale. Exemple de migration de sauvegarde après un changement de règles. | zy:prog/second |
 | `zy:prog/pearl_check` | Quelques secondes plus tard : arrivé à 30 blocs ou plus ? Empreinte de l'Ancre. | zy:prog/detect |
@@ -637,6 +640,7 @@ Progression : Empreintes, découvertes, usure du Siphon, clefs de l'arbre.
 | `zy:prog/print/weak5` | L'exploit de l'Empreinte n° 5 a été réussi sous le palier requis : rien n'est enregistré, notification « signal trop faible » une seule fois par palier (zy.pwt), puis 60 s sans nouvel essai (zy.pc5). | zy:prog/print/tr5 |
 | `zy:prog/print/weak6` | L'exploit de l'Empreinte n° 6 a été réussi sous le palier requis : rien n'est enregistré, notification « signal trop faible » une seule fois par palier (zy.pwt), puis 60 s sans nouvel essai (zy.pc6). | zy:prog/print/tr6 |
 | `zy:prog/print/weak7` | L'exploit de l'Empreinte n° 7 a été réussi sous le palier requis : rien n'est enregistré, notification « signal trop faible » une seule fois par palier (zy.pwt), puis 60 s sans nouvel essai (zy.pc7). | zy:prog/print/tr7 |
+| `zy:prog/res_intro` | Présente la Résonance au joueur, une seule fois, quand elle bouge pour la première fois. | zy:prog/second |
 | `zy:prog/second` | Progression, chaque seconde : migration unique des anciens ZyoN, remboursement unique de l'arbre, détection des Empreintes, exploration, usure du Siphon. | zy:core/second |
 | `zy:prog/siph_res` | Résonance tirée d'une source de Siphon, réduite par l'usure : #g × (100 − usure %) / 100. | zy:type/siphon/second |
 | `zy:prog/status` | /trigger zy.cfg set 8 : bilan de progression dans le chat. | zy:cfg/run |
@@ -710,6 +714,7 @@ Les sceaux : vérifications avant la pose, pose, mesure du porteur, retrait.
 | `zy:seal/apply/relay` | Pose le sceau relay : tag de type zy.s<n>, cercle de balayage coloré, son et réglages propres à ce sceau. | zy:seal/apply |
 | `zy:seal/apply/reveal` | Pose le sceau reveal : tag de type zy.s<n>, cercle de balayage coloré, son et réglages propres à ce sceau. | zy:seal/apply |
 | `zy:seal/apply/siphon` | Pose le sceau siphon : tag de type zy.s<n>, cercle de balayage coloré, son et réglages propres à ce sceau. | zy:seal/apply |
+| `zy:seal/chan` | Ouvre toutes les jauges d'un nouveau porteur à 100 % dès la pose. Lire un score absent avec « operation » le crée à 0 : sans cette ligne, l'affichage du lien fermait les jauges avant seal/wear. | zy:seal/new, zy:seal/wear |
 | `zy:seal/check_owner` | Si le propriétaire du sceau n'est plus connecté, retire le sceau. | zy:global_second |
 | `zy:seal/clear` | Retire complètement tous les sceaux d'un être : tags, scores, effets, anneaux. C'est la fonction de nettoyage à appeler dans tous les cas de fin. | zy:core/blackout, zy:core/death, zy:core/oath_end, zy:core/remove, zy:core/sever, zy:debug/reset, et 12 autres |
 | `zy:seal/clear_if_empty` | Nettoie l'être s'il ne porte plus aucun sceau. | — |
@@ -717,6 +722,7 @@ Les sceaux : vérifications avant la pose, pose, mesure du porteur, retrait.
 | `zy:seal/dissolve_all` | Dissolution complète, avec ouverture et fermeture du contexte. | pouvoir place, zy:debug/clear |
 | `zy:seal/has_it` | Le sceau sélectionné est-il déjà sur la cible ? (#d = 1 si oui). | zy:seal/place_check |
 | `zy:seal/has_it_self` | Même question, vue depuis l'être lui-même. | zy:debug/force_apply |
+| `zy:seal/keep` | Empêche un porteur de disparaître naturellement tant qu'il est scellé (tag zy.keep). | zy:seal/new |
 | `zy:seal/measure` | Mesure la demi-largeur de la hitbox de l'être, au vingtième de bloc, pour adapter la taille de l'anneau. Astuce : @s[dx=0,dy=0,dz=0] ne réussit que si la hitbox touche le volume testé ; on décale le volume de 0,05 en 0,05 et on garde le dernier qui touche. | zy:seal/new |
 | `zy:seal/new` | Premier sceau sur cet être : le mesure, lui donne le tag zy.m et un identifiant unique zy.uid. | zy:seal/apply |
 | `zy:seal/place` | Pose d'un sceau : ouvre le contexte, compte, vérifie, ferme. | zy:seal/place_self, zy:seal/touch |
@@ -731,6 +737,7 @@ Les sceaux : vérifications avant la pose, pose, mesure du porteur, retrait.
 | `zy:seal/shatter_logic` | Rien de visé = tout dissoudre ; pas à toi = refus ; sinon effet de rupture puis retrait. | zy:seal/shatter |
 | `zy:seal/stack` | Compte combien de sceaux porte cet être (zy.stack). | zy:debug/force_apply, zy:link/bopt/t5, zy:link/bopt/t8, zy:link/read, zy:network/overload_check, zy:seal/apply, et 1 autres |
 | `zy:seal/touch` | Main chargée qui touche un être : réussit un événement réseau s'il y en a un, sinon pose (charge de sceau) ou brise (charge de rupture). | pouvoir place, pouvoir touch, pouvoir touch_through, zy:aim/shatter, zy:emitter/apply |
+| `zy:seal/unkeep` | Rend au porteur sa disparition naturelle quand le sceau est retiré. | zy:seal/clear |
 | `zy:seal/wear` | Usure d'un sceau, chaque seconde : l'intégrité baisse (deux fois plus vite pendant la Dérive) ; à 20 s, avertissement ; à 0, effondrement. Les premières lignes donnent leur valeur par défaut aux canaux qui n'existent pas encore. | zy:core/pressure |
 
 ## `sigilite/`
@@ -785,12 +792,13 @@ Ce que fait chaque type de sceau, un sous-dossier par sceau.
 | Fonction | Rôle | Appelée par |
 |---|---|---|
 | `zy:type/alteration/apply` | Macro : « effect give @s $(id) $(sec) $(amp) ». | zy:type/alteration/give |
+| `zy:type/alteration/burst` | Rupture de l'Altération : nuage toxique sur les hostiles proches, et partage des effets au palier 7. | zy:seal/release |
 | `zy:type/alteration/cat` | Lit la catégorie de l'effet dans la table zy:alt cat (posée par load). Macro : $(id). | zy:type/alteration/pick |
 | `zy:type/alteration/each` | Parcourt la liste zy:alt fx élément par élément : prend le premier, le retire, le traite, se rappelle. C'est la façon standard d'itérer sur une liste NBT en mcfunction. | zy:type/alteration/source |
 | `zy:type/alteration/give` | Porteur qui reçoit : calcule la durée (ticks × ENTRÉE/4 × SORTIE/4) et donne l'effet. | zy:type/alteration/pick |
 | `zy:type/alteration/ignite` | Propage le feu au porteur (sauf être immunisé au feu, voir multi/react). | zy:type/alteration/second |
 | `zy:type/alteration/pick` | Décide si cet effet est partagé selon sa catégorie (1 néfaste, 2 bénéfique, 3 jamais, 0 inconnu = effet moddé, partagé seulement en mode TOUS) et l'option du réseau. | zy:type/alteration/each |
-| `zy:type/alteration/release` | Rupture au palier 7 : les effets néfastes du porteur éclatent sur tous les êtres à moins de 4 blocs (pas toi). | zy:seal/release |
+| `zy:type/alteration/release` | Rupture au palier 7 : les effets néfastes du porteur éclatent sur tous les êtres à moins de 4 blocs (pas toi). | zy:type/alteration/burst |
 | `zy:type/alteration/second` | Altération, chaque seconde : chaque porteur qui ENVOIE partage ses effets réels (même ceux d'autres mods) avec chaque porteur qui REÇOIT. Copie = même niveau, durée × ENTRÉE/4 × SORTIE/4 (60 s max). La source garde son effet ; les effets à particules cachées ne sont pas repartagés (sinon boucle). | zy:core/second |
 | `zy:type/alteration/source` | Porteur qui envoie : copie sa liste d'effets (active_effects) dans le stockage zy:alt fx. | zy:type/alteration/release, zy:type/alteration/second |
 | `zy:type/anchor/release` | Rupture de l'Ancre : le porteur est rappelé devant toi, ou échange sa place avec toi (option, palier 7 et Empreinte). | zy:seal/release |
@@ -806,6 +814,7 @@ Ce que fait chaque type de sceau, un sous-dossier par sceau.
 | `zy:type/essence/clean` | Retire tous les modificateurs de Transfusion du ZyoN. | zy:core/oath_end, zy:core/remove, zy:core/sever, zy:debug/reset, zy:origin/wipe, zy:type/essence/second |
 | `zy:type/essence/drain` | Tu reçois : chaque porteur cède une part de sa statistique, du plus proche au plus loin, jusqu'à ton plafond (+6 armure, +2 attaque, +6 PV au palier 6). | zy:type/essence/second |
 | `zy:type/essence/give` | Un porteur reçoit de ta réserve (mode soutien). | zy:type/essence/support |
+| `zy:type/essence/release` | Rupture de la Transfusion : les bonus restent 10 s, 15 ou 20 s si le lien était tendu. | zy:seal/release |
 | `zy:type/essence/second` | Transfusion, chaque seconde, à somme nulle : ce qu'un être gagne, un autre le perd. Calcule ce que tu gagnes (#ta armure, #tt attaque, #th PV max, en centièmes ; négatif si tu donnes) puis l'applique. | zy:core/second |
 | `zy:type/essence/support` | Transfusion posée sur toi-même : c'est toi qui DONNES. Ta réserve est partagée entre tes autres porteurs de Transfusion, du plus proche au plus loin. | zy:type/essence/second |
 | `zy:type/essence/take` | Part cédée par un porteur : statistique × efficacité × ENTRÉE/4 × débit, sans dépasser ce qu'il reste du plafond. Ce qu'il donne déjà est rajouté pour lire sa vraie valeur. | zy:type/essence/drain |
@@ -829,8 +838,9 @@ Ce que fait chaque type de sceau, un sous-dossier par sceau.
 | `zy:type/momentum/drift` | Toutes les demi-secondes : décide d'attirer (#dir 1) ou de repousser (#dir -1) le porteur selon son mode (attirer au-delà de 4 m, repousser sous 7 m, laisse entre 3 et 6 m). | zy:core/half |
 | `zy:type/momentum/gain` | Applique au ZyoN le bonus de vitesse (zy:momentum_gain). Les valeurs d'attribut sont décimales : util/dec4 fabrique le texte, une macro l'injecte. | zy:type/momentum/second |
 | `zy:type/momentum/pull` | Pousse le porteur vers le ZyoN ou à l'opposé, sans dégât ni agressivité. Créature : on pose un marqueur à 1 bloc dans la direction du ZyoN pour obtenir un vecteur, puis on écrit Motion. Joueur : Motion ne marche pas, on pose un tag lu par le pouvoir zy:momentum_drift (apoli:add_velocity). | zy:type/momentum/drift |
+| `zy:type/momentum/release` | Rupture de l'Élan : le porteur est soulevé, puis projeté à partir du palier 4. | zy:seal/release |
 | `zy:type/momentum/second` | Élan, chaque seconde : chaque porteur cède jusqu'à 30 % de sa vitesse (× efficacité × ENTRÉE), le ZyoN la gagne, du plus proche au plus loin, jusqu'à +30 %. À somme nulle. | zy:core/second |
-| `zy:type/momentum/sling` | Fronde (rupture, palier 4) : marque le porteur pour le pouvoir zy:sling, qui le projette. | zy:seal/release |
+| `zy:type/momentum/sling` | Fronde (rupture, palier 4) : marque le porteur pour le pouvoir zy:sling, qui le projette. | zy:type/momentum/release |
 | `zy:type/momentum/sling_done` | Fin de la fronde : retire les marques. | pouvoir sling |
 | `zy:type/momentum/tag_pull` | Joueur porteur : tag d'attraction zy.mp1 … mp4 selon la force (SORTIE). | zy:type/momentum/pull |
 | `zy:type/momentum/tag_push` | Joueur porteur : tag de répulsion zy.mq1 … mq4 selon la force. | zy:type/momentum/pull |
@@ -841,7 +851,11 @@ Ce que fait chaque type de sceau, un sous-dossier par sceau.
 | `zy:type/perception/ghost` | Premier passage en mode effacé : accorde le pouvoir zy:erased. | zy:type/perception/erase |
 | `zy:type/perception/release` | Rupture d'une Perception : l'être brille 10 s et est aveuglé 2 s. | zy:seal/release |
 | `zy:type/perception/reveal` | Révéler, chaque seconde : l'être brille et perd son invisibilité. | zy:core/second |
+| `zy:type/relay/arc` | Arc électrique sur un hostile. Macro : $(d) dégâts. | zy:type/relay/release |
+| `zy:type/relay/mend` | Rend 30 s d'intégrité à un lien (120 au plus). | zy:type/relay/release |
+| `zy:type/relay/release` | Rupture du Relais : décharge sur les hostiles à 6 blocs, et les autres liens regagnent 30 s. | zy:seal/release |
 | `zy:type/siphon/overflow` | 3 Flux de surplus à faim pleine : bouclier d'Absorption (palier 5+), et clef Surcharge. | zy:core/second |
+| `zy:type/siphon/release` | Rupture du Siphon : le ZyoN reprend une gorgée de ce que la source a déjà donné, la source s'effondre (Lenteur, Faiblesse). | zy:seal/release |
 | `zy:type/siphon/second` | Siphon, chaque seconde : la source donne du Flux au ZyoN (selon son ENTRÉE) et le paie : Faiblesse et Lenteur pour une créature, Faim pour un joueur. Le surplus à Flux plein s'accumule (zy.ovf). | zy:core/second |
 | `zy:type/siphon/yield` | Rendement d'une source, en dixièmes de point de faim par seconde (#g) : plus pour un monstre, beaucoup plus pour un colosse, réduit par la fatigue de la source (#fat %). Partagé avec l'affichage du régleur (link/val/siphon) : une seule formule pour l'effet et l'affichage. | zy:link/val/siphon, zy:type/siphon/second |
 
@@ -861,3 +875,7 @@ Petits outils réutilisables (conversion en texte décimal, etc.).
 | `zy:util/dec_nopad` | Écrit « $(w).$(f) ». Macro. | zy:util/dec |
 | `zy:util/dec_pad` | Écrit « $(w).0$(f) » (partie décimale sur un seul chiffre). Macro. | zy:util/dec |
 | `zy:util/dec_signed` | Comme util/dec, mais accepte les nombres négatifs. | zy:ring/offset, zy:type/essence/bset, zy:type/essence/update/arm, zy:type/essence/update/atk, zy:type/essence/update/hp |
+| `zy:util/foe` | Marque un être dangereux (tag zy.foe) : hostiles connus, puis tout être moddé qui sait attaquer et n'est pas apprivoisé. Les animaux vanilla qui se défendent sont dans #zy:calm. | zy:seal/chan, zy:type/alteration/burst, zy:type/anchor/release, zy:type/perception/release, zy:type/relay/release, zy:util/foe_once |
+| `zy:util/foe_once` | Comme util/foe, mais une seule fois par être (tag zy.fok), pour les vérifications répétées. | zy:core/signature, zy:type/momentum/drift |
+| `zy:util/food` | Met à jour zy.food depuis le critère du jeu ; ne lit le NBT que si le critère n'a pas encore de valeur. | zy:core/pulse_logic, zy:core/second, zy:hud/state |
+| `zy:util/pos` | Copie la position d'un repère invisible posé sur un joueur, puis le retire : bien moins cher que lire le NBT du joueur, très lourd dans un gros modpack. | zy:multi/react/tp, zy:prog/pearl_check, zy:prog/pearl_start, zy:ring/seat |

@@ -1,6 +1,6 @@
 # ZyoN — récap pour reprendre le projet
 
-*État : version publiée = **1.0.0-beta.7** (02/01/2027), publiée **sans test en jeu confirmé**. Les sections 4 à 4 sexies ont été écrites avant leur publication : tout y est publié.*
+*État : version publiée = **1.0.0-beta.8** (02/01/2027), testée sur un serveur NeoForge automatisé, **sans test en jeu confirmé**. Les sections 4 à 4 sexies ont été écrites avant leur publication : tout y est publié.*
 
 ## 1. Où sont les choses
 
@@ -36,7 +36,7 @@ Python avec PIL : `C:\Users\chris\AppData\Local\Programs\Python\Python313\python
 
 Ordre (re-lançable) :
 ```
-zy_doc --retirer → zy_tuner → zy_events → zy_sigils → zy_redesign → zy_plate → zy_beta4 → zy_multi → zy_prints → zy_aim → zy_list → zy_fixes → zy_doc → zy_check
+zy_doc --retirer → zy_tuner → zy_events → zy_sigils → zy_redesign → zy_plate → zy_beta4 → zy_multi → zy_prints → zy_aim → zy_list → zy_fixes → zy_links → zy_doc → zy_check
 ```
 - `zy_doc.py` (textes dans `zy_doc_fr.py`) ajoute la documentation pédagogique en français : en-tête `#>` de chaque fonction, notes, traduction des commentaires, définition de chaque score dans `load`, pages `docs/GLOSSAIRE.md`, `docs/FONCTIONS.md`, `docs/FICHIERS_JSON.md`. Il vérifie qu'aucune ligne de commande ne change et supprime les 10 fichiers morts (doublons français). `zy_doc.py --retirer`, en tête de chaîne, remet les fichiers exactement comme les générateurs les écrivent (leurs ancres restent valables). Un nouveau générateur se place avant `zy_doc` ; ses fonctions et scores sont à décrire dans `zy_doc_fr.py` (le bilan de zy_doc liste ce qui manque). Guide de lecture : `docs/GUIDE_LECTURE.md`.
 - `zy_rework.py` **plante maintenant si on le relance** (vieux patch d'Altération) : ne plus le lancer, ses effets sont déjà dans les packs.
@@ -119,6 +119,19 @@ Lancé après `zy_list`, avant `zy_doc`. Ré-exécutable (vérifié : deux passa
 - **Cadre néon de la page** (11/12, publié en beta.7) : la beta.5 l'avait fait disparaître avec le modèle d'icône. `zy_fixes` le recompose dans `textures/gui/origin/border.png` (bordure + plaque de nom + cadre 2×, sources dans `tools/gen/assets/origin_page/`) et rend `name_plate.png` transparente. Rendu identique pixel pour pixel à la beta.4, sans toucher à l'icône de la grille.
 - **Piège** : `zy_tuner` reconstruit `emitter/tier` en jetant toute ligne qui contient `zy.mtier` ; la sortie anticipée de `zy_fixes` est donc ré-insérée à chaque passage (ne pas la transformer en patch à marqueur).
 - **Textes à ajouter dans les lang (en/fr)** : `zy.cfg.k15`, `zy.cfg.dot_on`, `zy.cfg.dot_off` (fallbacks anglais pour l'instant) ; à corriger : `zy.badge.sync.drift`, `zy.badge.sync.gauge` (« 0 % pendant 10 s »), `zy.hudguide.E` (« compte à rebours de dérive »).
+
+## 4 septies. Liens, distance, rupture, gros modpacks (`zy_links.py`, publié en beta.8)
+
+- **Le gros bug (beta.3 à beta.7)** : Siphon et Vie ne faisaient rien. `network/flow_col` lisait `zy.i0`… avec `operation` avant `seal/wear` : un score absent est alors créé à 0, donc jauges fermées. `seal/chan` les ouvre à la pose.
+- **Portée** 16/24/28/32/40/48/56/64 selon le palier, tension `zy.ten` (0 à 2, par tiers de portée), Émetteur 10/14/18/24, contact 10, visée de rupture 96.
+- **Rupture** : un effet par sceau dans `type/<sceau>/release` (Altération : `burst`), `#tn` = 10/15/20 selon la tension.
+- **Êtres moddés** : `util/foe` (tag `zy.foe`) décide qui est hostile ; `#zy:calm` liste les animaux vanilla qui savent mordre. Ne plus tester `#zy:hostile` directement.
+- **Joueurs** : ne pas lire leur NBT à chaque tick (900 Ko dans New Dawn à cause du livre de recettes) : `zy.vit` / `zy.fdc` (critères health / food), `util/pos` (repère), prédicats `airborne`, `flying`, `fx_*`.
+- **Dégâts sur un joueur** : pas de `by <joueur>`, refusés quand le PvP du serveur est coupé.
+- **Instance de test de Chris** : `New Dawn` (jar publié, 200 mods, partie hébergée). Ne pas lancer de serveur de test pendant qu'il joue.
+- **Banc de test** : serveur GameTest NeoForge (sans EULA) avec un petit mod Java qui crée de faux joueurs et joue un script de commandes ; il n'est pas dans le dépôt.
+- **Testé** : pose et effet des 8 sceaux, rupture de près et de loin, Siphon / Vie / Relais sur tous les mobs vanilla, Siphon sur 95 des 102 êtres de 5 mods (les autres sont surtout des entités techniques). **Non testé** : rendu dans un vrai client, `type/life/hit` avec PvP coupé.
+- **À décider** : effets moddés dans l'Altération (seulement partagés en mode « tout »).
 
 ## 5. À faire ensuite
 

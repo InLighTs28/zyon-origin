@@ -1,5 +1,12 @@
 {
   "values": [
+    "minecraft:giant",
+    "minecraft:elder_guardian",
+    "minecraft:zoglin",
+    "minecraft:hoglin",
+    "minecraft:ravager",
+    "minecraft:wither",
+    "minecraft:warden",
     "minecraft:zombie",
     "minecraft:husk",
     "minecraft:drowned",
@@ -30,6 +37,22 @@
     "minecraft:piglin",
     "minecraft:piglin_brute",
     "minecraft:zombified_piglin",
-    "minecraft:breeze"
+    "minecraft:breeze",
+    {
+      "id": "#minecraft:skeletons",
+      "required": false
+    },
+    {
+      "id": "#minecraft:zombies",
+      "required": false
+    },
+    {
+      "id": "#minecraft:illager",
+      "required": false
+    },
+    {
+      "id": "#minecraft:raiders",
+      "required": false
+    }
   ]
 }

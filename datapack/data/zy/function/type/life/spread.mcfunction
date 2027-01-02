@@ -25,5 +25,5 @@ execute if score #n zy.tmp matches 2.. run scoreboard players operation #d zy.tm
 scoreboard players set #tot zy.tmp 0
 execute if score #d zy.tmp matches 1.. if score #n zy.tmp matches 1.. as @e[tag=zy.mine,tag=zy.s1,tag=!zy.src,tag=!zy.iso,scores={zy.o1=1..}] at @s run function zy:type/life/receive
 execute if score #tot zy.tmp matches 1.. run function zy:type/life/heal_mark
-execute if score #tot zy.tmp matches 1.. if entity @s[type=!#zy:hostile,tag=!zy.cur] run function zy:prog/heal
+execute if score #tot zy.tmp matches 1.. if entity @s[tag=!zy.foe,tag=!zy.cur] run function zy:prog/heal
 tag @s remove zy.src

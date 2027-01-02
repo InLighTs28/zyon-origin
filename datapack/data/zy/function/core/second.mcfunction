@@ -4,13 +4,19 @@
 # progression. Appelée par core/tick quand le compteur zy.sec atteint 20.
 #
 # Appelée par : zy:core/tick
-# Scores : zy.sec, zy.food, zy.o5, zy.ovf, zy.acc, zy.tier, zy.p16 (définitions dans docs/GLOSSAIRE.md)
+# Scores :
+#   zy.sec     compteur de ticks propre au ZyoN, pour découper son travail en demi-secondes et secondes.
+#   zy.o5      Perception : débit de sortie (0 à 4).
+#   zy.ovf     Flux de trop accumulé à barre pleine. À 30, le Siphon déborde (type/siphon/overflow).
+#   zy.acc     accumulateur de fractions de Flux, pour les gains de moins d'un point par seconde.
+#   zy.tier    palier actuel, de 0 à 7. Il fixe le plafond de sceaux, la portée et la puissance.
+#   zy.p16     verrou de surcharge : 1 interdit de dépasser le plafond.
 
 scoreboard players set @s zy.sec 0
 execute unless entity @s[tag=zy.adv] run function zy:adv/init
 function zy:rcon/defaults
 function zy:core/half
-execute store result score @s zy.food run data get entity @s foodLevel
+function zy:util/food
 function zy:network/links
 execute as @e[tag=zy.mine] run function zy:mr/calc
 function zy:network/cables

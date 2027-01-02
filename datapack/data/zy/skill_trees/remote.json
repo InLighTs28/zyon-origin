@@ -6,7 +6,7 @@
   },
   "description": {
     "translate": "zy.aug.remote.d",
-    "fallback": "Charging your hand while aiming at a being within 6 blocks seals it at once."
+    "fallback": "Charging your hand while aiming at a being within 10 blocks seals it at once."
   },
   "icon": {
     "texture": "zy:textures/gui/badge/key.png",

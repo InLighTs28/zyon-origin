@@ -11,8 +11,9 @@
 #   zy.pt7     Empreinte n° 7 (Ancre) : traces déjà enregistrées (3 donnent l'Empreinte).
 
 scoreboard players remove @s zy.ept 1
-execute store result score #dx zy.tmp run data get entity @s Pos[0]
-execute store result score #dz zy.tmp run data get entity @s Pos[2]
+execute at @s summon minecraft:marker run function zy:util/pos
+execute store result score #dx zy.tmp run data get storage zy:m pos[0]
+execute store result score #dz zy.tmp run data get storage zy:m pos[2]
 scoreboard players operation #dx zy.tmp -= @s zy.epx
 scoreboard players operation #dz zy.tmp -= @s zy.epz
 scoreboard players operation #dx zy.tmp *= #dx zy.tmp

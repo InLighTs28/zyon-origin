@@ -275,6 +275,9 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.dcd` | dummy | secondes de répit après une Dérive : aucune nouvelle Dérive avant 0 (180 s). |
 | `zy.dtm` | dummy | durée en secondes de la Dérive en cours (rappel à 30 s). |
 | `zy.adot` | dummy | point de visée : 1 = masqué, sinon affiché pendant la visée (/trigger zy.cfg set 9). |
+| `zy.ten` | dummy | sur un sceau : tension du lien, de 0 (proche) à 2 (tendu). Une rupture tendue frappe plus fort. |
+| `zy.gv0` | dummy | sur une source : Flux déjà donné au moment de la pose du sceau (la rupture du Siphon ne compte que la suite). |
+| `zy.rtu` | dummy | 1 quand la Résonance a été présentée au joueur (une seule fois). |
 | `zy.pr2` | dummy | Empreinte n° 2 (Relais) : 1 si obtenue. Elle débloque ce sceau. |
 | `zy.pr3` | dummy | Empreinte n° 3 (Élan) : 1 si obtenue. Elle débloque ce sceau. |
 | `zy.pr4` | dummy | Empreinte n° 4 (Altération) : 1 si obtenue. Elle débloque ce sceau. |
@@ -334,6 +337,11 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.pearl` | minecraft.used:minecraft.ender_pearl | perles de l'Ender lancées (critère minecraft.used). |
 | `zy.mvw` | minecraft.custom:minecraft.swim_one_cm | distance à la nage depuis la dernière seconde (en cm). |
 | `zy.kil` | minecraft.custom:minecraft.mob_kills | monstres tués depuis la dernière seconde (statistique mob_kills). |
+| `zy.fdc` | food | points de faim du joueur, tenus à jour par le jeu (évite de lire son NBT). |
+| `zy.vit` | health | cœurs du joueur en PV entiers, tenus à jour par le jeu (évite de lire son NBT). |
+| `zy.vik` | dummy | dernière valeur de zy.vit déjà traitée par le sceau de Vie. |
+| `zy.pkm` | dummy | sur un joueur scellé : ZyoN dont il a déjà vu le message de pacte. |
+| `zy.rtk` | dummy | 1 quand la touche de la Vue du réseau a été présentée au joueur. |
 
 ## Constantes (joueurs factices de `zy.tmp`)
 

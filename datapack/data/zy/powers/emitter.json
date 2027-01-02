@@ -33,7 +33,7 @@
       "fallback": "origins:textures/gui/badge/isaacfanta/star.png",
       "text": {
         "translate": "zy.badge.emitter.tiers",
-        "fallback": "§e§lTIERS §8(launcher · tuner reach)\n§fMk I §8(Iron) §8→ §72 packets · 6 blocks · 10 s · 2 Flux · tunes at 12 blocks\n§fMk II §8(Gold) §8→ §73 packets · 8 blocks · 8 s · 2 Flux · 16 blocks\n§fMk III §8(Diamond) §8→ §73 packets · 10 blocks · 7 s · 1.5 Flux · 20 blocks\n§fMk IV §8(Netherite) §8→ §74 packets · 12 blocks · 5 s · 1 Flux · 24 blocks"
+        "fallback": "§e§lTIERS §8(launcher · tuner reach)\n§fMk I §8(Iron) §8→ §72 packets · 10 blocks · 10 s · 2 Flux · tunes at 12 blocks\n§fMk II §8(Gold) §8→ §73 packets · 14 blocks · 8 s · 2 Flux · 16 blocks\n§fMk III §8(Diamond) §8→ §73 packets · 18 blocks · 7 s · 1.5 Flux · 20 blocks\n§fMk IV §8(Netherite) §8→ §74 packets · 24 blocks · 5 s · 1 Flux · 24 blocks"
       }
     }
   ],

@@ -20,8 +20,8 @@ execute if score @a[tag=zy.cur,limit=1] zy.sel matches 1 run function zy:seal/ap
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 2 run function zy:seal/apply/relay
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 3 run function zy:seal/apply/momentum
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 4 run function zy:seal/apply/alteration
-execute if score @a[tag=zy.cur,limit=1] zy.sel matches 5 unless entity @s[type=#zy:hostile] run function zy:seal/apply/erase
-execute if score @a[tag=zy.cur,limit=1] zy.sel matches 5 if entity @s[type=#zy:hostile] run function zy:seal/apply/reveal
+execute if score @a[tag=zy.cur,limit=1] zy.sel matches 5 unless entity @s[tag=zy.foe] run function zy:seal/apply/erase
+execute if score @a[tag=zy.cur,limit=1] zy.sel matches 5 if entity @s[tag=zy.foe] run function zy:seal/apply/reveal
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 6 run function zy:seal/apply/essence
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 7 run function zy:seal/apply/anchor
 execute if score @a[tag=zy.cur,limit=1] zy.sel matches 8 run function zy:seal/apply/reveal

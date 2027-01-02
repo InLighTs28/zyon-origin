@@ -11,5 +11,6 @@
 
 scoreboard players set @s zy.pearl 0
 scoreboard players set @s zy.ept 5
-execute store result score @s zy.epx run data get entity @s Pos[0]
-execute store result score @s zy.epz run data get entity @s Pos[2]
+execute at @s summon minecraft:marker run function zy:util/pos
+execute store result score @s zy.epx run data get storage zy:m pos[0]
+execute store result score @s zy.epz run data get storage zy:m pos[2]

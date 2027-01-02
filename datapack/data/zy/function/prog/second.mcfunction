@@ -6,8 +6,8 @@
 # Exécutée en tant que le ZyoN, depuis core/second.
 #
 # Appelée par : zy:core/second
-# Scores : zy.prv, zy.trv, zy.spreset, zy.avv, zy.sact, zy.sst, zy.sid, zy.sdim, zy.res, zy.rlast, zy.sgs
-# (définitions dans docs/GLOSSAIRE.md)
+# Scores : zy.prv, zy.trv, zy.spreset, zy.avv, zy.rtk, zy.rtu, zy.res, zy.sact, zy.sst, zy.sid, zy.sdim,
+# zy.rlast et 1 autres (définitions dans docs/GLOSSAIRE.md)
 
 # en tant que ZyoN, chaque seconde (core/second ; zy_prints.py)
 execute unless score @s zy.prv matches 1.. run function zy:prog/migrate
@@ -16,6 +16,8 @@ execute if score @s zy.trv matches 1 if score @s zy.spreset matches 0 run functi
 execute unless score @s zy.avv matches 1 run function zy:prog/av/migrate
 function zy:prog/av/detect
 function zy:prog/detect
+execute unless score @s zy.rtk matches 1 run function zy:prog/key_intro
+execute unless score @s zy.rtu matches 1 if score @s zy.res matches 1.. run function zy:prog/res_intro
 execute if score @s zy.sact matches 1 run scoreboard players add @s zy.sst 1
 execute if score @s zy.sact matches 1 run scoreboard players set @s zy.sid 0
 execute unless score @s zy.sact matches 1 run scoreboard players set @s zy.sst 0

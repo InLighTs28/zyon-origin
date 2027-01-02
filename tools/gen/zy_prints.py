@@ -67,13 +67,13 @@ def FN(path, ls): F_[path] = ls
 # A Print = TRACES stages done in order (zy.ptN = stages done): three different feats tied to the Minecraft journey.
 # No timer: the length comes from what each stage asks (structures, Nether, alchemy, raids, the End...).
 TRACES = 3
-RLY_D, RLY_T, RLY_F = 48, 60, 100   # Relay I: 2 bearers RLY_D+ from you and each other; II-III: one bearer RLY_F+ away; seconds in a row
+RLY_D, RLY_T, RLY_F = 32, 60, 64   # Relay I: 2 bearers RLY_D+ from you and each other; II-III: one bearer RLY_F+ away; seconds in a row
 MOV_T, ALT_N, DRK_K, HEAL_T = 30, 4, 10, 1000   # Momentum s, Alteration effects, Perception kills in the dark, Transfusion HP x10
 STAGE = {  # stages II and III (stage I is the hint of PR)
-    "relay": [("Keep a bearer sealed inside a village while you stand 100+ blocks away, 60 s.",
-               "Garder un porteur scellé dans un village pendant que tu es à 100+ blocs, 60 s."),
-              ("Keep a bearer sealed in a pillager outpost, trial chambers or woodland mansion while you stand 100+ blocks away, 60 s.",
-               "Garder un porteur scellé dans un avant-poste, des chambres des épreuves ou un manoir pendant que tu es à 100+ blocs, 60 s.")],
+    "relay": [("Keep a bearer sealed inside a village while you stand 64+ blocks away, 60 s.",
+               "Garder un porteur scellé dans un village pendant que tu es à 64+ blocs, 60 s."),
+              ("Keep a bearer sealed in a pillager outpost, trial chambers or woodland mansion while you stand 64+ blocks away, 60 s.",
+               "Garder un porteur scellé dans un avant-poste, des chambres des épreuves ou un manoir pendant que tu es à 64+ blocs, 60 s.")],
     "momentum": [("Swim fast for 20 s under Dolphin's Grace.", "Nager vite 20 s sous la Grâce du dauphin."),
                  ("Glide 30 s in a row with elytra.", "Planer 30 s d'affilée en élytres.")],
     "alteration": [(f"Carry {ALT_N} different visible effects at once.", f"Porter {ALT_N} effets visibles différents en même temps."),
