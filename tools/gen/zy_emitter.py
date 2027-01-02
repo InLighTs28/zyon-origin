@@ -5,7 +5,7 @@ from PIL import Image
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
 D = os.path.join(INST, "datapacks", "ZyoN", "data", "zy")
 DM = os.path.join(INST, "datapacks", "ZyoN", "data", "minecraft")
-RA = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets")
+RA = os.path.join(INST, "datapacks", "ZyoN", "assets")
 R = os.path.join(RA, "zy")
 
 def wj(path, obj):

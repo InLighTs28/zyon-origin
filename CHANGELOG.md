@@ -7,6 +7,24 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.0.0-beta.7] - 2027-01-02 · *Journey*
+
+### Progression follows your adventure
+- **DP / RP** Siphon and Life still answer from the start. The six other seals now wake in **three stages each**, done in order along your journey. The console (`/trigger zy.cfg set 8`) gives a riddle first and only reveals the next stage once the previous one is done.
+- **DP / RP** **Your tier follows the world.** Resonance stops just below the next tier until you reach a milestone of the Minecraft adventure. A riddle points the way, and a notification tells you when the network opens again. Resonance earned above the ceiling is lost.
+- **DP / RP** A stage done while your tier is too low for your next Print does not count.
+- **DP / RP** Existing ZyoN keep their tier and the seals they already have.
+- **DP / RP** The seal badges and hints no longer spell everything out: the rest is yours to find.
+
+### Origin screen
+- **RP** The red and black frame is back on the ZyoN page (it was lost in beta.5), with a single clean title bar. The icon in the Origins grid stays small.
+
+### Pack
+- **DP** One pack for data and resources: `data/` and `assets/` live in the same folder, and `pack.mcmeta` is valid for both. ZyoN - Resources stays optional (built from the same `assets/`).
+- **DP** `/function zy:admin/adventure_all`: opens every milestone for yourself, to test the high tiers.
+
+---
+
 ## [1.0.0-beta.6] - 2026-12-11 · *Whisper*
 
 ### Origin screen

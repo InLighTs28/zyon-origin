@@ -7,8 +7,9 @@
 | Quoi | Chemin |
 |---|---|
 | Instance de jeu (packs actifs) | `C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]\` |
-| Datapack / resource pack actifs | `datapacks\ZyoN` · `resourcepacks\ZyoN-RP` |
-| Dépôt Git (miroir des deux packs) | `C:\Users\chris\zyon-origin` → `datapack\`, `resourcepack\` |
+| Pack actif (unique depuis le 01/01/2027) | `datapacks\ZyoN` : `data\` + `assets\`. L'ancien `resourcepacks\ZyoN-RP` est dans `_corbeille\fusion_2027-01-01\` |
+| Chargement des assets en jeu | `config\global_packs.toml`, section `[resourcepacks]`, `required` contient `datapacks/ZyoN` (Apoli les charge aussi en entrant dans un monde, sans doublon) |
+| Dépôt Git (miroir du pack) | `C:\Users\chris\zyon-origin` → `datapack\` (`data\` + `assets\`) |
 | GitHub | https://github.com/InLighTs28/zyon-origin (compte renommé ex-ChRiS-git28) |
 | Générateurs | `tools\gen\*.py` |
 | Audit des sceaux + refonte | `docs\audit-sceaux.md` |
@@ -23,10 +24,9 @@ Stack : NeoForge 1.21.1, **Origins 1.55.0**, **Apoli 1.147.0** (minimum exigé d
 - **Pas de co-auteur Claude** dans les commits.
 - Commit / push **uniquement sur demande**.
 - Ne jamais toucher à Figura.
-- On modifie **les packs de l'instance** (via les générateurs), puis on **recopie dans le dépôt** :
+- On modifie **le pack de l'instance** (via les générateurs), puis on **recopie dans le dépôt** :
   ```
   cp -r "<instance>/datapacks/ZyoN/." /c/Users/chris/zyon-origin/datapack/
-  cp -r "<instance>/resourcepacks/ZyoN-RP/." /c/Users/chris/zyon-origin/resourcepack/
   diff -rq ...   (supprimer à la main les fichiers « Only in » côté dépôt quand un générateur les a retirés)
   ```
 
@@ -116,6 +116,7 @@ Lancé après `zy_list`, avant `zy_doc`. Ré-exécutable (vérifié : deux passa
 - **beta.5 publiée** (11/12, commit 96bc525, run 48803294880) : CurseForge 10217275 / 10217276 / 10217277, Modrinth 4R2UuDFl / w207r5u9 / FpK9xTYI (datapack / RP / mod).
 - **Description de l'origine** (11/12, beta.6) : plus de fiche ROLE / TYPE / THREAT, texte évocateur (EN/FR + fallback de `zyon.json`), posé par `zy_fixes`. Consigne de Chris : la description reste mystérieuse, seuls les badges sont carrés et synthétiques.
 - **beta.6 publiée** (11/12, run 48804128458) : CurseForge 10217361 / 10217362 / 10217363, Modrinth OX7ZmJVv / E863FqIX / ACEykpRo (datapack / RP / mod).
+- **Cadre néon de la page** (11/12, non publié) : la beta.5 l'avait fait disparaître avec le modèle d'icône. `zy_fixes` le recompose dans `textures/gui/origin/border.png` (bordure + plaque de nom + cadre 2×, sources dans `tools/gen/assets/origin_page/`) et rend `name_plate.png` transparente. Rendu identique pixel pour pixel à la beta.4, sans toucher à l'icône de la grille.
 - **Piège** : `zy_tuner` reconstruit `emitter/tier` en jetant toute ligne qui contient `zy.mtier` ; la sortie anticipée de `zy_fixes` est donc ré-insérée à chaque passage (ne pas la transformer en patch à marqueur).
 - **Textes à ajouter dans les lang (en/fr)** : `zy.cfg.k15`, `zy.cfg.dot_on`, `zy.cfg.dot_off` (fallbacks anglais pour l'instant) ; à corriger : `zy.badge.sync.drift`, `zy.badge.sync.gauge` (« 0 % pendant 10 s »), `zy.hudguide.E` (« compte à rebours de dérive »).
 
@@ -153,7 +154,7 @@ CurseForge game version id 1.21.1 = 11779 ; le mod CF demande aussi NeoForge + C
 
 **Étapes d'une sortie**
 1. Mettre à jour `VERSION`, créer `changelogs/<ver>/{datapack,resourcepack,mod}.md`, transformer `[Unreleased]` du CHANGELOG en section de version.
-2. Datapack avec `tools/build_datapack.py` (il embarque les assets du resource pack), zipper le resource pack, construire le jar avec `tools/build_jar.py`, le tout dans `_publication\`.
+2. Datapack avec `tools/build_datapack.py <datapack> <zip>`, resource pack séparé avec `tools/build_resourcepack.py <datapack> <zip>` (assets du datapack + `tools/resourcepack/pack.*` ; `publish.yml` exige encore ce zip), jar avec `tools/build_jar.py <datapack> <logo> <version> <jar>`, le tout dans `_publication\`.
 3. Copier les fichiers dans un dossier **sans crochets** (le `[1.21.1]` du chemin casse `gh`).
 4. `gh release create v<ver> --prerelease` avec les 3 fichiers → le workflow **publish.yml** envoie tout sur CurseForge et Modrinth.
    - Renvoyer un seul fichier : lancer `publish.yml` à la main avec `only=dp|rp|mod` et `site=cf|mr`.

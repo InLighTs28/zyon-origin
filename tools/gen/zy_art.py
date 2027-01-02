@@ -3,7 +3,7 @@
 import json, os, sys
 from PIL import Image
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
-R = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy")
+R = os.path.join(INST, "datapacks", "ZyoN", "assets", "zy")
 TX, MD = os.path.join(R, "textures", "item"), os.path.join(R, "models", "item")
 def hx(s): s = s.lstrip("#"); return tuple(int(s[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
 

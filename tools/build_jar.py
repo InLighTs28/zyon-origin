@@ -1,7 +1,7 @@
-"""Build the NeoForge mod jar (no code, lowcodefml): datapack data/ + resource pack assets/ in one file.
-Usage: python build_jar.py <datapack dir> <resourcepack dir> <logo.png> <version> <out.jar>"""
+"""Build the NeoForge mod jar (no code, lowcodefml): the datapack's data/ and assets/ in one file.
+Usage: python build_jar.py <datapack dir> <logo.png> <version> <out.jar>"""
 import os, sys, zipfile, json
-dp, rp, logo, ver, out = sys.argv[1:6]
+dp, logo, ver, out = sys.argv[1:5]
 TOML = f'''modLoader="lowcodefml"
 loaderVersion="[1,)"
 license="All Rights Reserved"
@@ -45,10 +45,10 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("META-INF/neoforge.mods.toml", TOML)
     z.writestr("pack.mcmeta", json.dumps(META, indent=1))
     z.write(logo, "zyon.png")
-    for base, top in ((dp, "data"), (rp, "assets")):
-        root = os.path.join(base, top)
+    for top in ("data", "assets"):
+        root = os.path.join(dp, top)
         for d, _, fs in os.walk(root):
             for f in fs:
                 p = os.path.join(d, f)
-                z.write(p, os.path.relpath(p, base).replace(os.sep, "/")); n += 1
+                z.write(p, os.path.relpath(p, dp).replace(os.sep, "/")); n += 1
 print(os.path.basename(out), n, "files", os.path.getsize(out) // 1024, "KB")

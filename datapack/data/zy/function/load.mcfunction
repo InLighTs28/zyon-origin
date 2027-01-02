@@ -595,9 +595,9 @@ scoreboard objectives add zy.pr6 dummy
 scoreboard objectives add zy.pr7 dummy
 # zy.prn : nombre d'Empreintes obtenues.
 scoreboard objectives add zy.prn dummy
-# zy.hlt : Empreinte de la Vie : PV soignés aux alliés (400 pour l'obtenir).
+# zy.hlt : Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite).
 scoreboard objectives add zy.hlt dummy
-# zy.dkt : Empreinte de la Perception : secondes passées dans le noir.
+# zy.dkt : Empreinte de la Perception : monstres tués dans le noir (étape 1), puis secondes dans une cité antique (étape 3).
 scoreboard objectives add zy.dkt dummy
 # zy.dvn : Empreinte de l'Ancre : 1 après une visite du Nether.
 scoreboard objectives add zy.dvn dummy
@@ -611,6 +611,50 @@ scoreboard objectives add zy.ept dummy
 scoreboard objectives add zy.epx dummy
 # zy.epz : perle lancée : Z de départ.
 scoreboard objectives add zy.epz dummy
+# zy.rlt : Empreinte du Relais : secondes d'affilée où l'étape en cours tient (porteurs lointains, village, avant-poste).
+scoreboard objectives add zy.rlt dummy
+# zy.pwt : palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais).
+scoreboard objectives add zy.pwt dummy
+# zy.avv : 1 quand la migration des étapes d'aventure a été faite.
+scoreboard objectives add zy.avv dummy
+# zy.avn : palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier).
+scoreboard objectives add zy.avn dummy
+# zy.av2 : étape d'aventure n° 2 (sous la couche 0) : 1 si atteinte. Elle ouvre le palier 2.
+scoreboard objectives add zy.av2 dummy
+# zy.av3 : étape d'aventure n° 3 (Nether) : 1 si atteinte. Elle ouvre le palier 3.
+scoreboard objectives add zy.av3 dummy
+# zy.av4 : étape d'aventure n° 4 (forteresse ou bastion) : 1 si atteinte. Elle ouvre le palier 4.
+scoreboard objectives add zy.av4 dummy
+# zy.av5 : étape d'aventure n° 5 (fort) : 1 si atteinte. Elle ouvre le palier 5.
+scoreboard objectives add zy.av5 dummy
+# zy.av6 : étape d'aventure n° 6 (dragon ou cité de l'End) : 1 si atteinte. Elle ouvre le palier 6.
+scoreboard objectives add zy.av6 dummy
+# zy.av7 : étape d'aventure n° 7 (Wither ou cité antique) : 1 si atteinte. Elle ouvre le palier 7.
+scoreboard objectives add zy.av7 dummy
+# zy.pt2 : Empreinte n° 2 (Relais) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt2 dummy
+# zy.pt3 : Empreinte n° 3 (Élan) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt3 dummy
+# zy.pt4 : Empreinte n° 4 (Altération) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt4 dummy
+# zy.pt5 : Empreinte n° 5 (Perception) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt5 dummy
+# zy.pt6 : Empreinte n° 6 (Transfusion) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt6 dummy
+# zy.pt7 : Empreinte n° 7 (Ancre) : traces déjà enregistrées (3 donnent l'Empreinte).
+scoreboard objectives add zy.pt7 dummy
+# zy.pc2 : Empreinte n° 2 (Relais) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc2 dummy
+# zy.pc3 : Empreinte n° 3 (Élan) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc3 dummy
+# zy.pc4 : Empreinte n° 4 (Altération) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc4 dummy
+# zy.pc5 : Empreinte n° 5 (Perception) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc5 dummy
+# zy.pc6 : Empreinte n° 6 (Transfusion) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc6 dummy
+# zy.pc7 : Empreinte n° 7 (Ancre) : secondes avant qu'une nouvelle trace puisse compter.
+scoreboard objectives add zy.pc7 dummy
 # zy.disc : nombre de découvertes (biomes rares et structures).
 scoreboard objectives add zy.disc dummy
 # zy.sdim : usure du Siphon, en pour cent : réduit la Résonance qu'il donne.
@@ -651,3 +695,7 @@ scoreboard objectives add zy.mvm minecraft.custom:minecraft.minecart_one_cm
 scoreboard objectives add zy.mvs minecraft.custom:minecraft.sprint_one_cm
 # zy.pearl : perles de l'Ender lancées (critère minecraft.used).
 scoreboard objectives add zy.pearl minecraft.used:minecraft.ender_pearl
+# zy.mvw : distance à la nage depuis la dernière seconde (en cm).
+scoreboard objectives add zy.mvw minecraft.custom:minecraft.swim_one_cm
+# zy.kil : monstres tués depuis la dernière seconde (statistique mob_kills).
+scoreboard objectives add zy.kil minecraft.custom:minecraft.mob_kills

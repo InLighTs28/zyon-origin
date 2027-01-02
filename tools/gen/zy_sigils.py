@@ -6,7 +6,7 @@
 import json, os
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
 D = os.path.join(INST, "datapacks", "ZyoN", "data", "zy"); F = os.path.join(D, "function"); P = os.path.join(D, "powers")
-LANG = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy", "lang")
+LANG = os.path.join(INST, "datapacks", "ZyoN", "assets", "zy", "lang")
 def rd(p): return open(os.path.join(F, p), encoding="utf-8").read()
 def wr(p, s): os.makedirs(os.path.dirname(os.path.join(F, p)), exist_ok=True); open(os.path.join(F, p), "w", encoding="utf-8", newline="\n").write(s)
 def W(p, lines): wr(p, "\n".join(lines) + "\n")

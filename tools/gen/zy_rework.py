@@ -8,7 +8,7 @@
 import json, os, re, shutil
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
 D = os.path.join(INST, "datapacks", "ZyoN", "data", "zy"); F = os.path.join(D, "function"); P = os.path.join(D, "powers")
-R = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy"); LANG = os.path.join(R, "lang")
+R = os.path.join(INST, "datapacks", "ZyoN", "assets", "zy"); LANG = os.path.join(R, "lang")
 SP = os.path.dirname(os.path.abspath(__file__))
 
 def rd(p): return open(os.path.join(F, p), encoding="utf-8").read()

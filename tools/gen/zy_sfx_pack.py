@@ -3,7 +3,7 @@
 import sys, os, wave, shutil, subprocess, numpy as np
 
 SRC = sys.argv[1]
-OUT = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]\resourcepacks\ZyoN-RP\assets\zy\sounds"
+OUT = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]\datapacks\ZyoN\assets\zy\sounds"
 TRASH = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]\_corbeille\sounds_synth"
 FFMPEG = r"C:\Users\chris\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg.Shared_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build-shared\bin\ffmpeg.exe"
 SR = 44100

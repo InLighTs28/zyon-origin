@@ -1,7 +1,7 @@
 # ZyoN — static checks on the instance packs: JSON parses, every `function zy:...` exists, every objective is created.
 import json, os, re, glob
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
-D = os.path.join(INST, "datapacks", "ZyoN", "data"); RP = os.path.join(INST, "resourcepacks", "ZyoN-RP")
+D = os.path.join(INST, "datapacks", "ZyoN", "data"); RP = os.path.join(INST, "datapacks", "ZyoN", "assets")
 def norm(p): return p.replace(chr(92), "/")
 bad = 0
 for p in glob.glob(D + "/**/*.json", recursive=True) + glob.glob(RP + "/**/*.json", recursive=True):

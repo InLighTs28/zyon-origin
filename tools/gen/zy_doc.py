@@ -33,7 +33,7 @@ args = sys.argv[1:]
 def opt(name, default):
     return args[args.index(name) + 1] if name in args else default
 PACK = opt("--pack", os.path.join(INST, "datapacks", "ZyoN"))
-LANG = opt("--lang", os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy", "lang", "fr_fr.json"))
+LANG = opt("--lang", os.path.join(INST, "datapacks", "ZyoN", "assets", "zy", "lang", "fr_fr.json"))
 DOCS = opt("--docs", os.path.normpath(os.path.join(SP, "..", "..", "docs")))
 RETIRER = "--retirer" in args
 VERIFIER = "--verifier" in args

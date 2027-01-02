@@ -236,7 +236,7 @@ patch("type/life/tick.mcfunction",
       "execute as @e[tag=zy.mine,tag=zy.s1,scores={zy.dmg=1..}] at @s run function zy:type/life/spread",
       "execute as @e[tag=zy.mine,tag=zy.s1,scores={zy.dmg=1..}] at @s run function zy:type/life/spread")
 import json
-LG = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy", "lang")
+LG = os.path.join(INST, "datapacks", "ZyoN", "assets", "zy", "lang")
 TXT = {"zy.tune.you.1": ("YOU: SEND ONLY", "TOI : ENVOI SEUL")}
 for fn, i in (("en_us.json", 0), ("fr_fr.json", 1)):
     p = os.path.join(LG, fn); d_ = json.load(open(p, encoding="utf-8"))
@@ -266,7 +266,7 @@ print("life one-way applied")
 # Origins screen: it drew the whole 352x368 neon page frame, scaled x4 and shifted (+65, -68), wherever the icon is drawn.
 # Origins 1.55 draws icons in its grid too, so an empty ZyoN frame covered the bottom-left of the origin grid. The page
 # itself is dressed by custom_gui (textures/gui/origin/*), so the icon becomes the animated emblem, like any item.
-RPA = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy")
+RPA = os.path.join(INST, "datapacks", "ZyoN", "assets", "zy")
 OF = os.path.join(RPA, "models", "item", "origin_frame.json")
 json.dump({"parent": "minecraft:item/generated", "textures": {"layer0": "zy:item/blank", "layer1": "zy:item/emblem"}},
           open(OF, "w", encoding="utf-8", newline="\n"), indent=2)
@@ -287,3 +287,26 @@ for e in o["description"]["extra"]:
     if e.get("translate") == "zy.origin.zyon.desc": e["fallback"] = DESC[0]
 json.dump(o, open(ZJ, "w", encoding="utf-8", newline="\n"), indent=2, ensure_ascii=False)
 print("origin description: mysterious")
+
+# beta.7 : le cadre néon rouge et noir de la page ZyoN revient, mais par custom_gui et plus par l'icône.
+# Jusqu'à la beta.4, l'icône (modèle origin_frame, ×4, décalé de -15 px) dessinait ce cadre 352×368 sur toute la fenêtre
+# 176×182, au-dessus du fond, de la bordure et de la plaque de nom. On recompose exactement la même chose dans border.png
+# (dessiné par Origins en 176×182, UV normalisés, donc la texture 2× tient pile) : bordure d'origine, plaque de nom à
+# (10, 10), puis le cadre par-dessus. La plaque de nom devient transparente (elle est déjà dans la composition).
+# Les sources restent dans tools/gen/assets/origin_page : la composition repart toujours d'elles (idempotent).
+from PIL import Image
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "origin_page")
+GUI = os.path.join(RPA, "textures", "gui", "origin")
+up = lambda im: im.resize((im.width * 2, im.height * 2), Image.NEAREST)
+cv = up(Image.open(os.path.join(SRC, "border_src.png")).convert("RGBA"))
+cv.alpha_composite(Image.open(os.path.join(SRC, "frame_2x.png")).convert("RGBA").crop((0, 0, 352, 364)))
+# Barre de titre : un seul habillage. L'ancienne plaque de nom (champ cyan à double filet) ne transparaît plus dans la case
+# du nom du cadre : la case est remplie du même noir bleuté que le bloc des 3 barres rouges (une seule bande continue).
+cv.paste((10, 16, 23, 255), (72, 30, 253, 63))
+cv.save(os.path.join(GUI, "border.png"), optimize=True)
+Image.new("RGBA", (150, 26), (0, 0, 0, 0)).save(os.path.join(GUI, "name_plate.png"), optimize=True)
+# Les losanges rouges d'impact (dessinés par Origins à x+128, y+19) tombaient pile sur les 3 barres rouges du cadre :
+# les barres du cadre font office d'indicateur, les losanges deviennent transparents (l'info-bulle « Menace » reste).
+for n in ("none", "low", "medium", "high"):
+    Image.new("RGBA", (28, 8), (0, 0, 0, 0)).save(os.path.join(GUI, "impact", n + ".png"), optimize=True)
+print("origin page: neon frame restored through custom_gui")

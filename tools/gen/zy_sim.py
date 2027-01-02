@@ -1,13 +1,13 @@
 # ZyoN — HUD render simulator (no game needed).
 # Re-creates what Apoli draws for the `apoli:text` bars (same placement and scale as TextOverlayRenderer in Apoli 1.139:
 # subtitle = screen centre, x2, y +5; title = centre, x4, y -10; actionbar = bottom, y H-68) with the real bitmap fonts
-# (vanilla 1.21.1 + ZyoN-RP), and the `center`-anchored overlays we use around the crosshair.
+# (vanilla 1.21.1 + ZyoN), and the `center`-anchored overlays we use around the crosshair.
 # Usage from other scripts: sim = Sim(lang="fr_fr"); img = sim.frame(scores, overlays=[...]); img.save(...)
 import json, os, zipfile, io
 from PIL import Image, ImageDraw
 
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
-RP = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets")
+RP = os.path.join(INST, "datapacks", "ZyoN", "assets")
 DP = os.path.join(INST, "datapacks", "ZyoN", "data", "zy")
 JAR = os.path.expanduser(r"~\curseforge\minecraft\Install\versions\1.21.1\1.21.1.jar")
 GW, GH, SCALE = 640, 360, 3                      # 1920x1080, GUI scale 3

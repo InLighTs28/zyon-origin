@@ -282,14 +282,36 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.pr6` | dummy | Empreinte n° 6 (Vie) : 1 si obtenue. Elle débloque ce sceau. |
 | `zy.pr7` | dummy | Empreinte n° 7 (Ancre) : 1 si obtenue. Elle débloque ce sceau. |
 | `zy.prn` | dummy | nombre d'Empreintes obtenues. |
-| `zy.hlt` | dummy | Empreinte de la Vie : PV soignés aux alliés (400 pour l'obtenir). |
-| `zy.dkt` | dummy | Empreinte de la Perception : secondes passées dans le noir. |
+| `zy.hlt` | dummy | Empreinte de la Transfusion : dixièmes de PV soignés aux alliés (1000 = une trace, remis à 0 ensuite). |
+| `zy.dkt` | dummy | Empreinte de la Perception : monstres tués dans le noir (étape 1), puis secondes dans une cité antique (étape 3). |
 | `zy.dvn` | dummy | Empreinte de l'Ancre : 1 après une visite du Nether. |
 | `zy.dve` | dummy | Empreinte de l'Ancre : 1 après une visite de l'End. |
 | `zy.mvt` | dummy | Empreinte de l'Élan : secondes d'affilée à grande vitesse. |
 | `zy.ept` | dummy | perle lancée : secondes avant de vérifier la distance parcourue. |
 | `zy.epx` | dummy | perle lancée : X de départ. |
 | `zy.epz` | dummy | perle lancée : Z de départ. |
+| `zy.rlt` | dummy | Empreinte du Relais : secondes d'affilée où l'étape en cours tient (porteurs lointains, village, avant-poste). |
+| `zy.pwt` | dummy | palier + 1 auquel le joueur a déjà été prévenu que son signal est trop faible pour une trace (0 = jamais). |
+| `zy.avv` | dummy | 1 quand la migration des étapes d'aventure a été faite. |
+| `zy.avn` | dummy | palier où le joueur a déjà été prévenu que sa Résonance est plafonnée (0 = à revérifier). |
+| `zy.av2` | dummy | étape d'aventure n° 2 (sous la couche 0) : 1 si atteinte. Elle ouvre le palier 2. |
+| `zy.av3` | dummy | étape d'aventure n° 3 (Nether) : 1 si atteinte. Elle ouvre le palier 3. |
+| `zy.av4` | dummy | étape d'aventure n° 4 (forteresse ou bastion) : 1 si atteinte. Elle ouvre le palier 4. |
+| `zy.av5` | dummy | étape d'aventure n° 5 (fort) : 1 si atteinte. Elle ouvre le palier 5. |
+| `zy.av6` | dummy | étape d'aventure n° 6 (dragon ou cité de l'End) : 1 si atteinte. Elle ouvre le palier 6. |
+| `zy.av7` | dummy | étape d'aventure n° 7 (Wither ou cité antique) : 1 si atteinte. Elle ouvre le palier 7. |
+| `zy.pt2` | dummy | Empreinte n° 2 (Relais) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt3` | dummy | Empreinte n° 3 (Élan) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt4` | dummy | Empreinte n° 4 (Altération) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt5` | dummy | Empreinte n° 5 (Perception) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt6` | dummy | Empreinte n° 6 (Transfusion) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pt7` | dummy | Empreinte n° 7 (Ancre) : traces déjà enregistrées (3 donnent l'Empreinte). |
+| `zy.pc2` | dummy | Empreinte n° 2 (Relais) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc3` | dummy | Empreinte n° 3 (Élan) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc4` | dummy | Empreinte n° 4 (Altération) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc5` | dummy | Empreinte n° 5 (Perception) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc6` | dummy | Empreinte n° 6 (Transfusion) : secondes avant qu'une nouvelle trace puisse compter. |
+| `zy.pc7` | dummy | Empreinte n° 7 (Ancre) : secondes avant qu'une nouvelle trace puisse compter. |
 | `zy.disc` | dummy | nombre de découvertes (biomes rares et structures). |
 | `zy.sdim` | dummy | usure du Siphon, en pour cent : réduit la Résonance qu'il donne. |
 | `zy.sst` | dummy | secondes d'affilée à siphonner. |
@@ -310,6 +332,8 @@ Rappel : un **score** (objectif) associe un nombre entier à chaque entité ou �
 | `zy.mvm` | minecraft.custom:minecraft.minecart_one_cm | distance en wagonnet depuis la dernière seconde (en cm). |
 | `zy.mvs` | minecraft.custom:minecraft.sprint_one_cm | distance en sprint depuis la dernière seconde (en cm). |
 | `zy.pearl` | minecraft.used:minecraft.ender_pearl | perles de l'Ender lancées (critère minecraft.used). |
+| `zy.mvw` | minecraft.custom:minecraft.swim_one_cm | distance à la nage depuis la dernière seconde (en cm). |
+| `zy.kil` | minecraft.custom:minecraft.mob_kills | monstres tués depuis la dernière seconde (statistique mob_kills). |
 
 ## Constantes (joueurs factices de `zy.tmp`)
 

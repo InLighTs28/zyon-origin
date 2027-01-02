@@ -6,7 +6,7 @@ from PIL import Image
 
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
 D = os.path.join(INST, "datapacks", "ZyoN", "data", "zy")
-R = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy")
+R = os.path.join(INST, "datapacks", "ZyoN", "assets", "zy")
 TEX = os.path.join(R, "textures", "gui", "hud", "plate"); os.makedirs(TEX, exist_ok=True)
 SP = os.path.dirname(os.path.abspath(__file__))
 WID = json.load(open(os.path.join(SP, "term_widths.json"), encoding="utf-8"))

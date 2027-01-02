@@ -6,12 +6,12 @@
 
 An origin for **Origins** (Minecraft **1.21.1**, **NeoForge**): a network operator who lays circles of light beneath the living and routes them as one network: what hits one hits all.
 
-Made of two packs. With Apoli 1.147+ the datapack zip also carries the resources, so the resource pack is optional:
+One pack holds everything. With Apoli 1.147+ its `assets/` are loaded too, so the separate resource pack is optional:
 
 | Folder | Pack | Install in |
 |---|---|---|
-| [`datapack/`](datapack) | **ZyoN**: the origin, its seals, network and logic | `saves/<world>/datapacks/` |
-| [`resourcepack/`](resourcepack) | **ZyoN - Resources**: HUD, seals, models, sounds, texts (EN/FR) | `resourcepacks/` |
+| [`datapack/`](datapack) | **ZyoN**: `data/` (the origin, its seals, network and logic) and `assets/` (HUD, seals, models, sounds, texts EN/FR) | `saves/<world>/datapacks/` |
+| [`datapack/assets/`](datapack/assets) | **ZyoN - Resources**: the same `assets/` as a separate, optional zip (`tools/build_resourcepack.py`) | `resourcepacks/` |
 
 **Requirements:** Origins 1.55.0+ and Apoli 1.147.0+ (NeoForge 1.21.1), the same Apoli version on client and server. No other mod needed.
 
@@ -36,7 +36,7 @@ Each release is tagged `vX.Y.Z` (both packs share the same number). Beta builds 
 
 ## Credits
 
-Sound effects cut from Pixabay recordings (Pixabay Content License), see [`resourcepack/assets/zy/sounds/CREDITS.txt`](resourcepack/assets/zy/sounds/CREDITS.txt).
+Sound effects cut from Pixabay recordings (Pixabay Content License), see [`datapack/assets/zy/sounds/CREDITS.txt`](datapack/assets/zy/sounds/CREDITS.txt).
 
 ## Licence
 

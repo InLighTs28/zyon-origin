@@ -5,7 +5,7 @@
 import json, os, sys
 from PIL import Image, ImageDraw
 INST = r"C:\Users\chris\curseforge\minecraft\Instances\Zyon Origin [1.21.1]"
-R = os.path.join(INST, "resourcepacks", "ZyoN-RP", "assets", "zy")
+R = os.path.join(INST, "datapacks", "ZyoN", "assets", "zy")
 MD, TX = os.path.join(R, "models", "item", "emitter"), os.path.join(R, "textures", "item", "emitter")
 TRIM = {1: ((150, 156, 166), (206, 212, 220), (96, 100, 110)),       # iron
         2: ((214, 168, 58), (250, 220, 120), (150, 108, 30)),        # gold
