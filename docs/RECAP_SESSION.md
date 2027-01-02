@@ -1,6 +1,6 @@
 # ZyoN — récap pour reprendre le projet
 
-*Session du 3 au 5 décembre 2026. État : version publiée = **1.0.0-beta.3** (05/12), commitée et publiée **sans test en jeu préalable**.*
+*État : version publiée = **1.0.0-beta.7** (02/01/2027), publiée **sans test en jeu confirmé**. Les sections 4 à 4 sexies ont été écrites avant leur publication : tout y est publié.*
 
 ## 1. Où sont les choses
 
@@ -116,7 +116,7 @@ Lancé après `zy_list`, avant `zy_doc`. Ré-exécutable (vérifié : deux passa
 - **beta.5 publiée** (11/12, commit 96bc525, run 48803294880) : CurseForge 10217275 / 10217276 / 10217277, Modrinth 4R2UuDFl / w207r5u9 / FpK9xTYI (datapack / RP / mod).
 - **Description de l'origine** (11/12, beta.6) : plus de fiche ROLE / TYPE / THREAT, texte évocateur (EN/FR + fallback de `zyon.json`), posé par `zy_fixes`. Consigne de Chris : la description reste mystérieuse, seuls les badges sont carrés et synthétiques.
 - **beta.6 publiée** (11/12, run 48804128458) : CurseForge 10217361 / 10217362 / 10217363, Modrinth OX7ZmJVv / E863FqIX / ACEykpRo (datapack / RP / mod).
-- **Cadre néon de la page** (11/12, non publié) : la beta.5 l'avait fait disparaître avec le modèle d'icône. `zy_fixes` le recompose dans `textures/gui/origin/border.png` (bordure + plaque de nom + cadre 2×, sources dans `tools/gen/assets/origin_page/`) et rend `name_plate.png` transparente. Rendu identique pixel pour pixel à la beta.4, sans toucher à l'icône de la grille.
+- **Cadre néon de la page** (11/12, publié en beta.7) : la beta.5 l'avait fait disparaître avec le modèle d'icône. `zy_fixes` le recompose dans `textures/gui/origin/border.png` (bordure + plaque de nom + cadre 2×, sources dans `tools/gen/assets/origin_page/`) et rend `name_plate.png` transparente. Rendu identique pixel pour pixel à la beta.4, sans toucher à l'icône de la grille.
 - **Piège** : `zy_tuner` reconstruit `emitter/tier` en jetant toute ligne qui contient `zy.mtier` ; la sortie anticipée de `zy_fixes` est donc ré-insérée à chaque passage (ne pas la transformer en patch à marqueur).
 - **Textes à ajouter dans les lang (en/fr)** : `zy.cfg.k15`, `zy.cfg.dot_on`, `zy.cfg.dot_off` (fallbacks anglais pour l'instant) ; à corriger : `zy.badge.sync.drift`, `zy.badge.sync.gauge` (« 0 % pendant 10 s »), `zy.hudguide.E` (« compte à rebours de dérive »).
 
@@ -164,3 +164,4 @@ CurseForge game version id 1.21.1 = 11779 ; le mod CF demande aussi NeoForge + C
 Dernières sorties : beta.1 (20/11), beta.2 « Full Duplex » (03/12 — CurseForge 9981225/26/27, Modrinth tcqc1rVU / G4sdcy1k / V4fSm37C).
 beta.3 « Tuner » (05/12 — commit 9f20ce6, CurseForge 10051787/89/90, Modrinth 7TtVmmPC / wtmrh1bi / MIxQf7iK). Testé contre Origins 1.55.0 + Apoli 1.147.0.
 beta.4 « Multiplayer » (10/12 — commit 934af90 sur main, CurseForge 10185111/12/13 (datapack / resource pack / mod), Modrinth UOPY3cTA / Sdc845WA / Pnu27b11). Publiée sans test en jeu ; elle inclut la « Console » préparée le 05/12. Sur Modrinth, le resource pack est désormais une dépendance optionnelle du datapack.
+beta.7 « Journey » (02/01/2027, commit c47d9a0 sur la branche `claude/project-thread-r3snl4`, pas encore fusionnée dans main ; run 53277411845) : CurseForge 10824457 / 10824458 / 10824459, Modrinth kBBnsqf6 / WSM4Q2cn / V5mtXB3U (datapack / RP / mod). Contenu : Empreintes en 3 étapes, paliers liés à l'aventure, cadre de la page, pack unique. Les nouveaux visuels des pages (rouge et noir) n'en font pas partie : non commités, en attente de l'avis de Chris.
